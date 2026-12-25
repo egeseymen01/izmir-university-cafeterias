@@ -1,0 +1,632 @@
+[
+  {
+    "universite": "İYTE",
+    "tarih": "2026-11-02",
+    "yemekler": [
+      {
+        "kaynak_metin": "MERCİMEK ÇORBA (150 cal)",
+        "enerji": 150,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "YOĞ. KIYMALI ISPANAK (240 cal)",
+        "enerji": 240,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "SOSLU MAKARNA (315 cal)",
+        "enerji": 315,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "MEYVE",
+        "enerji": null,
+        "birim": null
+      }
+    ],
+    "kaynak_toplam": null,
+    "hesaplanan_toplam": null,
+    "birim": "Kaynakta cal; kcal olarak standartlaştırılmadı",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "İYTE",
+    "tarih": "2026-11-03",
+    "yemekler": [
+      {
+        "kaynak_metin": "EZOGELİN ÇORBA (130 cal)",
+        "enerji": 130,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "KIY. KAŞARLI KABAK KALYE (250 cal)",
+        "enerji": 250,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "PEY. MAYDANOZLU ERİŞTE (350 cal)",
+        "enerji": 350,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "HAYDARİ (150 cal)",
+        "enerji": 150,
+        "birim": "cal"
+      }
+    ],
+    "kaynak_toplam": null,
+    "hesaplanan_toplam": 880,
+    "birim": "Kaynakta cal; kcal olarak standartlaştırılmadı",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "İYTE",
+    "tarih": "2026-11-04",
+    "yemekler": [
+      {
+        "kaynak_metin": "TARHANA ÇORBA (90 cal)",
+        "enerji": 90,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "SOSLU PAT. FIRIN KÖFTE (310 cal)",
+        "enerji": 310,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "MER. BULGUR PİLAVI (355 cal)",
+        "enerji": 355,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "ŞEKERPARE (310 cal)",
+        "enerji": 310,
+        "birim": "cal"
+      }
+    ],
+    "kaynak_toplam": null,
+    "hesaplanan_toplam": 1065,
+    "birim": "Kaynakta cal; kcal olarak standartlaştırılmadı",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "İYTE",
+    "tarih": "2026-11-05",
+    "yemekler": [
+      {
+        "kaynak_metin": "BROKOLİ ÇORBA (110 cal)",
+        "enerji": 110,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "FIRIN PAT. TAVUK BAGET (345 cal)",
+        "enerji": 345,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "PİRİNÇ PİLAVI (340 cal)",
+        "enerji": 340,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "AYRAN (66 cal)",
+        "enerji": 66,
+        "birim": "cal"
+      }
+    ],
+    "kaynak_toplam": null,
+    "hesaplanan_toplam": 861,
+    "birim": "Kaynakta cal; kcal olarak standartlaştırılmadı",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "İYTE",
+    "tarih": "2026-11-06",
+    "yemekler": [
+      {
+        "kaynak_metin": "KAŞARLI DOMATES ÇORBA (110 cal)",
+        "enerji": 110,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "ŞEHRİYELİ GÜVEÇ (280 cal)",
+        "enerji": 280,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "ZEYİNYAĞLI TÜRLÜ (310 cal)",
+        "enerji": 310,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "MEVSİM SALATA (110 cal)",
+        "enerji": 110,
+        "birim": "cal"
+      }
+    ],
+    "kaynak_toplam": null,
+    "hesaplanan_toplam": 810,
+    "birim": "Kaynakta cal; kcal olarak standartlaştırılmadı",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "İYTE",
+    "tarih": "2026-11-09",
+    "yemekler": [
+      {
+        "kaynak_metin": "NANELİ YOĞURT ÇORBA (105 cal)",
+        "enerji": 105,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "ETLİ KURU FASULYE (275 cal)",
+        "enerji": 275,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "ŞEHRİYELİ PİRİNÇ PİLAVI (340 cal)",
+        "enerji": 340,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "KARIŞIK TURŞU (20 cal)",
+        "enerji": 20,
+        "birim": "cal"
+      }
+    ],
+    "kaynak_toplam": null,
+    "hesaplanan_toplam": 740,
+    "birim": "Kaynakta cal; kcal olarak standartlaştırılmadı",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "İYTE",
+    "tarih": "2026-11-10",
+    "yemekler": [
+      {
+        "kaynak_metin": "HAVUÇLU MISIR ÇORBA (110 cal)",
+        "enerji": 110,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "KIYMALI KAŞ. FIRIN PATATES (310 cal)",
+        "enerji": 310,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "ŞEHRİYELİ BULGUR PİLAVI (345 cal)",
+        "enerji": 345,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "PEMBE SULTAN (115 cal)",
+        "enerji": 115,
+        "birim": "cal"
+      }
+    ],
+    "kaynak_toplam": null,
+    "hesaplanan_toplam": 880,
+    "birim": "Kaynakta cal; kcal olarak standartlaştırılmadı",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "İYTE",
+    "tarih": "2026-11-11",
+    "yemekler": [
+      {
+        "kaynak_metin": "KREMALI MANTAR ÇORBA (150 cal)",
+        "enerji": 150,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "GAR. ROSTO KÖFTE (300 cal)",
+        "enerji": 300,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "KISIR (325 cal)",
+        "enerji": 325,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "PORTAKALLI REVANİ (320 cal)",
+        "enerji": 320,
+        "birim": "cal"
+      }
+    ],
+    "kaynak_toplam": null,
+    "hesaplanan_toplam": 1095,
+    "birim": "Kaynakta cal; kcal olarak standartlaştırılmadı",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "İYTE",
+    "tarih": "2026-11-12",
+    "yemekler": [
+      {
+        "kaynak_metin": "MERCİMEK ÇORBA (150 cal)",
+        "enerji": 150,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "MANTARLI TAVUK SOTE (275 cal)",
+        "enerji": 275,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "ŞEHRİYELİ PİRİNÇ PİLAVI (340 cal)",
+        "enerji": 340,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "AYRAN (66 cal)",
+        "enerji": 66,
+        "birim": "cal"
+      }
+    ],
+    "kaynak_toplam": null,
+    "hesaplanan_toplam": 831,
+    "birim": "Kaynakta cal; kcal olarak standartlaştırılmadı",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "İYTE",
+    "tarih": "2026-11-13",
+    "yemekler": [
+      {
+        "kaynak_metin": "YAYLA ÇORBA (90 cal)",
+        "enerji": 90,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "TAS KEBABI (280 cal)",
+        "enerji": 280,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "SU BÖREĞİ (380 cal)",
+        "enerji": 380,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "MEYVE",
+        "enerji": null,
+        "birim": null
+      }
+    ],
+    "kaynak_toplam": null,
+    "hesaplanan_toplam": null,
+    "birim": "Kaynakta cal; kcal olarak standartlaştırılmadı",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "İYTE",
+    "tarih": "2026-11-16",
+    "yemekler": [
+      {
+        "kaynak_metin": "TARHANA ÇORBA (90 cal)",
+        "enerji": 90,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "ETLİ NOHUT (285 cal)",
+        "enerji": 285,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "BULGUR PİLAVI (345 cal)",
+        "enerji": 345,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "MEYVE",
+        "enerji": null,
+        "birim": null
+      }
+    ],
+    "kaynak_toplam": null,
+    "hesaplanan_toplam": null,
+    "birim": "Kaynakta cal; kcal olarak standartlaştırılmadı",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "İYTE",
+    "tarih": "2026-11-17",
+    "yemekler": [
+      {
+        "kaynak_metin": "EZOGELİN ÇORBA (130 cal)",
+        "enerji": 130,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "KIYMALI MENGEN MUSAKKA (285 cal)",
+        "enerji": 285,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "SADE PİRİNÇ PİLAVI (340 cal)",
+        "enerji": 340,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "CACIK (80 cal)",
+        "enerji": 80,
+        "birim": "cal"
+      }
+    ],
+    "kaynak_toplam": null,
+    "hesaplanan_toplam": 835,
+    "birim": "Kaynakta cal; kcal olarak standartlaştırılmadı",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "İYTE",
+    "tarih": "2026-11-18",
+    "yemekler": [
+      {
+        "kaynak_metin": "DOM. ŞEHRİYE ÇORBA (125 cal)",
+        "enerji": 125,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "SEBZELİ MİSKET KÖFTE (295 cal)",
+        "enerji": 295,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "PEY. MAYDANOZLU ERİŞTE (350 cal)",
+        "enerji": 350,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "KAR TATLISI (285 cal)",
+        "enerji": 285,
+        "birim": "cal"
+      }
+    ],
+    "kaynak_toplam": null,
+    "hesaplanan_toplam": 1055,
+    "birim": "Kaynakta cal; kcal olarak standartlaştırılmadı",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "İYTE",
+    "tarih": "2026-11-19",
+    "yemekler": [
+      {
+        "kaynak_metin": "BROKOLİ ÇORBA (110 cal)",
+        "enerji": 110,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "TAVUK FAJİTA (305 cal)",
+        "enerji": 305,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "ŞEHRİYELİ PİRİNÇ PİLAVI (340 cal)",
+        "enerji": 340,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "AYRAN (66 cal)",
+        "enerji": 66,
+        "birim": "cal"
+      }
+    ],
+    "kaynak_toplam": null,
+    "hesaplanan_toplam": 821,
+    "birim": "Kaynakta cal; kcal olarak standartlaştırılmadı",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "İYTE",
+    "tarih": "2026-11-20",
+    "yemekler": [
+      {
+        "kaynak_metin": "MERCİMEK ÇORBA (150 cal)",
+        "enerji": 150,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "SALATA GARNİLİ BALIK TAVA (255 cal)",
+        "enerji": 255,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "BARBUNYA PİLAKİ (220 cal)",
+        "enerji": 220,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "İRMİK HELVASI (360 cal)",
+        "enerji": 360,
+        "birim": "cal"
+      }
+    ],
+    "kaynak_toplam": null,
+    "hesaplanan_toplam": 985,
+    "birim": "Kaynakta cal; kcal olarak standartlaştırılmadı",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "İYTE",
+    "tarih": "2026-11-23",
+    "yemekler": [
+      {
+        "kaynak_metin": "KAŞARLI DOMATES ÇORBA (110 cal)",
+        "enerji": 110,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "SEBZELİ TAVUK DÖNER (310 cal)",
+        "enerji": 310,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "ERİŞTE (325 cal)",
+        "enerji": 325,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "AYRAN (66 cal)",
+        "enerji": 66,
+        "birim": "cal"
+      }
+    ],
+    "kaynak_toplam": null,
+    "hesaplanan_toplam": 811,
+    "birim": "Kaynakta cal; kcal olarak standartlaştırılmadı",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "İYTE",
+    "tarih": "2026-11-24",
+    "yemekler": [
+      {
+        "kaynak_metin": "DÜĞÜN ÇORBA (145 cal)",
+        "enerji": 145,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "ETLİ KURU FASULYE (275 cal)",
+        "enerji": 275,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "ŞEHRİYELİ PİRİNÇ PİLAVI (340 cal)",
+        "enerji": 340,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "HAVUÇ TARATOR",
+        "enerji": null,
+        "birim": null
+      }
+    ],
+    "kaynak_toplam": null,
+    "hesaplanan_toplam": null,
+    "birim": "Kaynakta cal; kcal olarak standartlaştırılmadı",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "İYTE",
+    "tarih": "2026-11-25",
+    "yemekler": [
+      {
+        "kaynak_metin": "NANELİ YOĞURT ÇORBA (105 cal)",
+        "enerji": 105,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "İZMİR KÖFTE (310 cal)",
+        "enerji": 310,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "SEBZELİ BULGUR PİLAVI (345 cal)",
+        "enerji": 345,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "MEVSİM SALATA (110 cal)",
+        "enerji": 110,
+        "birim": "cal"
+      }
+    ],
+    "kaynak_toplam": null,
+    "hesaplanan_toplam": 870,
+    "birim": "Kaynakta cal; kcal olarak standartlaştırılmadı",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "İYTE",
+    "tarih": "2026-11-26",
+    "yemekler": [
+      {
+        "kaynak_metin": "TAVUK SUYU ÇORBA (80 cal)",
+        "enerji": 80,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "KIYMALI BEZELYE YEMEĞİ (190 cal)",
+        "enerji": 190,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "PİRİNÇ PİLAVI (340 cal)",
+        "enerji": 340,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "BROWNİ (285 cal)",
+        "enerji": 285,
+        "birim": "cal"
+      }
+    ],
+    "kaynak_toplam": null,
+    "hesaplanan_toplam": 895,
+    "birim": "Kaynakta cal; kcal olarak standartlaştırılmadı",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "İYTE",
+    "tarih": "2026-11-27",
+    "yemekler": [
+      {
+        "kaynak_metin": "TUTMAÇ ÇORBA (130 cal)",
+        "enerji": 130,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "ANKARA TAVA (375 cal)",
+        "enerji": 375,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "KARIŞIK KIZARTMA (310 cal)",
+        "enerji": 310,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "MEYVE",
+        "enerji": null,
+        "birim": null
+      }
+    ],
+    "kaynak_toplam": null,
+    "hesaplanan_toplam": null,
+    "birim": "Kaynakta cal; kcal olarak standartlaştırılmadı",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "İYTE",
+    "tarih": "2026-11-30",
+    "yemekler": [
+      {
+        "kaynak_metin": "MERCİMEK ÇORBA (150 cal)",
+        "enerji": 150,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "KIYMALI TAZE FASULYE (230 cal)",
+        "enerji": 230,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "PİRİNÇ PİLAVI (340 cal)",
+        "enerji": 340,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "YOĞURT (146 cal)",
+        "enerji": 146,
+        "birim": "cal"
+      }
+    ],
+    "kaynak_toplam": null,
+    "hesaplanan_toplam": 866,
+    "birim": "Kaynakta cal; kcal olarak standartlaştırılmadı",
+    "ekmek_kapsami": "Belirtilmemiş"
+  }
+]

@@ -1,0 +1,821 @@
+[
+  {
+    "universite": "İzmir Ekonomi",
+    "tarih": "2026-11-02",
+    "yemekler": [
+      "Kremalı brokoli çorba",
+      "Bodrum köfte-saman patates",
+      "Zeytinyağlı pırasa",
+      "Pirinç pilavı",
+      "Erişte",
+      "Vişneli ekmek kadayıfı",
+      "Meyve",
+      "Pancar salatası",
+      "Mevsim salata",
+      "Havuç tarator"
+    ],
+    "urun_kcal": [
+      130,
+      312,
+      130,
+      200,
+      190,
+      350,
+      114,
+      120,
+      59,
+      90
+    ],
+    "kaynak_toplam": 1695,
+    "hesaplanan_tum_satirlar_toplami": 1695,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş",
+    "enerji_kapsami": "Listelenen 10 kalemin tamamı; tüketilen tek öğün değil",
+    "standart_ogun_karsilastirmasina_uygun": false,
+    "kaynak_turu": "Kullanıcıdan menü panosu fotoğrafı",
+    "kaynak_dosyalar": [
+      "Ekonomi_Kasim_2026_Menu_Fotograf_1.jpeg",
+      "Ekonomi_Kasim_2026_Menu_Fotograf_2.jpeg"
+    ]
+  },
+  {
+    "universite": "İzmir Ekonomi",
+    "tarih": "2026-11-03",
+    "yemekler": [
+      "Sebzeli tel şehriye çorba",
+      "Soya soslu piliç kavurma",
+      "Zeytinyağlı kereviz",
+      "Makarna kavurması",
+      "Sebzeli pirinç pilavı",
+      "Meyveli magnolya",
+      "Meyve",
+      "Bakliyat salatası",
+      "Mevsim salatası",
+      "Yoğurtlu biber"
+    ],
+    "urun_kcal": [
+      170,
+      295,
+      140,
+      190,
+      210,
+      250,
+      114,
+      225,
+      59,
+      90
+    ],
+    "kaynak_toplam": 1743,
+    "hesaplanan_tum_satirlar_toplami": 1743,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş",
+    "enerji_kapsami": "Listelenen 10 kalemin tamamı; tüketilen tek öğün değil",
+    "standart_ogun_karsilastirmasina_uygun": false,
+    "kaynak_turu": "Kullanıcıdan menü panosu fotoğrafı",
+    "kaynak_dosyalar": [
+      "Ekonomi_Kasim_2026_Menu_Fotograf_1.jpeg",
+      "Ekonomi_Kasim_2026_Menu_Fotograf_2.jpeg"
+    ]
+  },
+  {
+    "universite": "İzmir Ekonomi",
+    "tarih": "2026-11-04",
+    "yemekler": [
+      "Antep çorba",
+      "Kıymalı biber dolma",
+      "Manisa usulü nohut",
+      "Peynirli börek",
+      "Şehriyeli bulgur pilavı",
+      "Limonlu irmik tatlısı",
+      "Meyve",
+      "Sebze buketi",
+      "Mevsim salatası",
+      "Yoğurt"
+    ],
+    "urun_kcal": [
+      150,
+      330,
+      250,
+      190,
+      185,
+      280,
+      114,
+      145,
+      59,
+      90
+    ],
+    "kaynak_toplam": 1793,
+    "hesaplanan_tum_satirlar_toplami": 1793,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş",
+    "enerji_kapsami": "Listelenen 10 kalemin tamamı; tüketilen tek öğün değil",
+    "standart_ogun_karsilastirmasina_uygun": false,
+    "kaynak_turu": "Kullanıcıdan menü panosu fotoğrafı",
+    "kaynak_dosyalar": [
+      "Ekonomi_Kasim_2026_Menu_Fotograf_1.jpeg",
+      "Ekonomi_Kasim_2026_Menu_Fotograf_2.jpeg"
+    ]
+  },
+  {
+    "universite": "İzmir Ekonomi",
+    "tarih": "2026-11-05",
+    "yemekler": [
+      "Mercimek çorba",
+      "Tavuk ızgara-soğanlama",
+      "Sebze güveç",
+      "Erişte",
+      "Pirinç pilavı",
+      "Kazandibi",
+      "Meyve",
+      "Acılı ezme",
+      "Mevsim salatası",
+      "Ayranaşı"
+    ],
+    "urun_kcal": [
+      140,
+      345,
+      145,
+      190,
+      200,
+      220,
+      114,
+      133,
+      59,
+      90
+    ],
+    "kaynak_toplam": 1636,
+    "hesaplanan_tum_satirlar_toplami": 1636,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş",
+    "enerji_kapsami": "Listelenen 10 kalemin tamamı; tüketilen tek öğün değil",
+    "standart_ogun_karsilastirmasina_uygun": false,
+    "kaynak_turu": "Kullanıcıdan menü panosu fotoğrafı",
+    "kaynak_dosyalar": [
+      "Ekonomi_Kasim_2026_Menu_Fotograf_1.jpeg",
+      "Ekonomi_Kasim_2026_Menu_Fotograf_2.jpeg"
+    ]
+  },
+  {
+    "universite": "İzmir Ekonomi",
+    "tarih": "2026-11-06",
+    "yemekler": [
+      "Domates çorbası",
+      "Kayseri yağlama",
+      "Zeytinyağlı kabak yemeği",
+      "Meyhane pilavı",
+      "Makarna",
+      "Kakaolu ıslak kek",
+      "Meyve",
+      "Piyaz",
+      "Mevsim salatası",
+      "Atom"
+    ],
+    "urun_kcal": [
+      120,
+      380,
+      180,
+      185,
+      190,
+      254,
+      114,
+      195,
+      59,
+      90
+    ],
+    "kaynak_toplam": 1767,
+    "hesaplanan_tum_satirlar_toplami": 1767,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş",
+    "enerji_kapsami": "Listelenen 10 kalemin tamamı; tüketilen tek öğün değil",
+    "standart_ogun_karsilastirmasina_uygun": false,
+    "kaynak_turu": "Kullanıcıdan menü panosu fotoğrafı",
+    "kaynak_dosyalar": [
+      "Ekonomi_Kasim_2026_Menu_Fotograf_1.jpeg",
+      "Ekonomi_Kasim_2026_Menu_Fotograf_2.jpeg"
+    ]
+  },
+  {
+    "universite": "İzmir Ekonomi",
+    "tarih": "2026-11-09",
+    "yemekler": [
+      "Ezogelin çorba",
+      "Çıtır tavuk-patates",
+      "Zeytinyağlı barbunya",
+      "Arabiatta soslu makarna",
+      "Pirinç pilavı",
+      "Gelin tatlısı",
+      "Meyve",
+      "Kısır",
+      "Mevsim salata",
+      "Haydari"
+    ],
+    "urun_kcal": [
+      140,
+      345,
+      183,
+      210,
+      200,
+      228,
+      114,
+      230,
+      59,
+      90
+    ],
+    "kaynak_toplam": 1799,
+    "hesaplanan_tum_satirlar_toplami": 1799,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş",
+    "enerji_kapsami": "Listelenen 10 kalemin tamamı; tüketilen tek öğün değil",
+    "standart_ogun_karsilastirmasina_uygun": false,
+    "kaynak_turu": "Kullanıcıdan menü panosu fotoğrafı",
+    "kaynak_dosyalar": [
+      "Ekonomi_Kasim_2026_Menu_Fotograf_1.jpeg",
+      "Ekonomi_Kasim_2026_Menu_Fotograf_2.jpeg"
+    ]
+  },
+  {
+    "universite": "İzmir Ekonomi",
+    "tarih": "2026-11-10",
+    "yemekler": [
+      "Sebze çorba",
+      "Kıymalı tirit",
+      "Zeytinyağlı karnabahar",
+      "Bulgur pilavı",
+      "Erişte",
+      "Tiramisu",
+      "Meyve",
+      "Zeytinyağlı ıspanak",
+      "Mevsim salata",
+      "Yoğurtlu köz patlıcan"
+    ],
+    "urun_kcal": [
+      140,
+      362,
+      130,
+      185,
+      190,
+      300,
+      114,
+      130,
+      59,
+      90
+    ],
+    "kaynak_toplam": 1700,
+    "hesaplanan_tum_satirlar_toplami": 1700,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş",
+    "enerji_kapsami": "Listelenen 10 kalemin tamamı; tüketilen tek öğün değil",
+    "standart_ogun_karsilastirmasina_uygun": false,
+    "kaynak_turu": "Kullanıcıdan menü panosu fotoğrafı",
+    "kaynak_dosyalar": [
+      "Ekonomi_Kasim_2026_Menu_Fotograf_1.jpeg",
+      "Ekonomi_Kasim_2026_Menu_Fotograf_2.jpeg"
+    ]
+  },
+  {
+    "universite": "İzmir Ekonomi",
+    "tarih": "2026-11-11",
+    "yemekler": [
+      "Tutmaç çorba",
+      "Fırında piliç baget",
+      "Patlıcan çığırtma",
+      "Pirinç pilavı",
+      "Makarna",
+      "Supangle",
+      "Meyve",
+      "Buğday salatası",
+      "Mevsim salatası",
+      "Cunda mezesi"
+    ],
+    "urun_kcal": [
+      185,
+      350,
+      180,
+      200,
+      195,
+      290,
+      114,
+      195,
+      59,
+      90
+    ],
+    "kaynak_toplam": 1858,
+    "hesaplanan_tum_satirlar_toplami": 1858,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş",
+    "enerji_kapsami": "Listelenen 10 kalemin tamamı; tüketilen tek öğün değil",
+    "standart_ogun_karsilastirmasina_uygun": false,
+    "kaynak_turu": "Kullanıcıdan menü panosu fotoğrafı",
+    "kaynak_dosyalar": [
+      "Ekonomi_Kasim_2026_Menu_Fotograf_1.jpeg",
+      "Ekonomi_Kasim_2026_Menu_Fotograf_2.jpeg"
+    ]
+  },
+  {
+    "universite": "İzmir Ekonomi",
+    "tarih": "2026-11-12",
+    "yemekler": [
+      "Süzme mercimek çorba",
+      "Kadınbudu köfte-patates garn.",
+      "Kuru fasülye yemeği",
+      "Şehriyeli bulgur",
+      "Sebzeli makarna",
+      "Fırın sütlaç",
+      "Meyve",
+      "Havuç kavurma",
+      "Mevsim salatası",
+      "Bitlis cacığı"
+    ],
+    "urun_kcal": [
+      140,
+      320,
+      295,
+      185,
+      200,
+      304,
+      114,
+      120,
+      59,
+      90
+    ],
+    "kaynak_toplam": 1827,
+    "hesaplanan_tum_satirlar_toplami": 1827,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş",
+    "enerji_kapsami": "Listelenen 10 kalemin tamamı; tüketilen tek öğün değil",
+    "standart_ogun_karsilastirmasina_uygun": false,
+    "kaynak_turu": "Kullanıcıdan menü panosu fotoğrafı",
+    "kaynak_dosyalar": [
+      "Ekonomi_Kasim_2026_Menu_Fotograf_1.jpeg",
+      "Ekonomi_Kasim_2026_Menu_Fotograf_2.jpeg"
+    ]
+  },
+  {
+    "universite": "İzmir Ekonomi",
+    "tarih": "2026-11-13",
+    "yemekler": [
+      "Arpa şehriye çorba",
+      "Tavuk döner-patates garn.",
+      "Kabak sandal",
+      "Pirinç pilavı",
+      "Soslu makarna",
+      "Revani",
+      "Meyve",
+      "Çiğköfte",
+      "Mevsim salata",
+      "Alman salatası"
+    ],
+    "urun_kcal": [
+      170,
+      290,
+      180,
+      200,
+      210,
+      300,
+      114,
+      180,
+      59,
+      200
+    ],
+    "kaynak_toplam": 1903,
+    "hesaplanan_tum_satirlar_toplami": 1903,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş",
+    "enerji_kapsami": "Listelenen 10 kalemin tamamı; tüketilen tek öğün değil",
+    "standart_ogun_karsilastirmasina_uygun": false,
+    "kaynak_turu": "Kullanıcıdan menü panosu fotoğrafı",
+    "kaynak_dosyalar": [
+      "Ekonomi_Kasim_2026_Menu_Fotograf_1.jpeg",
+      "Ekonomi_Kasim_2026_Menu_Fotograf_2.jpeg"
+    ]
+  },
+  {
+    "universite": "İzmir Ekonomi",
+    "tarih": "2026-11-16",
+    "yemekler": [
+      "Düğün çorba",
+      "Sucuklu kuru fasülye",
+      "Zeytinyağlı brokoli yemeği",
+      "Pirinç pilavı",
+      "Domatesli erişte",
+      "Kemalpaşa tatlısı",
+      "Meyve",
+      "Pancarlı kısır",
+      "Mevsim salatası",
+      "Atom"
+    ],
+    "urun_kcal": [
+      154,
+      310,
+      150,
+      200,
+      200,
+      300,
+      114,
+      230,
+      59,
+      90
+    ],
+    "kaynak_toplam": 1807,
+    "hesaplanan_tum_satirlar_toplami": 1807,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş",
+    "enerji_kapsami": "Listelenen 10 kalemin tamamı; tüketilen tek öğün değil",
+    "standart_ogun_karsilastirmasina_uygun": false,
+    "kaynak_turu": "Kullanıcıdan menü panosu fotoğrafı",
+    "kaynak_dosyalar": [
+      "Ekonomi_Kasim_2026_Menu_Fotograf_1.jpeg",
+      "Ekonomi_Kasim_2026_Menu_Fotograf_2.jpeg"
+    ]
+  },
+  {
+    "universite": "İzmir Ekonomi",
+    "tarih": "2026-11-17",
+    "yemekler": [
+      "Süleymaniye çorba",
+      "Keşkekli lokma köfte",
+      "Sebze graten",
+      "Arpa şehriye pilavı",
+      "Nohutlu bulgur pilavı",
+      "Türk kahveli kazandibi",
+      "Meyve",
+      "Zeytinyağlı bezelye",
+      "Mevsim salata",
+      "Pembe sultan"
+    ],
+    "urun_kcal": [
+      140,
+      350,
+      145,
+      190,
+      200,
+      220,
+      114,
+      197,
+      59,
+      90
+    ],
+    "kaynak_toplam": 1705,
+    "hesaplanan_tum_satirlar_toplami": 1705,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş",
+    "enerji_kapsami": "Listelenen 10 kalemin tamamı; tüketilen tek öğün değil",
+    "standart_ogun_karsilastirmasina_uygun": false,
+    "kaynak_turu": "Kullanıcıdan menü panosu fotoğrafı",
+    "kaynak_dosyalar": [
+      "Ekonomi_Kasim_2026_Menu_Fotograf_1.jpeg",
+      "Ekonomi_Kasim_2026_Menu_Fotograf_2.jpeg"
+    ]
+  },
+  {
+    "universite": "İzmir Ekonomi",
+    "tarih": "2026-11-18",
+    "yemekler": [
+      "Tarhana çorba",
+      "Sebzeli tavuk graten",
+      "Taze fasulye yemeği",
+      "Makarna",
+      "Pirinç pilavı",
+      "Kıbrıs tatlısı",
+      "Meyve",
+      "Zeytinyağlı ot kavurma",
+      "Mevsim salatası",
+      "Kuru cacık"
+    ],
+    "urun_kcal": [
+      145,
+      325,
+      138,
+      190,
+      200,
+      360,
+      114,
+      190,
+      59,
+      90
+    ],
+    "kaynak_toplam": 1811,
+    "hesaplanan_tum_satirlar_toplami": 1811,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş",
+    "enerji_kapsami": "Listelenen 10 kalemin tamamı; tüketilen tek öğün değil",
+    "standart_ogun_karsilastirmasina_uygun": false,
+    "kaynak_turu": "Kullanıcıdan menü panosu fotoğrafı",
+    "kaynak_dosyalar": [
+      "Ekonomi_Kasim_2026_Menu_Fotograf_1.jpeg",
+      "Ekonomi_Kasim_2026_Menu_Fotograf_2.jpeg"
+    ]
+  },
+  {
+    "universite": "İzmir Ekonomi",
+    "tarih": "2026-11-19",
+    "yemekler": [
+      "İzmir çorba",
+      "Kıymalı karışık dolma",
+      "Bezelye yemeği",
+      "Peynirli rulo börek",
+      "Erişte",
+      "Damla sakızlı muhallebi",
+      "Meyve",
+      "Pancar turşusu",
+      "Mevsim salatası",
+      "Yoğurtlu köz biber"
+    ],
+    "urun_kcal": [
+      165,
+      330,
+      197,
+      190,
+      190,
+      280,
+      114,
+      120,
+      59,
+      90
+    ],
+    "kaynak_toplam": 1735,
+    "hesaplanan_tum_satirlar_toplami": 1735,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş",
+    "enerji_kapsami": "Listelenen 10 kalemin tamamı; tüketilen tek öğün değil",
+    "standart_ogun_karsilastirmasina_uygun": false,
+    "kaynak_turu": "Kullanıcıdan menü panosu fotoğrafı",
+    "kaynak_dosyalar": [
+      "Ekonomi_Kasim_2026_Menu_Fotograf_1.jpeg",
+      "Ekonomi_Kasim_2026_Menu_Fotograf_2.jpeg"
+    ]
+  },
+  {
+    "universite": "İzmir Ekonomi",
+    "tarih": "2026-11-20",
+    "yemekler": [
+      "Köz patlıcan çorba",
+      "Piliç şnitzel-patates garn.",
+      "Börülce yemeği",
+      "Pirinç pilavı",
+      "Makarna",
+      "Islak kek",
+      "Meyve",
+      "Zeytinyağlı nohut salatası",
+      "Mevsim salata",
+      "Cunda meze"
+    ],
+    "urun_kcal": [
+      153,
+      350,
+      185,
+      200,
+      190,
+      254,
+      114,
+      250,
+      59,
+      90
+    ],
+    "kaynak_toplam": 1845,
+    "hesaplanan_tum_satirlar_toplami": 1845,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş",
+    "enerji_kapsami": "Listelenen 10 kalemin tamamı; tüketilen tek öğün değil",
+    "standart_ogun_karsilastirmasina_uygun": false,
+    "kaynak_turu": "Kullanıcıdan menü panosu fotoğrafı",
+    "kaynak_dosyalar": [
+      "Ekonomi_Kasim_2026_Menu_Fotograf_1.jpeg",
+      "Ekonomi_Kasim_2026_Menu_Fotograf_2.jpeg"
+    ]
+  },
+  {
+    "universite": "İzmir Ekonomi",
+    "tarih": "2026-11-23",
+    "yemekler": [
+      "Sebze çorba",
+      "Kıymalı çökertme kebabı",
+      "Çıtır kabak-dip soslu",
+      "Sebzeli bulgur pilavı",
+      "Makarna kavurma",
+      "Çerkez tatlısı",
+      "Meyve",
+      "Tahinli ezo",
+      "Mevsim salatası",
+      "Atom"
+    ],
+    "urun_kcal": [
+      140,
+      320,
+      150,
+      185,
+      190,
+      300,
+      114,
+      180,
+      59,
+      90
+    ],
+    "kaynak_toplam": 1728,
+    "hesaplanan_tum_satirlar_toplami": 1728,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş",
+    "enerji_kapsami": "Listelenen 10 kalemin tamamı; tüketilen tek öğün değil",
+    "standart_ogun_karsilastirmasina_uygun": false,
+    "kaynak_turu": "Kullanıcıdan menü panosu fotoğrafı",
+    "kaynak_dosyalar": [
+      "Ekonomi_Kasim_2026_Menu_Fotograf_1.jpeg",
+      "Ekonomi_Kasim_2026_Menu_Fotograf_2.jpeg"
+    ]
+  },
+  {
+    "universite": "İzmir Ekonomi",
+    "tarih": "2026-11-24",
+    "yemekler": [
+      "Sütlü domates çorba",
+      "Piliç topkapı",
+      "Karnabahar yemeği",
+      "Soslu makarna",
+      "Peynirli börek-",
+      "İrmik helvası",
+      "Meyve",
+      "Zeytinyağlı kabak kalye",
+      "Mevsim salatası",
+      "Yoğurt"
+    ],
+    "urun_kcal": [
+      120,
+      380,
+      130,
+      210,
+      190,
+      280,
+      114,
+      180,
+      59,
+      90
+    ],
+    "kaynak_toplam": 1753,
+    "hesaplanan_tum_satirlar_toplami": 1753,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş",
+    "enerji_kapsami": "Listelenen 10 kalemin tamamı; tüketilen tek öğün değil",
+    "standart_ogun_karsilastirmasina_uygun": false,
+    "kaynak_turu": "Kullanıcıdan menü panosu fotoğrafı",
+    "kaynak_dosyalar": [
+      "Ekonomi_Kasim_2026_Menu_Fotograf_1.jpeg",
+      "Ekonomi_Kasim_2026_Menu_Fotograf_2.jpeg"
+    ]
+  },
+  {
+    "universite": "İzmir Ekonomi",
+    "tarih": "2026-11-25",
+    "yemekler": [
+      "Kesme çorbası",
+      "Tire köfte",
+      "Kuru fasülye yemeği",
+      "Sebzeli pirinç pilavı",
+      "Makarna",
+      "Peynir tatlısı",
+      "Meyve",
+      "Çiğ köfte",
+      "Mevsim salatası",
+      "Kuru cacık"
+    ],
+    "urun_kcal": [
+      185,
+      330,
+      295,
+      210,
+      190,
+      300,
+      114,
+      180,
+      59,
+      90
+    ],
+    "kaynak_toplam": 1953,
+    "hesaplanan_tum_satirlar_toplami": 1953,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş",
+    "enerji_kapsami": "Listelenen 10 kalemin tamamı; tüketilen tek öğün değil",
+    "standart_ogun_karsilastirmasina_uygun": false,
+    "kaynak_turu": "Kullanıcıdan menü panosu fotoğrafı",
+    "kaynak_dosyalar": [
+      "Ekonomi_Kasim_2026_Menu_Fotograf_1.jpeg",
+      "Ekonomi_Kasim_2026_Menu_Fotograf_2.jpeg"
+    ]
+  },
+  {
+    "universite": "İzmir Ekonomi",
+    "tarih": "2026-11-26",
+    "yemekler": [
+      "Tarhana çorba",
+      "Terbiyeli tavuk haşlama",
+      "Patlıcan yemeği",
+      "Domatesli bulgur pilavı",
+      "Fırın makarna",
+      "Orman meyveli magnolya",
+      "Meyve",
+      "Yeşil mercimek salatası",
+      "Mevsim salata",
+      "Kabak tarator"
+    ],
+    "urun_kcal": [
+      145,
+      345,
+      180,
+      200,
+      285,
+      250,
+      114,
+      195,
+      59,
+      90
+    ],
+    "kaynak_toplam": 1863,
+    "hesaplanan_tum_satirlar_toplami": 1863,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş",
+    "enerji_kapsami": "Listelenen 10 kalemin tamamı; tüketilen tek öğün değil",
+    "standart_ogun_karsilastirmasina_uygun": false,
+    "kaynak_turu": "Kullanıcıdan menü panosu fotoğrafı",
+    "kaynak_dosyalar": [
+      "Ekonomi_Kasim_2026_Menu_Fotograf_1.jpeg",
+      "Ekonomi_Kasim_2026_Menu_Fotograf_2.jpeg"
+    ]
+  },
+  {
+    "universite": "İzmir Ekonomi",
+    "tarih": "2026-11-27",
+    "yemekler": [
+      "İzmir çorba",
+      "Karışık pizza-patates cips",
+      "Yeşil mercimek yemeği",
+      "Arabiatta soslu penne",
+      "Pirinç pilavı",
+      "Trileçe",
+      "Meyve",
+      "Zeytinyağlı brokoli",
+      "Mevsim salata",
+      "Hardallı patates"
+    ],
+    "urun_kcal": [
+      165,
+      330,
+      224,
+      210,
+      200,
+      227,
+      114,
+      90,
+      59,
+      200
+    ],
+    "kaynak_toplam": 1819,
+    "hesaplanan_tum_satirlar_toplami": 1819,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş",
+    "enerji_kapsami": "Listelenen 10 kalemin tamamı; tüketilen tek öğün değil",
+    "standart_ogun_karsilastirmasina_uygun": false,
+    "kaynak_turu": "Kullanıcıdan menü panosu fotoğrafı",
+    "kaynak_dosyalar": [
+      "Ekonomi_Kasim_2026_Menu_Fotograf_1.jpeg",
+      "Ekonomi_Kasim_2026_Menu_Fotograf_2.jpeg"
+    ]
+  },
+  {
+    "universite": "İzmir Ekonomi",
+    "tarih": "2026-11-30",
+    "yemekler": [
+      "Mercimek çorba",
+      "Hünkar beğendi (Kıymalı)",
+      "Zeytinyağlı bezelye",
+      "Pirinç pilavı",
+      "Bulgur pilavı",
+      "Krem şokola",
+      "Meyve",
+      "Acılı ezme",
+      "Mevsim salata",
+      "Havuç tarator"
+    ],
+    "urun_kcal": [
+      140,
+      322,
+      197,
+      200,
+      185,
+      241,
+      114,
+      133,
+      59,
+      90
+    ],
+    "kaynak_toplam": 1681,
+    "hesaplanan_tum_satirlar_toplami": 1681,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş",
+    "enerji_kapsami": "Listelenen 10 kalemin tamamı; tüketilen tek öğün değil",
+    "standart_ogun_karsilastirmasina_uygun": false,
+    "kaynak_turu": "Kullanıcıdan menü panosu fotoğrafı",
+    "kaynak_dosyalar": [
+      "Ekonomi_Kasim_2026_Menu_Fotograf_1.jpeg",
+      "Ekonomi_Kasim_2026_Menu_Fotograf_2.jpeg"
+    ]
+  }
+]

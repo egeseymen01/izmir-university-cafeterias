@@ -1,0 +1,275 @@
+[
+  {
+    "universite": "Bakırçay",
+    "tarih": "2026-11-02",
+    "yemekler": [
+      "Et döner",
+      "Pirinç pilavı",
+      "Mercimek çorba",
+      "Ayran-Salata"
+    ],
+    "kaynak_toplam": 1415,
+    "birim": "kkal",
+    "ekmek_kapsami": "100 g ekmek, 256 kkal dahil"
+  },
+  {
+    "universite": "Bakırçay",
+    "tarih": "2026-11-03",
+    "yemekler": [
+      "Çıtır tavuk",
+      "Soslu makarna",
+      "Anadolu çorbası",
+      "Pembe sultan"
+    ],
+    "kaynak_toplam": 1270,
+    "birim": "kkal",
+    "ekmek_kapsami": "100 g ekmek, 256 kkal dahil"
+  },
+  {
+    "universite": "Bakırçay",
+    "tarih": "2026-11-04",
+    "yemekler": [
+      "Yoğurtlu ıspanak",
+      "Peynirli kol böreği",
+      "Düğün çorbası",
+      "Islak kek"
+    ],
+    "kaynak_toplam": 1395,
+    "birim": "kkal",
+    "ekmek_kapsami": "100 g ekmek, 256 kkal dahil"
+  },
+  {
+    "universite": "Bakırçay",
+    "tarih": "2026-11-05",
+    "yemekler": [
+      "Elbasan tava",
+      "Yoğurtlu karışık kızartma",
+      "Şehriye çorba",
+      "Muz"
+    ],
+    "kaynak_toplam": 1380,
+    "birim": "kkal",
+    "ekmek_kapsami": "100 g ekmek, 256 kkal dahil"
+  },
+  {
+    "universite": "Bakırçay",
+    "tarih": "2026-11-06",
+    "yemekler": [
+      "Köri soslu tavuk",
+      "Soslu spagetti",
+      "Tarhana çorbası",
+      "Coleslow salata"
+    ],
+    "kaynak_toplam": 1125,
+    "birim": "kkal",
+    "ekmek_kapsami": "100 g ekmek, 256 kkal dahil"
+  },
+  {
+    "universite": "Bakırçay",
+    "tarih": "2026-11-09",
+    "yemekler": [
+      "Çıtır tavuk",
+      "Bolonez soslu makarna",
+      "Mercimek çorbası",
+      "Ayran"
+    ],
+    "kaynak_toplam": 1190,
+    "birim": "kkal",
+    "ekmek_kapsami": "100 g ekmek, 256 kkal dahil"
+  },
+  {
+    "universite": "Bakırçay",
+    "tarih": "2026-11-10",
+    "yemekler": [
+      "Çökertme kebabı",
+      "Ispanak graten",
+      "Kaşarlı domates çorba",
+      "Kakaolu muhallebi"
+    ],
+    "kaynak_toplam": 1245,
+    "birim": "kkal",
+    "ekmek_kapsami": "100 g ekmek, 256 kkal dahil"
+  },
+  {
+    "universite": "Bakırçay",
+    "tarih": "2026-11-11",
+    "yemekler": [
+      "Kıymalı karnabahar",
+      "Fırın makarna",
+      "Tarhana çorbası",
+      "Yoğurt"
+    ],
+    "kaynak_toplam": 1185,
+    "birim": "kkal",
+    "ekmek_kapsami": "100 g ekmek, 256 kkal dahil"
+  },
+  {
+    "universite": "Bakırçay",
+    "tarih": "2026-11-12",
+    "yemekler": [
+      "İzmir köfte",
+      "Mısırlı pirinç pilavı",
+      "Mantar çorba",
+      "Brokoli salatası"
+    ],
+    "kaynak_toplam": 1195,
+    "birim": "kkal",
+    "ekmek_kapsami": "100 g ekmek, 256 kkal dahil"
+  },
+  {
+    "universite": "Bakırçay",
+    "tarih": "2026-11-13",
+    "yemekler": [
+      "Biber dolması",
+      "Zyt. pırasa",
+      "Kremalı tavuk çorbası",
+      "Karışık komposto"
+    ],
+    "kaynak_toplam": 1125,
+    "birim": "kkal",
+    "ekmek_kapsami": "100 g ekmek, 256 kkal dahil"
+  },
+  {
+    "universite": "Bakırçay",
+    "tarih": "2026-11-16",
+    "yemekler": [
+      "Şinitzel + pat. kızartması",
+      "Spagetti",
+      "Tarhana çorbası",
+      "Ayran"
+    ],
+    "kaynak_toplam": 1140,
+    "birim": "kkal",
+    "ekmek_kapsami": "100 g ekmek, 256 kkal dahil"
+  },
+  {
+    "universite": "Bakırçay",
+    "tarih": "2026-11-17",
+    "yemekler": [
+      "Çoban kavurma",
+      "Pirinç pilavı",
+      "Mercimek çorba",
+      "Kalburabastı"
+    ],
+    "kaynak_toplam": 1410,
+    "birim": "kkal",
+    "ekmek_kapsami": "100 g ekmek, 256 kkal dahil"
+  },
+  {
+    "universite": "Bakırçay",
+    "tarih": "2026-11-18",
+    "yemekler": [
+      "Nohut",
+      "Bulgur pilavı",
+      "Yayla çorba",
+      "Karışık turşu"
+    ],
+    "kaynak_toplam": 1140,
+    "birim": "kkal",
+    "ekmek_kapsami": "100 g ekmek, 256 kkal dahil"
+  },
+  {
+    "universite": "Bakırçay",
+    "tarih": "2026-11-19",
+    "yemekler": [
+      "Püreli misket köfte",
+      "Napoliten soslu makarna",
+      "Tavuk suyu çorba",
+      "Mandalina"
+    ],
+    "kaynak_toplam": 1255,
+    "birim": "kkal",
+    "ekmek_kapsami": "100 g ekmek, 256 kkal dahil"
+  },
+  {
+    "universite": "Bakırçay",
+    "tarih": "2026-11-20",
+    "yemekler": [
+      "Tavuklu sultan kebabı",
+      "Zyt. barbunya pilaki",
+      "Düğün çorbası",
+      "Yoğurt"
+    ],
+    "kaynak_toplam": 1240,
+    "birim": "kkal",
+    "ekmek_kapsami": "100 g ekmek, 256 kkal dahil"
+  },
+  {
+    "universite": "Bakırçay",
+    "tarih": "2026-11-23",
+    "yemekler": [
+      "Mantı",
+      "Pırasa mücver",
+      "Ezogelin çorba",
+      "Portakal"
+    ],
+    "kaynak_toplam": 1040,
+    "birim": "kkal",
+    "ekmek_kapsami": "100 g ekmek, 256 kkal dahil"
+  },
+  {
+    "universite": "Bakırçay",
+    "tarih": "2026-11-24",
+    "yemekler": [
+      "Kağıt kebabı",
+      "Pirinç pilavı",
+      "Mercimek çorbası",
+      "Pembe sultan"
+    ],
+    "kaynak_toplam": 1325,
+    "birim": "kkal",
+    "ekmek_kapsami": "100 g ekmek, 256 kkal dahil"
+  },
+  {
+    "universite": "Bakırçay",
+    "tarih": "2026-11-25",
+    "yemekler": [
+      "Tavuk şiş + garnitür",
+      "Bulgur pilavı",
+      "Domates çorba",
+      "Meyveli pasta"
+    ],
+    "kaynak_toplam": 1410,
+    "birim": "kkal",
+    "ekmek_kapsami": "100 g ekmek, 256 kkal dahil"
+  },
+  {
+    "universite": "Bakırçay",
+    "tarih": "2026-11-26",
+    "yemekler": [
+      "Kadınbudu köfte + patates",
+      "Napoliten soslu makarna",
+      "Tavuk suyu çorba",
+      "Ayran"
+    ],
+    "kaynak_toplam": 1325,
+    "birim": "kkal",
+    "ekmek_kapsami": "100 g ekmek, 256 kkal dahil"
+  },
+  {
+    "universite": "Bakırçay",
+    "tarih": "2026-11-27",
+    "yemekler": [
+      "Fırın türlü",
+      "Peynirli börek",
+      "Tarhana çorbası",
+      "Yoğurt"
+    ],
+    "kaynak_toplam": 1180,
+    "birim": "kkal",
+    "ekmek_kapsami": "100 g ekmek, 256 kkal dahil"
+  },
+  {
+    "universite": "Bakırçay",
+    "tarih": "2026-11-30",
+    "yemekler": [
+      "Tavuk külbastı",
+      "Bulgur pilavı",
+      "Düğün çorbası",
+      "Yoğurt"
+    ],
+    "kaynak_toplam": 1150,
+    "birim": "kkal",
+    "ekmek_kapsami": "100 g ekmek, 256 kkal dahil"
+  }
+]

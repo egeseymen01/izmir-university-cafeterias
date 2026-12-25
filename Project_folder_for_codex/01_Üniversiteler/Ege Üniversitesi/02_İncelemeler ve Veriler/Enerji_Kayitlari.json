@@ -1,0 +1,392 @@
+[
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-01",
+    "yemekler": [
+      "KR. DOMATES ÇORBA",
+      "ETLİ MANTI",
+      "ŞAKŞUKA",
+      "SUPANGLE"
+    ],
+    "kaynak_toplam": 1350,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-02",
+    "yemekler": [
+      "ETLİ NOHUT",
+      "ŞEH. PİRİNÇ PİLAVI",
+      "YOĞURT",
+      "KARIŞIK TURŞU"
+    ],
+    "kaynak_toplam": 1250,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-03",
+    "yemekler": [
+      "MERCİMEK ÇORBASI",
+      "İZMİR KÖFTE",
+      "FES. SOS. MAKARNA",
+      "KAZANDİBİ"
+    ],
+    "kaynak_toplam": 1550,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-04",
+    "yemekler": [
+      "KR.SEBZE ÇORBASI",
+      "FIR. GAR. SPECİAL BUT",
+      "KISIR",
+      "AYRAN"
+    ],
+    "kaynak_toplam": 1370,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-05",
+    "yemekler": [
+      "EZOGELİN ÇORBASI",
+      "KIR KEBABI",
+      "TER. PİRİNÇ PİLAVI",
+      "YOĞURT"
+    ],
+    "kaynak_toplam": 1390,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-06",
+    "yemekler": [
+      "MAHLUTA ÇORBASI",
+      "YOĞ. ISPANAK",
+      "PATATESLİ BÖREK",
+      "ŞAMBALİ"
+    ],
+    "kaynak_toplam": 1360,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-07",
+    "yemekler": [
+      "KR. DOMATES ÇORBASI",
+      "GAR. KAR. PİZZA",
+      "TAVA PATATES",
+      "AYRAN"
+    ],
+    "kaynak_toplam": 1358,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-08",
+    "yemekler": [
+      "KR. MANTAR ÇORBA",
+      "BARBUNYA PİLAKİ",
+      "TER. PİRİNÇ PİLAVI",
+      "YOĞURT"
+    ],
+    "kaynak_toplam": 1290,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-09",
+    "yemekler": [
+      "EZOGELİN ÇORBASI",
+      "P.ÜSTÜ ET DÖNER",
+      "MEVSİM SALATA",
+      "AYRAN"
+    ],
+    "kaynak_toplam": 1350,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-10",
+    "yemekler": [
+      "PATLICAN MUSAKKA",
+      "BULGUR PİLAVI",
+      "KURU CACIK",
+      "SARAY BURMA"
+    ],
+    "kaynak_toplam": 1380,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-11",
+    "yemekler": [
+      "YAYLA ÇORBASI",
+      "FIR. GAR. PİLİÇ BAGET",
+      "NAP. SOS. MAKARNA",
+      "PEMBE SULTAN"
+    ],
+    "kaynak_toplam": 1490,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-12",
+    "yemekler": [
+      "Z.Y. KURU FASULYE",
+      "TER. PİRİNÇ PİLAVI",
+      "YOĞURT",
+      "MEYVE"
+    ],
+    "kaynak_toplam": 1250,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-13",
+    "yemekler": [
+      "KR. DOMATES ÇORBASI",
+      "ETLİ MANTI",
+      "BÖRÜLCE PİYAZI",
+      "MAGNOLYA"
+    ],
+    "kaynak_toplam": 1350,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-14",
+    "yemekler": [
+      "TARHANA ÇORBASI",
+      "ETLİ MEVSİM TÜRLÜ",
+      "BULGUR PİLAVI",
+      "YOĞURT"
+    ],
+    "kaynak_toplam": 1280,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-15",
+    "yemekler": [
+      "ŞAFAK ÇORBA",
+      "FIR. KÖFTE PATATES",
+      "NAP. SOS. MAKARNA",
+      "KURU CACIK"
+    ],
+    "kaynak_toplam": 1390,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-16",
+    "yemekler": [
+      "Z.Y. TAZE FASULYE",
+      "TER. PİRİNÇ PİLAVI",
+      "YOĞURT",
+      "CEV. BAKLAVA"
+    ],
+    "kaynak_toplam": 1350,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-17",
+    "yemekler": [
+      "YOĞURT ÇORBASI",
+      "PÜR. TAS KEBABI",
+      "KEKLİK PİLAVI",
+      "MEYVE"
+    ],
+    "kaynak_toplam": 1420,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-18",
+    "yemekler": [
+      "EZOGELİN ÇORBASI",
+      "SEBZELİ KÖFTE",
+      "TER. PİRİNÇ PİLAVI",
+      "KIŞ SALATASI"
+    ],
+    "kaynak_toplam": 1390,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-19",
+    "yemekler": [
+      "MERCİMEK ÇORBASI",
+      "GAR. ÇITIR PİLİÇ",
+      "FES. SOS. MAKARNA",
+      "SUPANGLE"
+    ],
+    "kaynak_toplam": 1490,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-20",
+    "yemekler": [
+      "Z.Y. NOHUT",
+      "KÖYLÜ PİLAVI",
+      "YOĞURT",
+      "KARIŞIK TURŞU"
+    ],
+    "kaynak_toplam": 1250,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-21",
+    "yemekler": [
+      "TARHANA ÇORBASI",
+      "GAR. KAR. PİZZA",
+      "BONFRİT",
+      "AYRAN"
+    ],
+    "kaynak_toplam": 1358,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-22",
+    "yemekler": [
+      "KR. SEBZE ÇORBA",
+      "BARBUNYA PİLAKİ",
+      "TER. PİRİNÇ PİLAVI",
+      "YOĞURT"
+    ],
+    "kaynak_toplam": 1290,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-23",
+    "yemekler": [
+      "EZOGELİN ÇORBASI",
+      "P. ÜSTÜ TAVUK DÖNER",
+      "YEŞİL SALATA",
+      "AYRAN"
+    ],
+    "kaynak_toplam": 1360,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-24",
+    "yemekler": [
+      "KIY. Y. MERCİMEK",
+      "PEYNİRLİ ERİŞTE",
+      "YOĞURT",
+      "ŞÖBİYET"
+    ],
+    "kaynak_toplam": 1450,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-25",
+    "yemekler": [
+      "KR. SEBZE ÇORBA",
+      "PÜR. ET SOTE",
+      "TER. PİRİNÇ PİLAVI",
+      "KURU CACIK"
+    ],
+    "kaynak_toplam": 1420,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-26",
+    "yemekler": [
+      "Z.Y. BAMYA",
+      "BULGUR  PİLAVI",
+      "YOĞURT",
+      "CEVİZLİ BROWNİE"
+    ],
+    "kaynak_toplam": 1400,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-27",
+    "yemekler": [
+      "MERCİMEK ÇORBASI",
+      "BALIK TAVA",
+      "MEVSİM SALATA",
+      "TAHİN HELVA"
+    ],
+    "kaynak_toplam": 1350,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-28",
+    "yemekler": [
+      "KR. MANTAR ÇORBA",
+      "PÜR. MİSKET KÖFTE",
+      "ŞEH. PİRİNÇ PİLAVI",
+      "AYRAN"
+    ],
+    "kaynak_toplam": 1420,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-29",
+    "yemekler": [
+      "Z.Y. KURU FASULYE",
+      "BULGUR PİLAVI",
+      "YOĞURT",
+      "KARIŞIK TURŞU"
+    ],
+    "kaynak_toplam": 1380,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-30",
+    "yemekler": [
+      "HAVUÇLU BEZELYE",
+      "ŞEH. PİRİNÇ PİLAVI",
+      "YOĞURT",
+      "CEV. BAKLAVA"
+    ],
+    "kaynak_toplam": 1350,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş"
+  }
+]

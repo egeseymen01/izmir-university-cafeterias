@@ -1,0 +1,2261 @@
+[
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-01",
+    "yemekler": [
+      "KR. DOMATES ÇORBA",
+      "ETLİ MANTI",
+      "ŞAKŞUKA",
+      "SUPANGLE"
+    ],
+    "kaynak_toplam": 1350,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-02",
+    "yemekler": [
+      "ETLİ NOHUT",
+      "ŞEH. PİRİNÇ PİLAVI",
+      "YOĞURT",
+      "KARIŞIK TURŞU"
+    ],
+    "kaynak_toplam": 1250,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-03",
+    "yemekler": [
+      "MERCİMEK ÇORBASI",
+      "İZMİR KÖFTE",
+      "FES. SOS. MAKARNA",
+      "KAZANDİBİ"
+    ],
+    "kaynak_toplam": 1550,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-04",
+    "yemekler": [
+      "KR.SEBZE ÇORBASI",
+      "FIR. GAR. SPECİAL BUT",
+      "KISIR",
+      "AYRAN"
+    ],
+    "kaynak_toplam": 1370,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-05",
+    "yemekler": [
+      "EZOGELİN ÇORBASI",
+      "KIR KEBABI",
+      "TER. PİRİNÇ PİLAVI",
+      "YOĞURT"
+    ],
+    "kaynak_toplam": 1390,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-06",
+    "yemekler": [
+      "MAHLUTA ÇORBASI",
+      "YOĞ. ISPANAK",
+      "PATATESLİ BÖREK",
+      "ŞAMBALİ"
+    ],
+    "kaynak_toplam": 1360,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-07",
+    "yemekler": [
+      "KR. DOMATES ÇORBASI",
+      "GAR. KAR. PİZZA",
+      "TAVA PATATES",
+      "AYRAN"
+    ],
+    "kaynak_toplam": 1358,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-08",
+    "yemekler": [
+      "KR. MANTAR ÇORBA",
+      "BARBUNYA PİLAKİ",
+      "TER. PİRİNÇ PİLAVI",
+      "YOĞURT"
+    ],
+    "kaynak_toplam": 1290,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-09",
+    "yemekler": [
+      "EZOGELİN ÇORBASI",
+      "P.ÜSTÜ ET DÖNER",
+      "MEVSİM SALATA",
+      "AYRAN"
+    ],
+    "kaynak_toplam": 1350,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-10",
+    "yemekler": [
+      "PATLICAN MUSAKKA",
+      "BULGUR PİLAVI",
+      "KURU CACIK",
+      "SARAY BURMA"
+    ],
+    "kaynak_toplam": 1380,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-11",
+    "yemekler": [
+      "YAYLA ÇORBASI",
+      "FIR. GAR. PİLİÇ BAGET",
+      "NAP. SOS. MAKARNA",
+      "PEMBE SULTAN"
+    ],
+    "kaynak_toplam": 1490,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-12",
+    "yemekler": [
+      "Z.Y. KURU FASULYE",
+      "TER. PİRİNÇ PİLAVI",
+      "YOĞURT",
+      "MEYVE"
+    ],
+    "kaynak_toplam": 1250,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-13",
+    "yemekler": [
+      "KR. DOMATES ÇORBASI",
+      "ETLİ MANTI",
+      "BÖRÜLCE PİYAZI",
+      "MAGNOLYA"
+    ],
+    "kaynak_toplam": 1350,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-14",
+    "yemekler": [
+      "TARHANA ÇORBASI",
+      "ETLİ MEVSİM TÜRLÜ",
+      "BULGUR PİLAVI",
+      "YOĞURT"
+    ],
+    "kaynak_toplam": 1280,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-15",
+    "yemekler": [
+      "ŞAFAK ÇORBA",
+      "FIR. KÖFTE PATATES",
+      "NAP. SOS. MAKARNA",
+      "KURU CACIK"
+    ],
+    "kaynak_toplam": 1390,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-16",
+    "yemekler": [
+      "Z.Y. TAZE FASULYE",
+      "TER. PİRİNÇ PİLAVI",
+      "YOĞURT",
+      "CEV. BAKLAVA"
+    ],
+    "kaynak_toplam": 1350,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-17",
+    "yemekler": [
+      "YOĞURT ÇORBASI",
+      "PÜR. TAS KEBABI",
+      "KEKLİK PİLAVI",
+      "MEYVE"
+    ],
+    "kaynak_toplam": 1420,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-18",
+    "yemekler": [
+      "EZOGELİN ÇORBASI",
+      "SEBZELİ KÖFTE",
+      "TER. PİRİNÇ PİLAVI",
+      "KIŞ SALATASI"
+    ],
+    "kaynak_toplam": 1390,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-19",
+    "yemekler": [
+      "MERCİMEK ÇORBASI",
+      "GAR. ÇITIR PİLİÇ",
+      "FES. SOS. MAKARNA",
+      "SUPANGLE"
+    ],
+    "kaynak_toplam": 1490,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-20",
+    "yemekler": [
+      "Z.Y. NOHUT",
+      "KÖYLÜ PİLAVI",
+      "YOĞURT",
+      "KARIŞIK TURŞU"
+    ],
+    "kaynak_toplam": 1250,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-21",
+    "yemekler": [
+      "TARHANA ÇORBASI",
+      "GAR. KAR. PİZZA",
+      "BONFRİT",
+      "AYRAN"
+    ],
+    "kaynak_toplam": 1358,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-22",
+    "yemekler": [
+      "KR. SEBZE ÇORBA",
+      "BARBUNYA PİLAKİ",
+      "TER. PİRİNÇ PİLAVI",
+      "YOĞURT"
+    ],
+    "kaynak_toplam": 1290,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-23",
+    "yemekler": [
+      "EZOGELİN ÇORBASI",
+      "P. ÜSTÜ TAVUK DÖNER",
+      "YEŞİL SALATA",
+      "AYRAN"
+    ],
+    "kaynak_toplam": 1360,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-24",
+    "yemekler": [
+      "KIY. Y. MERCİMEK",
+      "PEYNİRLİ ERİŞTE",
+      "YOĞURT",
+      "ŞÖBİYET"
+    ],
+    "kaynak_toplam": 1450,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-25",
+    "yemekler": [
+      "KR. SEBZE ÇORBA",
+      "PÜR. ET SOTE",
+      "TER. PİRİNÇ PİLAVI",
+      "KURU CACIK"
+    ],
+    "kaynak_toplam": 1420,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-26",
+    "yemekler": [
+      "Z.Y. BAMYA",
+      "BULGUR  PİLAVI",
+      "YOĞURT",
+      "CEVİZLİ BROWNİE"
+    ],
+    "kaynak_toplam": 1400,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-27",
+    "yemekler": [
+      "MERCİMEK ÇORBASI",
+      "BALIK TAVA",
+      "MEVSİM SALATA",
+      "TAHİN HELVA"
+    ],
+    "kaynak_toplam": 1350,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-28",
+    "yemekler": [
+      "KR. MANTAR ÇORBA",
+      "PÜR. MİSKET KÖFTE",
+      "ŞEH. PİRİNÇ PİLAVI",
+      "AYRAN"
+    ],
+    "kaynak_toplam": 1420,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-29",
+    "yemekler": [
+      "Z.Y. KURU FASULYE",
+      "BULGUR PİLAVI",
+      "YOĞURT",
+      "KARIŞIK TURŞU"
+    ],
+    "kaynak_toplam": 1380,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-30",
+    "yemekler": [
+      "HAVUÇLU BEZELYE",
+      "ŞEH. PİRİNÇ PİLAVI",
+      "YOĞURT",
+      "CEV. BAKLAVA"
+    ],
+    "kaynak_toplam": 1350,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "İYTE",
+    "tarih": "2026-11-02",
+    "yemekler": [
+      {
+        "kaynak_metin": "MERCİMEK ÇORBA (150 cal)",
+        "enerji": 150,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "YOĞ. KIYMALI ISPANAK (240 cal)",
+        "enerji": 240,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "SOSLU MAKARNA (315 cal)",
+        "enerji": 315,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "MEYVE",
+        "enerji": null,
+        "birim": null
+      }
+    ],
+    "kaynak_toplam": null,
+    "hesaplanan_toplam": null,
+    "birim": "Kaynakta cal; kcal olarak standartlaştırılmadı",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "İYTE",
+    "tarih": "2026-11-03",
+    "yemekler": [
+      {
+        "kaynak_metin": "EZOGELİN ÇORBA (130 cal)",
+        "enerji": 130,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "KIY. KAŞARLI KABAK KALYE (250 cal)",
+        "enerji": 250,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "PEY. MAYDANOZLU ERİŞTE (350 cal)",
+        "enerji": 350,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "HAYDARİ (150 cal)",
+        "enerji": 150,
+        "birim": "cal"
+      }
+    ],
+    "kaynak_toplam": null,
+    "hesaplanan_toplam": 880,
+    "birim": "Kaynakta cal; kcal olarak standartlaştırılmadı",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "İYTE",
+    "tarih": "2026-11-04",
+    "yemekler": [
+      {
+        "kaynak_metin": "TARHANA ÇORBA (90 cal)",
+        "enerji": 90,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "SOSLU PAT. FIRIN KÖFTE (310 cal)",
+        "enerji": 310,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "MER. BULGUR PİLAVI (355 cal)",
+        "enerji": 355,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "ŞEKERPARE (310 cal)",
+        "enerji": 310,
+        "birim": "cal"
+      }
+    ],
+    "kaynak_toplam": null,
+    "hesaplanan_toplam": 1065,
+    "birim": "Kaynakta cal; kcal olarak standartlaştırılmadı",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "İYTE",
+    "tarih": "2026-11-05",
+    "yemekler": [
+      {
+        "kaynak_metin": "BROKOLİ ÇORBA (110 cal)",
+        "enerji": 110,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "FIRIN PAT. TAVUK BAGET (345 cal)",
+        "enerji": 345,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "PİRİNÇ PİLAVI (340 cal)",
+        "enerji": 340,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "AYRAN (66 cal)",
+        "enerji": 66,
+        "birim": "cal"
+      }
+    ],
+    "kaynak_toplam": null,
+    "hesaplanan_toplam": 861,
+    "birim": "Kaynakta cal; kcal olarak standartlaştırılmadı",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "İYTE",
+    "tarih": "2026-11-06",
+    "yemekler": [
+      {
+        "kaynak_metin": "KAŞARLI DOMATES ÇORBA (110 cal)",
+        "enerji": 110,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "ŞEHRİYELİ GÜVEÇ (280 cal)",
+        "enerji": 280,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "ZEYİNYAĞLI TÜRLÜ (310 cal)",
+        "enerji": 310,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "MEVSİM SALATA (110 cal)",
+        "enerji": 110,
+        "birim": "cal"
+      }
+    ],
+    "kaynak_toplam": null,
+    "hesaplanan_toplam": 810,
+    "birim": "Kaynakta cal; kcal olarak standartlaştırılmadı",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "İYTE",
+    "tarih": "2026-11-09",
+    "yemekler": [
+      {
+        "kaynak_metin": "NANELİ YOĞURT ÇORBA (105 cal)",
+        "enerji": 105,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "ETLİ KURU FASULYE (275 cal)",
+        "enerji": 275,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "ŞEHRİYELİ PİRİNÇ PİLAVI (340 cal)",
+        "enerji": 340,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "KARIŞIK TURŞU (20 cal)",
+        "enerji": 20,
+        "birim": "cal"
+      }
+    ],
+    "kaynak_toplam": null,
+    "hesaplanan_toplam": 740,
+    "birim": "Kaynakta cal; kcal olarak standartlaştırılmadı",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "İYTE",
+    "tarih": "2026-11-10",
+    "yemekler": [
+      {
+        "kaynak_metin": "HAVUÇLU MISIR ÇORBA (110 cal)",
+        "enerji": 110,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "KIYMALI KAŞ. FIRIN PATATES (310 cal)",
+        "enerji": 310,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "ŞEHRİYELİ BULGUR PİLAVI (345 cal)",
+        "enerji": 345,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "PEMBE SULTAN (115 cal)",
+        "enerji": 115,
+        "birim": "cal"
+      }
+    ],
+    "kaynak_toplam": null,
+    "hesaplanan_toplam": 880,
+    "birim": "Kaynakta cal; kcal olarak standartlaştırılmadı",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "İYTE",
+    "tarih": "2026-11-11",
+    "yemekler": [
+      {
+        "kaynak_metin": "KREMALI MANTAR ÇORBA (150 cal)",
+        "enerji": 150,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "GAR. ROSTO KÖFTE (300 cal)",
+        "enerji": 300,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "KISIR (325 cal)",
+        "enerji": 325,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "PORTAKALLI REVANİ (320 cal)",
+        "enerji": 320,
+        "birim": "cal"
+      }
+    ],
+    "kaynak_toplam": null,
+    "hesaplanan_toplam": 1095,
+    "birim": "Kaynakta cal; kcal olarak standartlaştırılmadı",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "İYTE",
+    "tarih": "2026-11-12",
+    "yemekler": [
+      {
+        "kaynak_metin": "MERCİMEK ÇORBA (150 cal)",
+        "enerji": 150,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "MANTARLI TAVUK SOTE (275 cal)",
+        "enerji": 275,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "ŞEHRİYELİ PİRİNÇ PİLAVI (340 cal)",
+        "enerji": 340,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "AYRAN (66 cal)",
+        "enerji": 66,
+        "birim": "cal"
+      }
+    ],
+    "kaynak_toplam": null,
+    "hesaplanan_toplam": 831,
+    "birim": "Kaynakta cal; kcal olarak standartlaştırılmadı",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "İYTE",
+    "tarih": "2026-11-13",
+    "yemekler": [
+      {
+        "kaynak_metin": "YAYLA ÇORBA (90 cal)",
+        "enerji": 90,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "TAS KEBABI (280 cal)",
+        "enerji": 280,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "SU BÖREĞİ (380 cal)",
+        "enerji": 380,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "MEYVE",
+        "enerji": null,
+        "birim": null
+      }
+    ],
+    "kaynak_toplam": null,
+    "hesaplanan_toplam": null,
+    "birim": "Kaynakta cal; kcal olarak standartlaştırılmadı",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "İYTE",
+    "tarih": "2026-11-16",
+    "yemekler": [
+      {
+        "kaynak_metin": "TARHANA ÇORBA (90 cal)",
+        "enerji": 90,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "ETLİ NOHUT (285 cal)",
+        "enerji": 285,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "BULGUR PİLAVI (345 cal)",
+        "enerji": 345,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "MEYVE",
+        "enerji": null,
+        "birim": null
+      }
+    ],
+    "kaynak_toplam": null,
+    "hesaplanan_toplam": null,
+    "birim": "Kaynakta cal; kcal olarak standartlaştırılmadı",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "İYTE",
+    "tarih": "2026-11-17",
+    "yemekler": [
+      {
+        "kaynak_metin": "EZOGELİN ÇORBA (130 cal)",
+        "enerji": 130,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "KIYMALI MENGEN MUSAKKA (285 cal)",
+        "enerji": 285,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "SADE PİRİNÇ PİLAVI (340 cal)",
+        "enerji": 340,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "CACIK (80 cal)",
+        "enerji": 80,
+        "birim": "cal"
+      }
+    ],
+    "kaynak_toplam": null,
+    "hesaplanan_toplam": 835,
+    "birim": "Kaynakta cal; kcal olarak standartlaştırılmadı",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "İYTE",
+    "tarih": "2026-11-18",
+    "yemekler": [
+      {
+        "kaynak_metin": "DOM. ŞEHRİYE ÇORBA (125 cal)",
+        "enerji": 125,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "SEBZELİ MİSKET KÖFTE (295 cal)",
+        "enerji": 295,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "PEY. MAYDANOZLU ERİŞTE (350 cal)",
+        "enerji": 350,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "KAR TATLISI (285 cal)",
+        "enerji": 285,
+        "birim": "cal"
+      }
+    ],
+    "kaynak_toplam": null,
+    "hesaplanan_toplam": 1055,
+    "birim": "Kaynakta cal; kcal olarak standartlaştırılmadı",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "İYTE",
+    "tarih": "2026-11-19",
+    "yemekler": [
+      {
+        "kaynak_metin": "BROKOLİ ÇORBA (110 cal)",
+        "enerji": 110,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "TAVUK FAJİTA (305 cal)",
+        "enerji": 305,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "ŞEHRİYELİ PİRİNÇ PİLAVI (340 cal)",
+        "enerji": 340,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "AYRAN (66 cal)",
+        "enerji": 66,
+        "birim": "cal"
+      }
+    ],
+    "kaynak_toplam": null,
+    "hesaplanan_toplam": 821,
+    "birim": "Kaynakta cal; kcal olarak standartlaştırılmadı",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "İYTE",
+    "tarih": "2026-11-20",
+    "yemekler": [
+      {
+        "kaynak_metin": "MERCİMEK ÇORBA (150 cal)",
+        "enerji": 150,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "SALATA GARNİLİ BALIK TAVA (255 cal)",
+        "enerji": 255,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "BARBUNYA PİLAKİ (220 cal)",
+        "enerji": 220,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "İRMİK HELVASI (360 cal)",
+        "enerji": 360,
+        "birim": "cal"
+      }
+    ],
+    "kaynak_toplam": null,
+    "hesaplanan_toplam": 985,
+    "birim": "Kaynakta cal; kcal olarak standartlaştırılmadı",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "İYTE",
+    "tarih": "2026-11-23",
+    "yemekler": [
+      {
+        "kaynak_metin": "KAŞARLI DOMATES ÇORBA (110 cal)",
+        "enerji": 110,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "SEBZELİ TAVUK DÖNER (310 cal)",
+        "enerji": 310,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "ERİŞTE (325 cal)",
+        "enerji": 325,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "AYRAN (66 cal)",
+        "enerji": 66,
+        "birim": "cal"
+      }
+    ],
+    "kaynak_toplam": null,
+    "hesaplanan_toplam": 811,
+    "birim": "Kaynakta cal; kcal olarak standartlaştırılmadı",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "İYTE",
+    "tarih": "2026-11-24",
+    "yemekler": [
+      {
+        "kaynak_metin": "DÜĞÜN ÇORBA (145 cal)",
+        "enerji": 145,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "ETLİ KURU FASULYE (275 cal)",
+        "enerji": 275,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "ŞEHRİYELİ PİRİNÇ PİLAVI (340 cal)",
+        "enerji": 340,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "HAVUÇ TARATOR",
+        "enerji": null,
+        "birim": null
+      }
+    ],
+    "kaynak_toplam": null,
+    "hesaplanan_toplam": null,
+    "birim": "Kaynakta cal; kcal olarak standartlaştırılmadı",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "İYTE",
+    "tarih": "2026-11-25",
+    "yemekler": [
+      {
+        "kaynak_metin": "NANELİ YOĞURT ÇORBA (105 cal)",
+        "enerji": 105,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "İZMİR KÖFTE (310 cal)",
+        "enerji": 310,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "SEBZELİ BULGUR PİLAVI (345 cal)",
+        "enerji": 345,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "MEVSİM SALATA (110 cal)",
+        "enerji": 110,
+        "birim": "cal"
+      }
+    ],
+    "kaynak_toplam": null,
+    "hesaplanan_toplam": 870,
+    "birim": "Kaynakta cal; kcal olarak standartlaştırılmadı",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "İYTE",
+    "tarih": "2026-11-26",
+    "yemekler": [
+      {
+        "kaynak_metin": "TAVUK SUYU ÇORBA (80 cal)",
+        "enerji": 80,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "KIYMALI BEZELYE YEMEĞİ (190 cal)",
+        "enerji": 190,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "PİRİNÇ PİLAVI (340 cal)",
+        "enerji": 340,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "BROWNİ (285 cal)",
+        "enerji": 285,
+        "birim": "cal"
+      }
+    ],
+    "kaynak_toplam": null,
+    "hesaplanan_toplam": 895,
+    "birim": "Kaynakta cal; kcal olarak standartlaştırılmadı",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "İYTE",
+    "tarih": "2026-11-27",
+    "yemekler": [
+      {
+        "kaynak_metin": "TUTMAÇ ÇORBA (130 cal)",
+        "enerji": 130,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "ANKARA TAVA (375 cal)",
+        "enerji": 375,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "KARIŞIK KIZARTMA (310 cal)",
+        "enerji": 310,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "MEYVE",
+        "enerji": null,
+        "birim": null
+      }
+    ],
+    "kaynak_toplam": null,
+    "hesaplanan_toplam": null,
+    "birim": "Kaynakta cal; kcal olarak standartlaştırılmadı",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "İYTE",
+    "tarih": "2026-11-30",
+    "yemekler": [
+      {
+        "kaynak_metin": "MERCİMEK ÇORBA (150 cal)",
+        "enerji": 150,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "KIYMALI TAZE FASULYE (230 cal)",
+        "enerji": 230,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "PİRİNÇ PİLAVI (340 cal)",
+        "enerji": 340,
+        "birim": "cal"
+      },
+      {
+        "kaynak_metin": "YOĞURT (146 cal)",
+        "enerji": 146,
+        "birim": "cal"
+      }
+    ],
+    "kaynak_toplam": null,
+    "hesaplanan_toplam": 866,
+    "birim": "Kaynakta cal; kcal olarak standartlaştırılmadı",
+    "ekmek_kapsami": "Belirtilmemiş"
+  },
+  {
+    "universite": "Bakırçay",
+    "tarih": "2026-11-02",
+    "yemekler": [
+      "Et döner",
+      "Pirinç pilavı",
+      "Mercimek çorba",
+      "Ayran-Salata"
+    ],
+    "kaynak_toplam": 1415,
+    "birim": "kkal",
+    "ekmek_kapsami": "100 g ekmek, 256 kkal dahil"
+  },
+  {
+    "universite": "Bakırçay",
+    "tarih": "2026-11-03",
+    "yemekler": [
+      "Çıtır tavuk",
+      "Soslu makarna",
+      "Anadolu çorbası",
+      "Pembe sultan"
+    ],
+    "kaynak_toplam": 1270,
+    "birim": "kkal",
+    "ekmek_kapsami": "100 g ekmek, 256 kkal dahil"
+  },
+  {
+    "universite": "Bakırçay",
+    "tarih": "2026-11-04",
+    "yemekler": [
+      "Yoğurtlu ıspanak",
+      "Peynirli kol böreği",
+      "Düğün çorbası",
+      "Islak kek"
+    ],
+    "kaynak_toplam": 1395,
+    "birim": "kkal",
+    "ekmek_kapsami": "100 g ekmek, 256 kkal dahil"
+  },
+  {
+    "universite": "Bakırçay",
+    "tarih": "2026-11-05",
+    "yemekler": [
+      "Elbasan tava",
+      "Yoğurtlu karışık kızartma",
+      "Şehriye çorba",
+      "Muz"
+    ],
+    "kaynak_toplam": 1380,
+    "birim": "kkal",
+    "ekmek_kapsami": "100 g ekmek, 256 kkal dahil"
+  },
+  {
+    "universite": "Bakırçay",
+    "tarih": "2026-11-06",
+    "yemekler": [
+      "Köri soslu tavuk",
+      "Soslu spagetti",
+      "Tarhana çorbası",
+      "Coleslow salata"
+    ],
+    "kaynak_toplam": 1125,
+    "birim": "kkal",
+    "ekmek_kapsami": "100 g ekmek, 256 kkal dahil"
+  },
+  {
+    "universite": "Bakırçay",
+    "tarih": "2026-11-09",
+    "yemekler": [
+      "Çıtır tavuk",
+      "Bolonez soslu makarna",
+      "Mercimek çorbası",
+      "Ayran"
+    ],
+    "kaynak_toplam": 1190,
+    "birim": "kkal",
+    "ekmek_kapsami": "100 g ekmek, 256 kkal dahil"
+  },
+  {
+    "universite": "Bakırçay",
+    "tarih": "2026-11-10",
+    "yemekler": [
+      "Çökertme kebabı",
+      "Ispanak graten",
+      "Kaşarlı domates çorba",
+      "Kakaolu muhallebi"
+    ],
+    "kaynak_toplam": 1245,
+    "birim": "kkal",
+    "ekmek_kapsami": "100 g ekmek, 256 kkal dahil"
+  },
+  {
+    "universite": "Bakırçay",
+    "tarih": "2026-11-11",
+    "yemekler": [
+      "Kıymalı karnabahar",
+      "Fırın makarna",
+      "Tarhana çorbası",
+      "Yoğurt"
+    ],
+    "kaynak_toplam": 1185,
+    "birim": "kkal",
+    "ekmek_kapsami": "100 g ekmek, 256 kkal dahil"
+  },
+  {
+    "universite": "Bakırçay",
+    "tarih": "2026-11-12",
+    "yemekler": [
+      "İzmir köfte",
+      "Mısırlı pirinç pilavı",
+      "Mantar çorba",
+      "Brokoli salatası"
+    ],
+    "kaynak_toplam": 1195,
+    "birim": "kkal",
+    "ekmek_kapsami": "100 g ekmek, 256 kkal dahil"
+  },
+  {
+    "universite": "Bakırçay",
+    "tarih": "2026-11-13",
+    "yemekler": [
+      "Biber dolması",
+      "Zyt. pırasa",
+      "Kremalı tavuk çorbası",
+      "Karışık komposto"
+    ],
+    "kaynak_toplam": 1125,
+    "birim": "kkal",
+    "ekmek_kapsami": "100 g ekmek, 256 kkal dahil"
+  },
+  {
+    "universite": "Bakırçay",
+    "tarih": "2026-11-16",
+    "yemekler": [
+      "Şinitzel + pat. kızartması",
+      "Spagetti",
+      "Tarhana çorbası",
+      "Ayran"
+    ],
+    "kaynak_toplam": 1140,
+    "birim": "kkal",
+    "ekmek_kapsami": "100 g ekmek, 256 kkal dahil"
+  },
+  {
+    "universite": "Bakırçay",
+    "tarih": "2026-11-17",
+    "yemekler": [
+      "Çoban kavurma",
+      "Pirinç pilavı",
+      "Mercimek çorba",
+      "Kalburabastı"
+    ],
+    "kaynak_toplam": 1410,
+    "birim": "kkal",
+    "ekmek_kapsami": "100 g ekmek, 256 kkal dahil"
+  },
+  {
+    "universite": "Bakırçay",
+    "tarih": "2026-11-18",
+    "yemekler": [
+      "Nohut",
+      "Bulgur pilavı",
+      "Yayla çorba",
+      "Karışık turşu"
+    ],
+    "kaynak_toplam": 1140,
+    "birim": "kkal",
+    "ekmek_kapsami": "100 g ekmek, 256 kkal dahil"
+  },
+  {
+    "universite": "Bakırçay",
+    "tarih": "2026-11-19",
+    "yemekler": [
+      "Püreli misket köfte",
+      "Napoliten soslu makarna",
+      "Tavuk suyu çorba",
+      "Mandalina"
+    ],
+    "kaynak_toplam": 1255,
+    "birim": "kkal",
+    "ekmek_kapsami": "100 g ekmek, 256 kkal dahil"
+  },
+  {
+    "universite": "Bakırçay",
+    "tarih": "2026-11-20",
+    "yemekler": [
+      "Tavuklu sultan kebabı",
+      "Zyt. barbunya pilaki",
+      "Düğün çorbası",
+      "Yoğurt"
+    ],
+    "kaynak_toplam": 1240,
+    "birim": "kkal",
+    "ekmek_kapsami": "100 g ekmek, 256 kkal dahil"
+  },
+  {
+    "universite": "Bakırçay",
+    "tarih": "2026-11-23",
+    "yemekler": [
+      "Mantı",
+      "Pırasa mücver",
+      "Ezogelin çorba",
+      "Portakal"
+    ],
+    "kaynak_toplam": 1040,
+    "birim": "kkal",
+    "ekmek_kapsami": "100 g ekmek, 256 kkal dahil"
+  },
+  {
+    "universite": "Bakırçay",
+    "tarih": "2026-11-24",
+    "yemekler": [
+      "Kağıt kebabı",
+      "Pirinç pilavı",
+      "Mercimek çorbası",
+      "Pembe sultan"
+    ],
+    "kaynak_toplam": 1325,
+    "birim": "kkal",
+    "ekmek_kapsami": "100 g ekmek, 256 kkal dahil"
+  },
+  {
+    "universite": "Bakırçay",
+    "tarih": "2026-11-25",
+    "yemekler": [
+      "Tavuk şiş + garnitür",
+      "Bulgur pilavı",
+      "Domates çorba",
+      "Meyveli pasta"
+    ],
+    "kaynak_toplam": 1410,
+    "birim": "kkal",
+    "ekmek_kapsami": "100 g ekmek, 256 kkal dahil"
+  },
+  {
+    "universite": "Bakırçay",
+    "tarih": "2026-11-26",
+    "yemekler": [
+      "Kadınbudu köfte + patates",
+      "Napoliten soslu makarna",
+      "Tavuk suyu çorba",
+      "Ayran"
+    ],
+    "kaynak_toplam": 1325,
+    "birim": "kkal",
+    "ekmek_kapsami": "100 g ekmek, 256 kkal dahil"
+  },
+  {
+    "universite": "Bakırçay",
+    "tarih": "2026-11-27",
+    "yemekler": [
+      "Fırın türlü",
+      "Peynirli börek",
+      "Tarhana çorbası",
+      "Yoğurt"
+    ],
+    "kaynak_toplam": 1180,
+    "birim": "kkal",
+    "ekmek_kapsami": "100 g ekmek, 256 kkal dahil"
+  },
+  {
+    "universite": "Bakırçay",
+    "tarih": "2026-11-30",
+    "yemekler": [
+      "Tavuk külbastı",
+      "Bulgur pilavı",
+      "Düğün çorbası",
+      "Yoğurt"
+    ],
+    "kaynak_toplam": 1150,
+    "birim": "kkal",
+    "ekmek_kapsami": "100 g ekmek, 256 kkal dahil"
+  },
+  {
+    "universite": "Dokuz Eylül",
+    "tarih": "2026-11-02",
+    "kaynak_toplam": 1050,
+    "birim": "kcal",
+    "ekmek_kapsami": "50 g ekmek, 136 kcal dahil"
+  },
+  {
+    "universite": "Dokuz Eylül",
+    "tarih": "2026-11-03",
+    "kaynak_toplam": 1150,
+    "birim": "kcal",
+    "ekmek_kapsami": "50 g ekmek, 136 kcal dahil"
+  },
+  {
+    "universite": "Dokuz Eylül",
+    "tarih": "2026-11-04",
+    "kaynak_toplam": 1145,
+    "birim": "kcal",
+    "ekmek_kapsami": "50 g ekmek, 136 kcal dahil"
+  },
+  {
+    "universite": "Dokuz Eylül",
+    "tarih": "2026-11-05",
+    "kaynak_toplam": 1178,
+    "birim": "kcal",
+    "ekmek_kapsami": "50 g ekmek, 136 kcal dahil"
+  },
+  {
+    "universite": "Dokuz Eylül",
+    "tarih": "2026-11-06",
+    "kaynak_toplam": 980,
+    "birim": "kcal",
+    "ekmek_kapsami": "50 g ekmek, 136 kcal dahil"
+  },
+  {
+    "universite": "Dokuz Eylül",
+    "tarih": "2026-11-09",
+    "kaynak_toplam": 1145,
+    "birim": "kcal",
+    "ekmek_kapsami": "50 g ekmek, 136 kcal dahil"
+  },
+  {
+    "universite": "Dokuz Eylül",
+    "tarih": "2026-11-10",
+    "kaynak_toplam": 1285,
+    "birim": "kcal",
+    "ekmek_kapsami": "50 g ekmek, 136 kcal dahil"
+  },
+  {
+    "universite": "Dokuz Eylül",
+    "tarih": "2026-11-11",
+    "kaynak_toplam": 1058,
+    "birim": "kcal",
+    "ekmek_kapsami": "50 g ekmek, 136 kcal dahil"
+  },
+  {
+    "universite": "Dokuz Eylül",
+    "tarih": "2026-11-12",
+    "kaynak_toplam": 990,
+    "birim": "kcal",
+    "ekmek_kapsami": "50 g ekmek, 136 kcal dahil"
+  },
+  {
+    "universite": "Dokuz Eylül",
+    "tarih": "2026-11-13",
+    "kaynak_toplam": 950,
+    "birim": "kcal",
+    "ekmek_kapsami": "50 g ekmek, 136 kcal dahil"
+  },
+  {
+    "universite": "Dokuz Eylül",
+    "tarih": "2026-11-16",
+    "kaynak_toplam": 1235,
+    "birim": "kcal",
+    "ekmek_kapsami": "50 g ekmek, 136 kcal dahil"
+  },
+  {
+    "universite": "Dokuz Eylül",
+    "tarih": "2026-11-17",
+    "kaynak_toplam": 975,
+    "birim": "kcal",
+    "ekmek_kapsami": "50 g ekmek, 136 kcal dahil"
+  },
+  {
+    "universite": "Dokuz Eylül",
+    "tarih": "2026-11-18",
+    "kaynak_toplam": 1215,
+    "birim": "kcal",
+    "ekmek_kapsami": "50 g ekmek, 136 kcal dahil"
+  },
+  {
+    "universite": "Dokuz Eylül",
+    "tarih": "2026-11-19",
+    "kaynak_toplam": 1050,
+    "birim": "kcal",
+    "ekmek_kapsami": "50 g ekmek, 136 kcal dahil"
+  },
+  {
+    "universite": "Dokuz Eylül",
+    "tarih": "2026-11-20",
+    "kaynak_toplam": 1100,
+    "birim": "kcal",
+    "ekmek_kapsami": "50 g ekmek, 136 kcal dahil"
+  },
+  {
+    "universite": "Dokuz Eylül",
+    "tarih": "2026-11-23",
+    "kaynak_toplam": 1150,
+    "birim": "kcal",
+    "ekmek_kapsami": "50 g ekmek, 136 kcal dahil"
+  },
+  {
+    "universite": "Dokuz Eylül",
+    "tarih": "2026-11-24",
+    "kaynak_toplam": 985,
+    "birim": "kcal",
+    "ekmek_kapsami": "50 g ekmek, 136 kcal dahil"
+  },
+  {
+    "universite": "Dokuz Eylül",
+    "tarih": "2026-11-25",
+    "kaynak_toplam": 1145,
+    "birim": "kcal",
+    "ekmek_kapsami": "50 g ekmek, 136 kcal dahil"
+  },
+  {
+    "universite": "Dokuz Eylül",
+    "tarih": "2026-11-26",
+    "kaynak_toplam": 1040,
+    "birim": "kcal",
+    "ekmek_kapsami": "50 g ekmek, 136 kcal dahil"
+  },
+  {
+    "universite": "Dokuz Eylül",
+    "tarih": "2026-11-27",
+    "kaynak_toplam": 1105,
+    "birim": "kcal",
+    "ekmek_kapsami": "50 g ekmek, 136 kcal dahil"
+  },
+  {
+    "universite": "Dokuz Eylül",
+    "tarih": "2026-11-30",
+    "kaynak_toplam": 1070,
+    "birim": "kcal",
+    "ekmek_kapsami": "50 g ekmek, 136 kcal dahil"
+  },
+  {
+    "universite": "İzmir Ekonomi",
+    "tarih": "2026-11-02",
+    "yemekler": [
+      "Kremalı brokoli çorba",
+      "Bodrum köfte-saman patates",
+      "Zeytinyağlı pırasa",
+      "Pirinç pilavı",
+      "Erişte",
+      "Vişneli ekmek kadayıfı",
+      "Meyve",
+      "Pancar salatası",
+      "Mevsim salata",
+      "Havuç tarator"
+    ],
+    "urun_kcal": [
+      130,
+      312,
+      130,
+      200,
+      190,
+      350,
+      114,
+      120,
+      59,
+      90
+    ],
+    "kaynak_toplam": 1695,
+    "hesaplanan_tum_satirlar_toplami": 1695,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş",
+    "enerji_kapsami": "Listelenen 10 kalemin tamamı; tüketilen tek öğün değil",
+    "standart_ogun_karsilastirmasina_uygun": false,
+    "kaynak_turu": "Kullanıcıdan menü panosu fotoğrafı",
+    "kaynak_dosyalar": [
+      "Ekonomi_Kasim_2026_Menu_Fotograf_1.jpeg",
+      "Ekonomi_Kasim_2026_Menu_Fotograf_2.jpeg"
+    ]
+  },
+  {
+    "universite": "İzmir Ekonomi",
+    "tarih": "2026-11-03",
+    "yemekler": [
+      "Sebzeli tel şehriye çorba",
+      "Soya soslu piliç kavurma",
+      "Zeytinyağlı kereviz",
+      "Makarna kavurması",
+      "Sebzeli pirinç pilavı",
+      "Meyveli magnolya",
+      "Meyve",
+      "Bakliyat salatası",
+      "Mevsim salatası",
+      "Yoğurtlu biber"
+    ],
+    "urun_kcal": [
+      170,
+      295,
+      140,
+      190,
+      210,
+      250,
+      114,
+      225,
+      59,
+      90
+    ],
+    "kaynak_toplam": 1743,
+    "hesaplanan_tum_satirlar_toplami": 1743,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş",
+    "enerji_kapsami": "Listelenen 10 kalemin tamamı; tüketilen tek öğün değil",
+    "standart_ogun_karsilastirmasina_uygun": false,
+    "kaynak_turu": "Kullanıcıdan menü panosu fotoğrafı",
+    "kaynak_dosyalar": [
+      "Ekonomi_Kasim_2026_Menu_Fotograf_1.jpeg",
+      "Ekonomi_Kasim_2026_Menu_Fotograf_2.jpeg"
+    ]
+  },
+  {
+    "universite": "İzmir Ekonomi",
+    "tarih": "2026-11-04",
+    "yemekler": [
+      "Antep çorba",
+      "Kıymalı biber dolma",
+      "Manisa usulü nohut",
+      "Peynirli börek",
+      "Şehriyeli bulgur pilavı",
+      "Limonlu irmik tatlısı",
+      "Meyve",
+      "Sebze buketi",
+      "Mevsim salatası",
+      "Yoğurt"
+    ],
+    "urun_kcal": [
+      150,
+      330,
+      250,
+      190,
+      185,
+      280,
+      114,
+      145,
+      59,
+      90
+    ],
+    "kaynak_toplam": 1793,
+    "hesaplanan_tum_satirlar_toplami": 1793,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş",
+    "enerji_kapsami": "Listelenen 10 kalemin tamamı; tüketilen tek öğün değil",
+    "standart_ogun_karsilastirmasina_uygun": false,
+    "kaynak_turu": "Kullanıcıdan menü panosu fotoğrafı",
+    "kaynak_dosyalar": [
+      "Ekonomi_Kasim_2026_Menu_Fotograf_1.jpeg",
+      "Ekonomi_Kasim_2026_Menu_Fotograf_2.jpeg"
+    ]
+  },
+  {
+    "universite": "İzmir Ekonomi",
+    "tarih": "2026-11-05",
+    "yemekler": [
+      "Mercimek çorba",
+      "Tavuk ızgara-soğanlama",
+      "Sebze güveç",
+      "Erişte",
+      "Pirinç pilavı",
+      "Kazandibi",
+      "Meyve",
+      "Acılı ezme",
+      "Mevsim salatası",
+      "Ayranaşı"
+    ],
+    "urun_kcal": [
+      140,
+      345,
+      145,
+      190,
+      200,
+      220,
+      114,
+      133,
+      59,
+      90
+    ],
+    "kaynak_toplam": 1636,
+    "hesaplanan_tum_satirlar_toplami": 1636,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş",
+    "enerji_kapsami": "Listelenen 10 kalemin tamamı; tüketilen tek öğün değil",
+    "standart_ogun_karsilastirmasina_uygun": false,
+    "kaynak_turu": "Kullanıcıdan menü panosu fotoğrafı",
+    "kaynak_dosyalar": [
+      "Ekonomi_Kasim_2026_Menu_Fotograf_1.jpeg",
+      "Ekonomi_Kasim_2026_Menu_Fotograf_2.jpeg"
+    ]
+  },
+  {
+    "universite": "İzmir Ekonomi",
+    "tarih": "2026-11-06",
+    "yemekler": [
+      "Domates çorbası",
+      "Kayseri yağlama",
+      "Zeytinyağlı kabak yemeği",
+      "Meyhane pilavı",
+      "Makarna",
+      "Kakaolu ıslak kek",
+      "Meyve",
+      "Piyaz",
+      "Mevsim salatası",
+      "Atom"
+    ],
+    "urun_kcal": [
+      120,
+      380,
+      180,
+      185,
+      190,
+      254,
+      114,
+      195,
+      59,
+      90
+    ],
+    "kaynak_toplam": 1767,
+    "hesaplanan_tum_satirlar_toplami": 1767,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş",
+    "enerji_kapsami": "Listelenen 10 kalemin tamamı; tüketilen tek öğün değil",
+    "standart_ogun_karsilastirmasina_uygun": false,
+    "kaynak_turu": "Kullanıcıdan menü panosu fotoğrafı",
+    "kaynak_dosyalar": [
+      "Ekonomi_Kasim_2026_Menu_Fotograf_1.jpeg",
+      "Ekonomi_Kasim_2026_Menu_Fotograf_2.jpeg"
+    ]
+  },
+  {
+    "universite": "İzmir Ekonomi",
+    "tarih": "2026-11-09",
+    "yemekler": [
+      "Ezogelin çorba",
+      "Çıtır tavuk-patates",
+      "Zeytinyağlı barbunya",
+      "Arabiatta soslu makarna",
+      "Pirinç pilavı",
+      "Gelin tatlısı",
+      "Meyve",
+      "Kısır",
+      "Mevsim salata",
+      "Haydari"
+    ],
+    "urun_kcal": [
+      140,
+      345,
+      183,
+      210,
+      200,
+      228,
+      114,
+      230,
+      59,
+      90
+    ],
+    "kaynak_toplam": 1799,
+    "hesaplanan_tum_satirlar_toplami": 1799,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş",
+    "enerji_kapsami": "Listelenen 10 kalemin tamamı; tüketilen tek öğün değil",
+    "standart_ogun_karsilastirmasina_uygun": false,
+    "kaynak_turu": "Kullanıcıdan menü panosu fotoğrafı",
+    "kaynak_dosyalar": [
+      "Ekonomi_Kasim_2026_Menu_Fotograf_1.jpeg",
+      "Ekonomi_Kasim_2026_Menu_Fotograf_2.jpeg"
+    ]
+  },
+  {
+    "universite": "İzmir Ekonomi",
+    "tarih": "2026-11-10",
+    "yemekler": [
+      "Sebze çorba",
+      "Kıymalı tirit",
+      "Zeytinyağlı karnabahar",
+      "Bulgur pilavı",
+      "Erişte",
+      "Tiramisu",
+      "Meyve",
+      "Zeytinyağlı ıspanak",
+      "Mevsim salata",
+      "Yoğurtlu köz patlıcan"
+    ],
+    "urun_kcal": [
+      140,
+      362,
+      130,
+      185,
+      190,
+      300,
+      114,
+      130,
+      59,
+      90
+    ],
+    "kaynak_toplam": 1700,
+    "hesaplanan_tum_satirlar_toplami": 1700,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş",
+    "enerji_kapsami": "Listelenen 10 kalemin tamamı; tüketilen tek öğün değil",
+    "standart_ogun_karsilastirmasina_uygun": false,
+    "kaynak_turu": "Kullanıcıdan menü panosu fotoğrafı",
+    "kaynak_dosyalar": [
+      "Ekonomi_Kasim_2026_Menu_Fotograf_1.jpeg",
+      "Ekonomi_Kasim_2026_Menu_Fotograf_2.jpeg"
+    ]
+  },
+  {
+    "universite": "İzmir Ekonomi",
+    "tarih": "2026-11-11",
+    "yemekler": [
+      "Tutmaç çorba",
+      "Fırında piliç baget",
+      "Patlıcan çığırtma",
+      "Pirinç pilavı",
+      "Makarna",
+      "Supangle",
+      "Meyve",
+      "Buğday salatası",
+      "Mevsim salatası",
+      "Cunda mezesi"
+    ],
+    "urun_kcal": [
+      185,
+      350,
+      180,
+      200,
+      195,
+      290,
+      114,
+      195,
+      59,
+      90
+    ],
+    "kaynak_toplam": 1858,
+    "hesaplanan_tum_satirlar_toplami": 1858,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş",
+    "enerji_kapsami": "Listelenen 10 kalemin tamamı; tüketilen tek öğün değil",
+    "standart_ogun_karsilastirmasina_uygun": false,
+    "kaynak_turu": "Kullanıcıdan menü panosu fotoğrafı",
+    "kaynak_dosyalar": [
+      "Ekonomi_Kasim_2026_Menu_Fotograf_1.jpeg",
+      "Ekonomi_Kasim_2026_Menu_Fotograf_2.jpeg"
+    ]
+  },
+  {
+    "universite": "İzmir Ekonomi",
+    "tarih": "2026-11-12",
+    "yemekler": [
+      "Süzme mercimek çorba",
+      "Kadınbudu köfte-patates garn.",
+      "Kuru fasülye yemeği",
+      "Şehriyeli bulgur",
+      "Sebzeli makarna",
+      "Fırın sütlaç",
+      "Meyve",
+      "Havuç kavurma",
+      "Mevsim salatası",
+      "Bitlis cacığı"
+    ],
+    "urun_kcal": [
+      140,
+      320,
+      295,
+      185,
+      200,
+      304,
+      114,
+      120,
+      59,
+      90
+    ],
+    "kaynak_toplam": 1827,
+    "hesaplanan_tum_satirlar_toplami": 1827,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş",
+    "enerji_kapsami": "Listelenen 10 kalemin tamamı; tüketilen tek öğün değil",
+    "standart_ogun_karsilastirmasina_uygun": false,
+    "kaynak_turu": "Kullanıcıdan menü panosu fotoğrafı",
+    "kaynak_dosyalar": [
+      "Ekonomi_Kasim_2026_Menu_Fotograf_1.jpeg",
+      "Ekonomi_Kasim_2026_Menu_Fotograf_2.jpeg"
+    ]
+  },
+  {
+    "universite": "İzmir Ekonomi",
+    "tarih": "2026-11-13",
+    "yemekler": [
+      "Arpa şehriye çorba",
+      "Tavuk döner-patates garn.",
+      "Kabak sandal",
+      "Pirinç pilavı",
+      "Soslu makarna",
+      "Revani",
+      "Meyve",
+      "Çiğköfte",
+      "Mevsim salata",
+      "Alman salatası"
+    ],
+    "urun_kcal": [
+      170,
+      290,
+      180,
+      200,
+      210,
+      300,
+      114,
+      180,
+      59,
+      200
+    ],
+    "kaynak_toplam": 1903,
+    "hesaplanan_tum_satirlar_toplami": 1903,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş",
+    "enerji_kapsami": "Listelenen 10 kalemin tamamı; tüketilen tek öğün değil",
+    "standart_ogun_karsilastirmasina_uygun": false,
+    "kaynak_turu": "Kullanıcıdan menü panosu fotoğrafı",
+    "kaynak_dosyalar": [
+      "Ekonomi_Kasim_2026_Menu_Fotograf_1.jpeg",
+      "Ekonomi_Kasim_2026_Menu_Fotograf_2.jpeg"
+    ]
+  },
+  {
+    "universite": "İzmir Ekonomi",
+    "tarih": "2026-11-16",
+    "yemekler": [
+      "Düğün çorba",
+      "Sucuklu kuru fasülye",
+      "Zeytinyağlı brokoli yemeği",
+      "Pirinç pilavı",
+      "Domatesli erişte",
+      "Kemalpaşa tatlısı",
+      "Meyve",
+      "Pancarlı kısır",
+      "Mevsim salatası",
+      "Atom"
+    ],
+    "urun_kcal": [
+      154,
+      310,
+      150,
+      200,
+      200,
+      300,
+      114,
+      230,
+      59,
+      90
+    ],
+    "kaynak_toplam": 1807,
+    "hesaplanan_tum_satirlar_toplami": 1807,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş",
+    "enerji_kapsami": "Listelenen 10 kalemin tamamı; tüketilen tek öğün değil",
+    "standart_ogun_karsilastirmasina_uygun": false,
+    "kaynak_turu": "Kullanıcıdan menü panosu fotoğrafı",
+    "kaynak_dosyalar": [
+      "Ekonomi_Kasim_2026_Menu_Fotograf_1.jpeg",
+      "Ekonomi_Kasim_2026_Menu_Fotograf_2.jpeg"
+    ]
+  },
+  {
+    "universite": "İzmir Ekonomi",
+    "tarih": "2026-11-17",
+    "yemekler": [
+      "Süleymaniye çorba",
+      "Keşkekli lokma köfte",
+      "Sebze graten",
+      "Arpa şehriye pilavı",
+      "Nohutlu bulgur pilavı",
+      "Türk kahveli kazandibi",
+      "Meyve",
+      "Zeytinyağlı bezelye",
+      "Mevsim salata",
+      "Pembe sultan"
+    ],
+    "urun_kcal": [
+      140,
+      350,
+      145,
+      190,
+      200,
+      220,
+      114,
+      197,
+      59,
+      90
+    ],
+    "kaynak_toplam": 1705,
+    "hesaplanan_tum_satirlar_toplami": 1705,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş",
+    "enerji_kapsami": "Listelenen 10 kalemin tamamı; tüketilen tek öğün değil",
+    "standart_ogun_karsilastirmasina_uygun": false,
+    "kaynak_turu": "Kullanıcıdan menü panosu fotoğrafı",
+    "kaynak_dosyalar": [
+      "Ekonomi_Kasim_2026_Menu_Fotograf_1.jpeg",
+      "Ekonomi_Kasim_2026_Menu_Fotograf_2.jpeg"
+    ]
+  },
+  {
+    "universite": "İzmir Ekonomi",
+    "tarih": "2026-11-18",
+    "yemekler": [
+      "Tarhana çorba",
+      "Sebzeli tavuk graten",
+      "Taze fasulye yemeği",
+      "Makarna",
+      "Pirinç pilavı",
+      "Kıbrıs tatlısı",
+      "Meyve",
+      "Zeytinyağlı ot kavurma",
+      "Mevsim salatası",
+      "Kuru cacık"
+    ],
+    "urun_kcal": [
+      145,
+      325,
+      138,
+      190,
+      200,
+      360,
+      114,
+      190,
+      59,
+      90
+    ],
+    "kaynak_toplam": 1811,
+    "hesaplanan_tum_satirlar_toplami": 1811,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş",
+    "enerji_kapsami": "Listelenen 10 kalemin tamamı; tüketilen tek öğün değil",
+    "standart_ogun_karsilastirmasina_uygun": false,
+    "kaynak_turu": "Kullanıcıdan menü panosu fotoğrafı",
+    "kaynak_dosyalar": [
+      "Ekonomi_Kasim_2026_Menu_Fotograf_1.jpeg",
+      "Ekonomi_Kasim_2026_Menu_Fotograf_2.jpeg"
+    ]
+  },
+  {
+    "universite": "İzmir Ekonomi",
+    "tarih": "2026-11-19",
+    "yemekler": [
+      "İzmir çorba",
+      "Kıymalı karışık dolma",
+      "Bezelye yemeği",
+      "Peynirli rulo börek",
+      "Erişte",
+      "Damla sakızlı muhallebi",
+      "Meyve",
+      "Pancar turşusu",
+      "Mevsim salatası",
+      "Yoğurtlu köz biber"
+    ],
+    "urun_kcal": [
+      165,
+      330,
+      197,
+      190,
+      190,
+      280,
+      114,
+      120,
+      59,
+      90
+    ],
+    "kaynak_toplam": 1735,
+    "hesaplanan_tum_satirlar_toplami": 1735,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş",
+    "enerji_kapsami": "Listelenen 10 kalemin tamamı; tüketilen tek öğün değil",
+    "standart_ogun_karsilastirmasina_uygun": false,
+    "kaynak_turu": "Kullanıcıdan menü panosu fotoğrafı",
+    "kaynak_dosyalar": [
+      "Ekonomi_Kasim_2026_Menu_Fotograf_1.jpeg",
+      "Ekonomi_Kasim_2026_Menu_Fotograf_2.jpeg"
+    ]
+  },
+  {
+    "universite": "İzmir Ekonomi",
+    "tarih": "2026-11-20",
+    "yemekler": [
+      "Köz patlıcan çorba",
+      "Piliç şnitzel-patates garn.",
+      "Börülce yemeği",
+      "Pirinç pilavı",
+      "Makarna",
+      "Islak kek",
+      "Meyve",
+      "Zeytinyağlı nohut salatası",
+      "Mevsim salata",
+      "Cunda meze"
+    ],
+    "urun_kcal": [
+      153,
+      350,
+      185,
+      200,
+      190,
+      254,
+      114,
+      250,
+      59,
+      90
+    ],
+    "kaynak_toplam": 1845,
+    "hesaplanan_tum_satirlar_toplami": 1845,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş",
+    "enerji_kapsami": "Listelenen 10 kalemin tamamı; tüketilen tek öğün değil",
+    "standart_ogun_karsilastirmasina_uygun": false,
+    "kaynak_turu": "Kullanıcıdan menü panosu fotoğrafı",
+    "kaynak_dosyalar": [
+      "Ekonomi_Kasim_2026_Menu_Fotograf_1.jpeg",
+      "Ekonomi_Kasim_2026_Menu_Fotograf_2.jpeg"
+    ]
+  },
+  {
+    "universite": "İzmir Ekonomi",
+    "tarih": "2026-11-23",
+    "yemekler": [
+      "Sebze çorba",
+      "Kıymalı çökertme kebabı",
+      "Çıtır kabak-dip soslu",
+      "Sebzeli bulgur pilavı",
+      "Makarna kavurma",
+      "Çerkez tatlısı",
+      "Meyve",
+      "Tahinli ezo",
+      "Mevsim salatası",
+      "Atom"
+    ],
+    "urun_kcal": [
+      140,
+      320,
+      150,
+      185,
+      190,
+      300,
+      114,
+      180,
+      59,
+      90
+    ],
+    "kaynak_toplam": 1728,
+    "hesaplanan_tum_satirlar_toplami": 1728,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş",
+    "enerji_kapsami": "Listelenen 10 kalemin tamamı; tüketilen tek öğün değil",
+    "standart_ogun_karsilastirmasina_uygun": false,
+    "kaynak_turu": "Kullanıcıdan menü panosu fotoğrafı",
+    "kaynak_dosyalar": [
+      "Ekonomi_Kasim_2026_Menu_Fotograf_1.jpeg",
+      "Ekonomi_Kasim_2026_Menu_Fotograf_2.jpeg"
+    ]
+  },
+  {
+    "universite": "İzmir Ekonomi",
+    "tarih": "2026-11-24",
+    "yemekler": [
+      "Sütlü domates çorba",
+      "Piliç topkapı",
+      "Karnabahar yemeği",
+      "Soslu makarna",
+      "Peynirli börek-",
+      "İrmik helvası",
+      "Meyve",
+      "Zeytinyağlı kabak kalye",
+      "Mevsim salatası",
+      "Yoğurt"
+    ],
+    "urun_kcal": [
+      120,
+      380,
+      130,
+      210,
+      190,
+      280,
+      114,
+      180,
+      59,
+      90
+    ],
+    "kaynak_toplam": 1753,
+    "hesaplanan_tum_satirlar_toplami": 1753,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş",
+    "enerji_kapsami": "Listelenen 10 kalemin tamamı; tüketilen tek öğün değil",
+    "standart_ogun_karsilastirmasina_uygun": false,
+    "kaynak_turu": "Kullanıcıdan menü panosu fotoğrafı",
+    "kaynak_dosyalar": [
+      "Ekonomi_Kasim_2026_Menu_Fotograf_1.jpeg",
+      "Ekonomi_Kasim_2026_Menu_Fotograf_2.jpeg"
+    ]
+  },
+  {
+    "universite": "İzmir Ekonomi",
+    "tarih": "2026-11-25",
+    "yemekler": [
+      "Kesme çorbası",
+      "Tire köfte",
+      "Kuru fasülye yemeği",
+      "Sebzeli pirinç pilavı",
+      "Makarna",
+      "Peynir tatlısı",
+      "Meyve",
+      "Çiğ köfte",
+      "Mevsim salatası",
+      "Kuru cacık"
+    ],
+    "urun_kcal": [
+      185,
+      330,
+      295,
+      210,
+      190,
+      300,
+      114,
+      180,
+      59,
+      90
+    ],
+    "kaynak_toplam": 1953,
+    "hesaplanan_tum_satirlar_toplami": 1953,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş",
+    "enerji_kapsami": "Listelenen 10 kalemin tamamı; tüketilen tek öğün değil",
+    "standart_ogun_karsilastirmasina_uygun": false,
+    "kaynak_turu": "Kullanıcıdan menü panosu fotoğrafı",
+    "kaynak_dosyalar": [
+      "Ekonomi_Kasim_2026_Menu_Fotograf_1.jpeg",
+      "Ekonomi_Kasim_2026_Menu_Fotograf_2.jpeg"
+    ]
+  },
+  {
+    "universite": "İzmir Ekonomi",
+    "tarih": "2026-11-26",
+    "yemekler": [
+      "Tarhana çorba",
+      "Terbiyeli tavuk haşlama",
+      "Patlıcan yemeği",
+      "Domatesli bulgur pilavı",
+      "Fırın makarna",
+      "Orman meyveli magnolya",
+      "Meyve",
+      "Yeşil mercimek salatası",
+      "Mevsim salata",
+      "Kabak tarator"
+    ],
+    "urun_kcal": [
+      145,
+      345,
+      180,
+      200,
+      285,
+      250,
+      114,
+      195,
+      59,
+      90
+    ],
+    "kaynak_toplam": 1863,
+    "hesaplanan_tum_satirlar_toplami": 1863,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş",
+    "enerji_kapsami": "Listelenen 10 kalemin tamamı; tüketilen tek öğün değil",
+    "standart_ogun_karsilastirmasina_uygun": false,
+    "kaynak_turu": "Kullanıcıdan menü panosu fotoğrafı",
+    "kaynak_dosyalar": [
+      "Ekonomi_Kasim_2026_Menu_Fotograf_1.jpeg",
+      "Ekonomi_Kasim_2026_Menu_Fotograf_2.jpeg"
+    ]
+  },
+  {
+    "universite": "İzmir Ekonomi",
+    "tarih": "2026-11-27",
+    "yemekler": [
+      "İzmir çorba",
+      "Karışık pizza-patates cips",
+      "Yeşil mercimek yemeği",
+      "Arabiatta soslu penne",
+      "Pirinç pilavı",
+      "Trileçe",
+      "Meyve",
+      "Zeytinyağlı brokoli",
+      "Mevsim salata",
+      "Hardallı patates"
+    ],
+    "urun_kcal": [
+      165,
+      330,
+      224,
+      210,
+      200,
+      227,
+      114,
+      90,
+      59,
+      200
+    ],
+    "kaynak_toplam": 1819,
+    "hesaplanan_tum_satirlar_toplami": 1819,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş",
+    "enerji_kapsami": "Listelenen 10 kalemin tamamı; tüketilen tek öğün değil",
+    "standart_ogun_karsilastirmasina_uygun": false,
+    "kaynak_turu": "Kullanıcıdan menü panosu fotoğrafı",
+    "kaynak_dosyalar": [
+      "Ekonomi_Kasim_2026_Menu_Fotograf_1.jpeg",
+      "Ekonomi_Kasim_2026_Menu_Fotograf_2.jpeg"
+    ]
+  },
+  {
+    "universite": "İzmir Ekonomi",
+    "tarih": "2026-11-30",
+    "yemekler": [
+      "Mercimek çorba",
+      "Hünkar beğendi (Kıymalı)",
+      "Zeytinyağlı bezelye",
+      "Pirinç pilavı",
+      "Bulgur pilavı",
+      "Krem şokola",
+      "Meyve",
+      "Acılı ezme",
+      "Mevsim salata",
+      "Havuç tarator"
+    ],
+    "urun_kcal": [
+      140,
+      322,
+      197,
+      200,
+      185,
+      241,
+      114,
+      133,
+      59,
+      90
+    ],
+    "kaynak_toplam": 1681,
+    "hesaplanan_tum_satirlar_toplami": 1681,
+    "birim": "kcal",
+    "ekmek_kapsami": "Belirtilmemiş",
+    "enerji_kapsami": "Listelenen 10 kalemin tamamı; tüketilen tek öğün değil",
+    "standart_ogun_karsilastirmasina_uygun": false,
+    "kaynak_turu": "Kullanıcıdan menü panosu fotoğrafı",
+    "kaynak_dosyalar": [
+      "Ekonomi_Kasim_2026_Menu_Fotograf_1.jpeg",
+      "Ekonomi_Kasim_2026_Menu_Fotograf_2.jpeg"
+    ]
+  }
+]

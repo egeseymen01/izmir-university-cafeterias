@@ -1,0 +1,1958 @@
+[
+  {
+    "key": "Ege",
+    "name": "Ege Üniversitesi",
+    "price": "55 TL",
+    "price_source": "Öğrenci bildirimi • 5 Kasım",
+    "set": "4 kalem / gün",
+    "energy_value": "1250–1550",
+    "energy_unit": "kcal • yayımlanan günlük toplam",
+    "energy_note": "Dört menü türünde tüm ay aynı enerji değerleri var; teyit bekliyor. Ekmek kapsamı belirtilmemiş.",
+    "details": "Vegan, vejetaryen ve glutensiz menüler mevcut. Tam reçete ve makrobesin yok.",
+    "source_short": "sksdb.ege.edu.tr • Kasım öğle DOCX",
+    "source_file": "Ege_Kasim_2026_Ogle_Menusu.docx",
+    "counts": {
+      "et": 7,
+      "tavuk": 3,
+      "balik": 1,
+      "islenmis": 0,
+      "tavuk_suyu": 0
+    },
+    "main_total": 21,
+    "main_unique": 21,
+    "main_repeats": [],
+    "top_repeats": [
+      {
+        "name": "YOĞURT",
+        "days": 8
+      },
+      {
+        "name": "TER. PİRİNÇ PİLAVI",
+        "days": 5
+      },
+      {
+        "name": "EZOGELİN ÇORBASI",
+        "days": 4
+      },
+      {
+        "name": "MERCİMEK ÇORBASI",
+        "days": 3
+      }
+    ],
+    "index": 1,
+    "extra": "But, kır kebabı, musakka ve tas kebabında tür açık değil; sayımlar artabilir.",
+    "main_repeat_text": "Aynı ana yemek adı yeniden listelenmiyor. Tariflerin aynı olduğu varsayılmadı.",
+    "timeline": [
+      {
+        "day": 2,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 3,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 4,
+        "et": false,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 5,
+        "et": false,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 6,
+        "et": false,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 9,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 10,
+        "et": false,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 11,
+        "et": false,
+        "tavuk": true,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 12,
+        "et": false,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 13,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 16,
+        "et": false,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 17,
+        "et": false,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 18,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 19,
+        "et": false,
+        "tavuk": true,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 20,
+        "et": false,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 23,
+        "et": false,
+        "tavuk": true,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 24,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 25,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 26,
+        "et": false,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 27,
+        "et": false,
+        "tavuk": false,
+        "balik": true,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 30,
+        "et": false,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      }
+    ]
+  },
+  {
+    "key": "DEÜ",
+    "name": "Dokuz Eylül Üniversitesi",
+    "price": "65 TL",
+    "price_source": "Resmî tarife • 2026",
+    "set": "4–5 kalem / gün",
+    "energy_value": "950–1285",
+    "energy_unit": "kcal • yayımlanan günlük toplam",
+    "energy_note": "50 g ekmek / 136 kcal dahil. Günlük toplamlar reçete ve porsiyonla doğrulanamadı.",
+    "details": "Vegan menü: 750–950 kcal. Haftalık 325 TL; aynı gün ikinci öğün 100 TL.",
+    "source_short": "sks.deu.edu.tr • Kasım menü görseli",
+    "source_file": "Dokuz_Eylul_Kasim_2026_Menu.jpg",
+    "counts": {
+      "et": 5,
+      "tavuk": 5,
+      "balik": 0,
+      "islenmis": 0,
+      "tavuk_suyu": 0
+    },
+    "main_total": 21,
+    "main_unique": 21,
+    "main_repeats": [],
+    "top_repeats": [
+      {
+        "name": "Tatlı",
+        "days": 10
+      },
+      {
+        "name": "Meyve",
+        "days": 8
+      },
+      {
+        "name": "Yoğurt",
+        "days": 6
+      },
+      {
+        "name": "Turşu",
+        "days": 5
+      }
+    ],
+    "index": 2,
+    "extra": "Çiftlik / orman kebabı ve fırın but, açık tür sayımına katılmadı.",
+    "main_repeat_text": "Aynı ana yemek adı yeniden listelenmiyor. Tariflerin aynı olduğu varsayılmadı.",
+    "timeline": [
+      {
+        "day": 2,
+        "et": false,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 3,
+        "et": false,
+        "tavuk": true,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 4,
+        "et": false,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 5,
+        "et": false,
+        "tavuk": true,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 6,
+        "et": false,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 9,
+        "et": false,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 10,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 11,
+        "et": false,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 12,
+        "et": false,
+        "tavuk": true,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 13,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 16,
+        "et": false,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 17,
+        "et": false,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 18,
+        "et": false,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 19,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 20,
+        "et": false,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 23,
+        "et": false,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 24,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 25,
+        "et": false,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 26,
+        "et": false,
+        "tavuk": true,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 27,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 30,
+        "et": false,
+        "tavuk": true,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      }
+    ]
+  },
+  {
+    "key": "İYTE",
+    "name": "İzmir Yüksek Teknoloji Enstitüsü",
+    "price": "29,81 TL",
+    "price_source": "Resmî tarife • 2026–2027",
+    "set": "4 kalem / gün",
+    "energy_value": "740–1095",
+    "energy_unit": "cal • kaynak birimi aynen korundu",
+    "energy_note": "79/84 üründe enerji yazıyor. 5 eksik gün toplam dışı; 16 günlük toplam hesaplandı. kcal olarak çevrilmedi.",
+    "details": "İçindekiler beyanı mevcut; 8 tarihli ana yemek tam eşleşti. Porsiyon ve protein gramı yok.",
+    "source_short": "yks.iyte.edu.tr • Kasım XLSX + içerik beyanı",
+    "source_file": "IYTE_Kasim_2026_Menu.xlsx",
+    "counts": {
+      "et": 16,
+      "tavuk": 4,
+      "balik": 1,
+      "islenmis": 0,
+      "tavuk_suyu": 1
+    },
+    "main_total": 21,
+    "main_unique": 20,
+    "main_repeats": [
+      {
+        "name": "ETLİ KURU FASULYE",
+        "count": 2
+      }
+    ],
+    "top_repeats": [
+      {
+        "name": "MERCİMEK ÇORBA",
+        "days": 4
+      },
+      {
+        "name": "MEYVE",
+        "days": 4
+      },
+      {
+        "name": "AYRAN",
+        "days": 4
+      },
+      {
+        "name": "ŞEHRİYELİ PİRİNÇ PİLAVI",
+        "days": 4
+      }
+    ],
+    "index": 3,
+    "extra": "3 gün et sınıfı içerik beyanıyla desteklendi. Tavuk suyu çorba ayrıca 1 gün.",
+    "main_repeat_text": "Etli̇ kuru fasulye · 2 gün",
+    "timeline": [
+      {
+        "day": 2,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 3,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 4,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 5,
+        "et": false,
+        "tavuk": true,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 6,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 9,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 10,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 11,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 12,
+        "et": false,
+        "tavuk": true,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 13,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 16,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 17,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 18,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 19,
+        "et": false,
+        "tavuk": true,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 20,
+        "et": false,
+        "tavuk": false,
+        "balik": true,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 23,
+        "et": false,
+        "tavuk": true,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 24,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 25,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 26,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": true
+      },
+      {
+        "day": 27,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 30,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      }
+    ]
+  },
+  {
+    "key": "Demokrasi",
+    "name": "İzmir Demokrasi Üniversitesi",
+    "price": "Bilinmiyor",
+    "price_source": "Güncel öğrenci tarifesi yok",
+    "set": "5 kalem / gün",
+    "energy_value": "Yayımlanmamış",
+    "energy_unit": "Kalori / makrobesin / gramaj yok",
+    "energy_note": "İki ana yemek satırının alternatif mi, birlikte mi sunulduğu belirtilmiyor. Sunulan seçenek sayıldı.",
+    "details": "21 gün / 105 kalem. Alerjen açıklaması ve set seçim kuralları bulunmuyor.",
+    "source_short": "sksdb.idu.edu.tr • Kasım menü görseli",
+    "source_file": "Demokrasi_Kasim_2026_Menu.jpg",
+    "counts": {
+      "et": 14,
+      "tavuk": 6,
+      "balik": 1,
+      "islenmis": 0,
+      "tavuk_suyu": 1
+    },
+    "main_total": 42,
+    "main_unique": 41,
+    "main_repeats": [
+      {
+        "name": "Etli kuru fasulye",
+        "count": 2
+      }
+    ],
+    "top_repeats": [
+      {
+        "name": "Pirinç pilavı",
+        "days": 5
+      },
+      {
+        "name": "Mercimek çorba",
+        "days": 5
+      },
+      {
+        "name": "Ayran",
+        "days": 4
+      },
+      {
+        "name": "Meyve",
+        "days": 4
+      }
+    ],
+    "index": 4,
+    "extra": "Bir günde iki ana yemek seçeneği var. Tavuk suyu çorba ayrıca 1 gün.",
+    "main_repeat_text": "Etli kuru fasulye · 2 gün",
+    "timeline": [
+      {
+        "day": 2,
+        "et": false,
+        "tavuk": true,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 3,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": true
+      },
+      {
+        "day": 4,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 5,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 6,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 9,
+        "et": false,
+        "tavuk": true,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 10,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 11,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 12,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 13,
+        "et": false,
+        "tavuk": true,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 16,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 17,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 18,
+        "et": false,
+        "tavuk": true,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 19,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 20,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 23,
+        "et": false,
+        "tavuk": true,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 24,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 25,
+        "et": false,
+        "tavuk": false,
+        "balik": true,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 26,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 27,
+        "et": false,
+        "tavuk": true,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 30,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      }
+    ]
+  },
+  {
+    "key": "Bakırçay",
+    "name": "İzmir Bakırçay Üniversitesi",
+    "price": "53 TL",
+    "price_source": "Öğrenci bildirimi • 5 Kasım",
+    "set": "4 kalem / gün",
+    "energy_value": "1040–1415",
+    "energy_unit": "kkal • yayımlanan günlük toplam",
+    "energy_note": "100 g ekmek / 256 kkal dahil. 2 Kasım AYRAN/SALATA seçiminin toplamla ilişkisi belirsiz.",
+    "details": "Personel: 200 TL bildirimi; öğrenci fiyatıyla karıştırılmaz. Reçete, makrobesin ve porsiyon yok.",
+    "source_short": "sks.bakircay.edu.tr • aylık web tablosu",
+    "source_file": "Bakircay_Kasim_2026_Menu.md",
+    "counts": {
+      "et": 5,
+      "tavuk": 7,
+      "balik": 0,
+      "islenmis": 0,
+      "tavuk_suyu": 2
+    },
+    "main_total": 21,
+    "main_unique": 20,
+    "main_repeats": [
+      {
+        "name": "Çıtır tavuk",
+        "count": 2
+      }
+    ],
+    "top_repeats": [
+      {
+        "name": "Mercimek çorba",
+        "days": 4
+      },
+      {
+        "name": "Tarhana çorbası",
+        "days": 4
+      },
+      {
+        "name": "Yoğurt",
+        "days": 4
+      },
+      {
+        "name": "Pirinç pilavı",
+        "days": 3
+      }
+    ],
+    "index": 5,
+    "extra": "Tavuk: 6 gün ana yemek + 1 gün çorba. Tavuk suyu ayrıca 2 gün.",
+    "main_repeat_text": "Çıtır tavuk · 2 gün",
+    "timeline": [
+      {
+        "day": 2,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 3,
+        "et": false,
+        "tavuk": true,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 4,
+        "et": false,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 5,
+        "et": false,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 6,
+        "et": false,
+        "tavuk": true,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 9,
+        "et": false,
+        "tavuk": true,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 10,
+        "et": false,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 11,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 12,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 13,
+        "et": false,
+        "tavuk": true,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 16,
+        "et": false,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 17,
+        "et": false,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 18,
+        "et": false,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 19,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": true
+      },
+      {
+        "day": 20,
+        "et": false,
+        "tavuk": true,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 23,
+        "et": false,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 24,
+        "et": false,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 25,
+        "et": false,
+        "tavuk": true,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 26,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": true
+      },
+      {
+        "day": 27,
+        "et": false,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 30,
+        "et": false,
+        "tavuk": true,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      }
+    ]
+  },
+  {
+    "key": "Kâtip Çelebi",
+    "name": "İzmir Kâtip Çelebi Üniversitesi",
+    "price": "45 TL",
+    "price_source": "Öğrenci bildirimi • 5 Kasım",
+    "set": "4 kalem / gün",
+    "energy_value": "Yayımlanmamış",
+    "energy_unit": "Kalori / makrobesin / gramaj yok",
+    "energy_note": "Standart aylık PDF esas alındı. Vejetaryen 4 Kasım PDF–günlük sayfa farkı ayrı tutuluyor.",
+    "details": "Vejetaryen menü 5 kalem. Kart/bakiye prosedürü var; güncel resmî fiyat teyidi yok.",
+    "source_short": "sks.ikcu.edu.tr • Kasım standart PDF",
+    "source_file": "Katip_Celebi_Kasim_2026_Standart.pdf",
+    "counts": {
+      "et": 10,
+      "tavuk": 9,
+      "balik": 0,
+      "islenmis": 0,
+      "tavuk_suyu": 0
+    },
+    "main_total": 21,
+    "main_unique": 20,
+    "main_repeats": [
+      {
+        "name": "Tavuk pirzola + garnitür",
+        "count": 2
+      }
+    ],
+    "top_repeats": [
+      {
+        "name": "Mercimek çorba",
+        "days": 6
+      },
+      {
+        "name": "Bulgur pilavı",
+        "days": 4
+      },
+      {
+        "name": "Tarhana çorba",
+        "days": 4
+      },
+      {
+        "name": "Ayran",
+        "days": 4
+      }
+    ],
+    "index": 6,
+    "extra": "Orman ve sultan kebabında tür belirtilmiyor; et/tavuk sayımına katılmadı.",
+    "main_repeat_text": "Tavuk pirzola + garnitür · 2 gün",
+    "timeline": [
+      {
+        "day": 2,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 3,
+        "et": false,
+        "tavuk": true,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 4,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 5,
+        "et": false,
+        "tavuk": true,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 6,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 9,
+        "et": false,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 10,
+        "et": false,
+        "tavuk": true,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 11,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 12,
+        "et": false,
+        "tavuk": true,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 13,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 16,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 17,
+        "et": false,
+        "tavuk": true,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 18,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 19,
+        "et": false,
+        "tavuk": true,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 20,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 23,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 24,
+        "et": false,
+        "tavuk": true,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 25,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 26,
+        "et": false,
+        "tavuk": true,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 27,
+        "et": false,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 30,
+        "et": false,
+        "tavuk": true,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      }
+    ]
+  },
+  {
+    "key": "Yaşar",
+    "name": "Yaşar Üniversitesi",
+    "price": "202,50 TL",
+    "price_source": "Resmî menüdeki fiyat",
+    "set": "4 çeşit seçmeli set",
+    "energy_value": "15–530",
+    "energy_unit": "Kaynakta “kalori” / ürün • 19 günün seçenekleri",
+    "energy_note": "23 ve 30 Kasım şüpheli hücreler nedeniyle bu aralık dışında. Seçenekler toplanmadı; tek öğün toplamı değildir.",
+    "details": "Alerjen yıldızı var; tür belirtmiyor, yıldızsız = alerjensiz değil. Su 13 TL; ayran 20 TL.",
+    "source_short": "yasar.edu.tr • Kasım PDF, fiyat + öğle sayfası",
+    "source_file": "Yasar_Kasim_2026_Menuler.pdf",
+    "counts": {
+      "et": 10,
+      "tavuk": 8,
+      "balik": 2,
+      "islenmis": 0,
+      "tavuk_suyu": 0
+    },
+    "main_total": 21,
+    "main_unique": 19,
+    "main_repeats": [
+      {
+        "name": "ETLİ KURU FASÜLYE",
+        "count": 3
+      }
+    ],
+    "top_repeats": [
+      {
+        "name": "YOĞURT/AYRAN",
+        "days": 21
+      },
+      {
+        "name": "MEVSİM SALATA",
+        "days": 21
+      },
+      {
+        "name": "MEVSİM MEYVESİ 2 ÇEŞİT",
+        "days": 21
+      },
+      {
+        "name": "MERCİMEK ÇORBASI",
+        "days": 5
+      }
+    ],
+    "index": 7,
+    "extra": "Tavuk: 6 gün ana yemek + 2 gün salata. Balık: 1 ana yemek + 1 salata.",
+    "main_repeat_text": "Etli̇ kuru fasülye · 3 gün",
+    "timeline": [
+      {
+        "day": 2,
+        "et": false,
+        "tavuk": true,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 3,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 4,
+        "et": false,
+        "tavuk": true,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 5,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 6,
+        "et": false,
+        "tavuk": true,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 9,
+        "et": false,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 10,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 11,
+        "et": false,
+        "tavuk": true,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 12,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 13,
+        "et": false,
+        "tavuk": false,
+        "balik": true,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 16,
+        "et": false,
+        "tavuk": true,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 17,
+        "et": true,
+        "tavuk": true,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 18,
+        "et": false,
+        "tavuk": true,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 19,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 20,
+        "et": false,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 23,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 24,
+        "et": false,
+        "tavuk": true,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 25,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 26,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 27,
+        "et": false,
+        "tavuk": false,
+        "balik": true,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 30,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      }
+    ]
+  },
+  {
+    "key": "Tınaztepe",
+    "name": "İzmir Tınaztepe Üniversitesi",
+    "price": "Bilinmiyor",
+    "price_source": "300 TL iddiası doğrulanmadı",
+    "set": "5 kalem / gün",
+    "energy_value": "Yayımlanmamış",
+    "energy_unit": "Kalori / makrobesin / gramaj yok",
+    "energy_note": "30 Kasım iki sayfaya bölünüyor; beş kalem dahil edildi. ARTAVUT / ARNAVUT yazımı tek ad sayıldı.",
+    "details": "21 gün / 105 kalem. Alerjen, porsiyon ve güncel öğrenci tarife kapsamı eksik.",
+    "source_short": "tinaztepe.edu.tr • Kasım PDF, iki sayfa",
+    "source_file": "Tinaztepe_Kasim_2026_Menu.pdf",
+    "counts": {
+      "et": 4,
+      "tavuk": 5,
+      "balik": 0,
+      "islenmis": 0,
+      "tavuk_suyu": 3
+    },
+    "main_total": 21,
+    "main_unique": 20,
+    "main_repeats": [
+      {
+        "name": "Arnavut tavuk",
+        "count": 2
+      }
+    ],
+    "top_repeats": [
+      {
+        "name": "Yoğurt",
+        "days": 13
+      },
+      {
+        "name": "Meyve",
+        "days": 10
+      },
+      {
+        "name": "Ayran",
+        "days": 8
+      },
+      {
+        "name": "Şeh. pirinç pilavı",
+        "days": 7
+      }
+    ],
+    "index": 8,
+    "extra": "Tavuk suyu çorba ayrıca 3 gün. Mantı, musakka, ızgara ve kebapta tür belirsiz.",
+    "main_repeat_text": "Arnavut tavuk · 2 gün",
+    "timeline": [
+      {
+        "day": 2,
+        "et": false,
+        "tavuk": true,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 3,
+        "et": false,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 4,
+        "et": false,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 5,
+        "et": false,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 6,
+        "et": false,
+        "tavuk": true,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 9,
+        "et": false,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": true
+      },
+      {
+        "day": 10,
+        "et": false,
+        "tavuk": true,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 11,
+        "et": false,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 12,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 13,
+        "et": false,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 16,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 17,
+        "et": false,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 18,
+        "et": false,
+        "tavuk": true,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 19,
+        "et": false,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 20,
+        "et": false,
+        "tavuk": true,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 23,
+        "et": false,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": true
+      },
+      {
+        "day": 24,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 25,
+        "et": false,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 26,
+        "et": false,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 27,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 30,
+        "et": false,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": true
+      }
+    ]
+  },
+  {
+    "key": "Ekonomi",
+    "name": "İzmir Ekonomi Üniversitesi",
+    "price": "117 TL",
+    "price_source": "Öğrenci bildirimi + MyIEU ekranı",
+    "set": "3 çeşit öğrenci menüsü",
+    "energy_value": "59–380",
+    "energy_unit": "kcal / ürün • 210 kalemin yayımlanan aralığı",
+    "energy_note": "Her gün 10 seçenek ve kcal var. Setin hangi 3 gruptan seçildiği ve et/tavuk ek ücreti belirsiz.",
+    "details": "4 çeşit 130 TL; 5 çeşit 260 TL. Bu setlerin kapsamı belirsiz. Makrobesin ve porsiyon yok.",
+    "source_short": "Kullanıcı menü fotoğrafları + MyIEU fiyat ekranı",
+    "source_file": "Ekonomi_Kasim_2026_Menu_Fotograf_2.jpeg",
+    "counts": {
+      "et": 9,
+      "tavuk": 9,
+      "balik": 0,
+      "islenmis": 1,
+      "tavuk_suyu": 0
+    },
+    "main_total": 21,
+    "main_unique": 21,
+    "main_repeats": [],
+    "top_repeats": [
+      {
+        "name": "Mevsim salata",
+        "days": 21
+      },
+      {
+        "name": "Meyve",
+        "days": 21
+      },
+      {
+        "name": "Pirinç pilavı",
+        "days": 10
+      },
+      {
+        "name": "Makarna",
+        "days": 5
+      }
+    ],
+    "index": 9,
+    "extra": "Sucuklu kuru fasulye ayrıca 1 gün. Yağlama ve karışık pizzanın türü belirsiz.",
+    "main_repeat_text": "Aynı ana yemek adı yeniden listelenmiyor. Tariflerin aynı olduğu varsayılmadı.",
+    "timeline": [
+      {
+        "day": 2,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 3,
+        "et": false,
+        "tavuk": true,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 4,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 5,
+        "et": false,
+        "tavuk": true,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 6,
+        "et": false,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 9,
+        "et": false,
+        "tavuk": true,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 10,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 11,
+        "et": false,
+        "tavuk": true,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 12,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 13,
+        "et": false,
+        "tavuk": true,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 16,
+        "et": false,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": true,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 17,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 18,
+        "et": false,
+        "tavuk": true,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 19,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 20,
+        "et": false,
+        "tavuk": true,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 23,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 24,
+        "et": false,
+        "tavuk": true,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 25,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 26,
+        "et": false,
+        "tavuk": true,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 27,
+        "et": false,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      },
+      {
+        "day": 30,
+        "et": true,
+        "tavuk": false,
+        "balik": false,
+        "islenmis": false,
+        "tavuk_suyu": false
+      }
+    ]
+  }
+]

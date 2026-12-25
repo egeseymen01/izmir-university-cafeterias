@@ -1,0 +1,40 @@
+{
+  "universite": "İzmir Bakırçay Üniversitesi",
+  "alinma_tarihi": "2026-11-05",
+  "mesaj_tarihi": null,
+  "mesaj_saatleri": [
+    "15:02",
+    "15:03"
+  ],
+  "kaynak_turu": "Kullanıcının ilettiği yönlendirilmiş arkadaş mesajı ekran görüntüsü",
+  "kaynak_dosyasi": "Bakircay_Fiyat_Mesaji_2026-11-05.png",
+  "dogrulama_sinifi": "Ö — öğrenci/arkadaş bildirimi; resmî teyit yok",
+  "fiyatlar": [
+    {
+      "kisi_grubu": "Öğrenci",
+      "tutar": 53,
+      "para_birimi": "TRY"
+    },
+    {
+      "kisi_grubu": "Personel",
+      "tutar": 200,
+      "para_birimi": "TRY",
+      "alt_grup": null
+    }
+  ],
+  "yururluk_tarihi": null,
+  "ogun": null,
+  "baglam": "Kasım 2026 öğle menüsü araştırması; mesaj öğünü belirtmiyor",
+  "kampus": null,
+  "set_kapsami": null,
+  "rezervasyon_kosulu": null,
+  "ikinci_ogun_kosulu": null,
+  "resmi_web_kontrolu": {
+    "tarih": "2026-11-05",
+    "sonuc": "53/200 TL tutarlarını doğrulayan tarife elde edilemedi; YKS bağlantısı web aracıyla açılamadı",
+    "adresler": [
+      "https://sks.bakircay.edu.tr/",
+      "https://yks.bakircay.edu.tr/Login.aspx"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "tur": "Standart",
+    "gun_sayisi": 30,
+    "standartla_ayni_kalori_gun_sayisi": 30
+  },
+  {
+    "tur": "Vegan",
+    "gun_sayisi": 30,
+    "standartla_ayni_kalori_gun_sayisi": 30
+  },
+  {
+    "tur": "Vejetaryen",
+    "gun_sayisi": 30,
+    "standartla_ayni_kalori_gun_sayisi": 30
+  },
+  {
+    "tur": "Glutensiz",
+    "gun_sayisi": 30,
+    "standartla_ayni_kalori_gun_sayisi": 30
+  }
+]

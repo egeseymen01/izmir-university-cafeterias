@@ -1,0 +1,610 @@
+{
+  "Ege_Kasim_2026_Ogle_Menusu": [
+    {
+      "gun": "01",
+      "kcal": "1350",
+      "metin": "01\nKR. DOMATES ÇORBA\nETLİ MANTI\nŞAKŞUKA\nSUPANGLE\nCAL: 1350  kcal"
+    },
+    {
+      "gun": "02",
+      "kcal": "1250",
+      "metin": "02\nETLİ NOHUT\nŞEH. PİRİNÇ PİLAVI\nYOĞURT\nKARIŞIK TURŞU\n                                        CAL:  1250 kcal"
+    },
+    {
+      "gun": "03",
+      "kcal": "1550",
+      "metin": "03\nMERCİMEK ÇORBASI\nİZMİR KÖFTE\nFES. SOS. MAKARNA\nKAZANDİBİ\n                                       CAL:  1550 kcal"
+    },
+    {
+      "gun": "04",
+      "kcal": "1370",
+      "metin": "04\nKR.SEBZE ÇORBASI\nFIR. GAR. SPECİAL BUT\nKISIR\nAYRAN\nCAL: 1370 kcal"
+    },
+    {
+      "gun": "05",
+      "kcal": "1390",
+      "metin": "05\nEZOGELİN ÇORBASI\nKIR KEBABI\nTER. PİRİNÇ PİLAVI\nYOĞURT\nCAL:1390 kcal"
+    },
+    {
+      "gun": "06",
+      "kcal": "1360",
+      "metin": "06\nMAHLUTA ÇORBASI\nYOĞ. ISPANAK\nPATATESLİ BÖREK\nŞAMBALİ\nCAL:1360 kcal "
+    },
+    {
+      "gun": "07",
+      "kcal": "1358",
+      "metin": "07\nKR. DOMATES ÇORBASI\nGAR. KAR. PİZZA\nTAVA PATATES\nAYRAN\nCAL: 1358 kcal"
+    },
+    {
+      "gun": "08",
+      "kcal": "1290",
+      "metin": "08\nKR. MANTAR ÇORBA\nBARBUNYA PİLAKİ\nTER. PİRİNÇ PİLAVI\nYOĞURT\nCAL: 1290 kcal"
+    },
+    {
+      "gun": "09",
+      "kcal": "1350",
+      "metin": "09\nEZOGELİN ÇORBASI\nP.ÜSTÜ ET DÖNER\nMEVSİM SALATA\nAYRAN\n CAL:  1350 kcal"
+    },
+    {
+      "gun": "10",
+      "kcal": "1380",
+      "metin": "10\nPATLICAN MUSAKKA\nBULGUR PİLAVI\nKURU CACIK\nSARAY BURMA\nCAL: 1380 kcal"
+    },
+    {
+      "gun": "11",
+      "kcal": "1490",
+      "metin": "11\nYAYLA ÇORBASI\nFIR. GAR. PİLİÇ BAGET\nNAP. SOS. MAKARNA\nPEMBE SULTAN\n                          CAL: 1490 kcal"
+    },
+    {
+      "gun": "12",
+      "kcal": "1250",
+      "metin": "12\nZ.Y. KURU FASULYE\nTER. PİRİNÇ PİLAVI\nYOĞURT\nMEYVE \nCAL:  1250 kcal"
+    },
+    {
+      "gun": "13",
+      "kcal": "1350",
+      "metin": "13\nKR. DOMATES ÇORBASI\nETLİ MANTI\nBÖRÜLCE PİYAZI\nMAGNOLYA\nCAL:1350 kcal "
+    },
+    {
+      "gun": "14",
+      "kcal": "1280",
+      "metin": "14\nTARHANA ÇORBASI\nETLİ MEVSİM TÜRLÜ\nBULGUR PİLAVI\nYOĞURT\nCAL: 1280 kcal"
+    },
+    {
+      "gun": "15",
+      "kcal": "1390",
+      "metin": "15\nŞAFAK ÇORBA\nFIR. KÖFTE PATATES\nNAP. SOS. MAKARNA\nKURU CACIK\nCAL: 1390 kcal"
+    },
+    {
+      "gun": "16",
+      "kcal": "1350",
+      "metin": "16\nZ.Y. TAZE FASULYE\nTER. PİRİNÇ PİLAVI\nYOĞURT\nCEV. BAKLAVA\n CAL:  1350 kcal"
+    },
+    {
+      "gun": "17",
+      "kcal": "1420",
+      "metin": "17\nYOĞURT ÇORBASI\nPÜR. TAS KEBABI\nKEKLİK PİLAVI\nMEYVE\n                         CAL:  1420 kcal"
+    },
+    {
+      "gun": "18",
+      "kcal": "1390",
+      "metin": "18\nEZOGELİN ÇORBASI\nSEBZELİ KÖFTE\nTER. PİRİNÇ PİLAVI\nKIŞ SALATASI\n                         CAL:  1390 kcal"
+    },
+    {
+      "gun": "19",
+      "kcal": "1490",
+      "metin": "19\nMERCİMEK ÇORBASI\nGAR. ÇITIR PİLİÇ\nFES. SOS. MAKARNA\nSUPANGLE\n                                         CAL: 1490 kcal"
+    },
+    {
+      "gun": "20",
+      "kcal": "1250",
+      "metin": "20\nZ.Y. NOHUT\nKÖYLÜ PİLAVI\nYOĞURT\nKARIŞIK TURŞU\n                                           CAL:1250 kcal"
+    },
+    {
+      "gun": "21",
+      "kcal": "1358",
+      "metin": "21\nTARHANA ÇORBASI\nGAR. KAR. PİZZA\nBONFRİT\nAYRAN\n                                              CAL:1358 kcal"
+    },
+    {
+      "gun": "22",
+      "kcal": "1290",
+      "metin": "22\nKR. SEBZE ÇORBA\nBARBUNYA PİLAKİ\nTER. PİRİNÇ PİLAVI\nYOĞURT\n                                        CAL: 1290 kcal"
+    },
+    {
+      "gun": "23",
+      "kcal": "1360",
+      "metin": "23\nEZOGELİN ÇORBASI\nP. ÜSTÜ TAVUK DÖNER\nYEŞİL SALATA\nAYRAN\n                                       CAL: 1360 kcal"
+    },
+    {
+      "gun": "24",
+      "kcal": "1450",
+      "metin": "24\nKIY. Y. MERCİMEK\nPEYNİRLİ ERİŞTE\nYOĞURT\nŞÖBİYET                               \n                                         CAL:1450 kcal"
+    },
+    {
+      "gun": "25",
+      "kcal": "1420",
+      "metin": "25\nKR. SEBZE ÇORBA\nPÜR. ET SOTE\nTER. PİRİNÇ PİLAVI\nKURU CACIK\n                         CAL:  1420 kcal"
+    },
+    {
+      "gun": "26",
+      "kcal": "1400",
+      "metin": "26\nZ.Y. BAMYA\nBULGUR  PİLAVI\nYOĞURT\nCEVİZLİ BROWNİE\n                       CAL: 1400 kcal"
+    },
+    {
+      "gun": "27",
+      "kcal": "1350",
+      "metin": "27\nMERCİMEK ÇORBASI\nBALIK TAVA\nMEVSİM SALATA\nTAHİN HELVA\n                                        CAL: 1350 kcal"
+    },
+    {
+      "gun": "28",
+      "kcal": "1420",
+      "metin": "28\nKR. MANTAR ÇORBA\nPÜR. MİSKET KÖFTE\nŞEH. PİRİNÇ PİLAVI\nAYRAN\n                                           CAL:  1420 kcal"
+    },
+    {
+      "gun": "29",
+      "kcal": "1380",
+      "metin": "29\nZ.Y. KURU FASULYE\nBULGUR PİLAVI\nYOĞURT\nKARIŞIK TURŞU\n                                        CAL:  1380 kcal"
+    },
+    {
+      "gun": "30",
+      "kcal": "1350",
+      "metin": "30\nHAVUÇLU BEZELYE\nŞEH. PİRİNÇ PİLAVI\nYOĞURT\nCEV. BAKLAVA\n                                        CAL:  1350"
+    }
+  ],
+  "Ege_Kasim_2026_Vegan": [
+    {
+      "gun": "01",
+      "kcal": "1350",
+      "metin": "01\nDOMATES ÇORBA\nŞAKŞUKA\nPİRİNÇ PİLAVI\nKAKAO TOPU\nCAL: 1350  kcal"
+    },
+    {
+      "gun": "02",
+      "kcal": "1250",
+      "metin": "02\nZ.Y. NOHUT\nŞEH. PİRİNÇ PİLAVI\nKARIŞIK TURŞU\nMEYVE\n                                        CAL:  1250 kcal"
+    },
+    {
+      "gun": "03",
+      "kcal": "1550",
+      "metin": "03\nMERCİMEK ÇORBASI\nSEBZE SOTE\nMAKARNA\nMEVSİM SALATA\n                                       CAL:  1550 kcal"
+    },
+    {
+      "gun": "04",
+      "kcal": "1370",
+      "metin": "04\nSEBZE ÇORBASI\nFIR. KAR. MÜCVER\nKISIR\nMEYVE\nCAL: 1370 kcal"
+    },
+    {
+      "gun": "05",
+      "kcal": "1390",
+      "metin": "05\nEZOGELİN ÇORBASI\nZ.Y. TAZE FASULYE\nPİRİNÇ PİLAVI\nTAHİN HELVA\nCAL:1390 kcal"
+    },
+    {
+      "gun": "06",
+      "kcal": "1360",
+      "metin": "06\nMAHLUTA ÇORBASI\nZ.Y. ISPANAK\nPATATESLİ BÖREK\nİRMİK HELVASI\nCAL:1360 kcal "
+    },
+    {
+      "gun": "07",
+      "kcal": "1358",
+      "metin": "07\nDOMATES ÇORBASI\nZ.Y. TAZE FASULYE\nTAVA PATATES\nMEYVE\nCAL: 1358 kcal"
+    },
+    {
+      "gun": "08",
+      "kcal": "1290",
+      "metin": "08\nMANTAR ÇORBA\nBARBUNYA PİLAKİ\nPİRİNÇ PİLAVI\nTAHİN HELVA\nCAL: 1290 kcal"
+    },
+    {
+      "gun": "09",
+      "kcal": "1350",
+      "metin": "09\nEZOGELİN ÇORBASI\nP.ÜSTÜ NOHUT\nMEVSİM SALATA\nMEYVE\n CAL:  1350 kcal"
+    },
+    {
+      "gun": "10",
+      "kcal": "1380",
+      "metin": "10\nMELANZENE\nBULGUR PİLAVI\nMEVSİM SALATA\nUN HELVASI\nCAL: 1380 kcal"
+    },
+    {
+      "gun": "11",
+      "kcal": "1490",
+      "metin": "11\nPİRİNÇ ÇORBASI\nSEBZE SOTE\nNAP. SOS. MAKARNA\nZ.Y. PANCAR EZME\n                          CAL: 1490 kcal"
+    },
+    {
+      "gun": "12",
+      "kcal": "1250",
+      "metin": "12\nZ.Y. KURU FASULYE\nPİRİNÇ PİLAVI\nMEVSİM SALATA\nMEYVE \nCAL:  1250 kcal"
+    },
+    {
+      "gun": "13",
+      "kcal": "1350",
+      "metin": "13\nDOMATES ÇORBASI\nKISIR\nBÖRÜLCE PİYAZI\nMUZ TOPU\nCAL:1350 kcal "
+    },
+    {
+      "gun": "14",
+      "kcal": "1280",
+      "metin": "14\nDOMATES ÇORBASI\nMEVSİM TÜRLÜ\nBULGUR PİLAVI\nMEYVE\nCAL: 1280 kcal"
+    },
+    {
+      "gun": "15",
+      "kcal": "1390",
+      "metin": "15\nŞAFAK ÇORBA\nKAR. KIZARTMA\nNAP. SOS. MAKARNA\nÇOBAN SALATA\nCAL: 1390 kcal"
+    },
+    {
+      "gun": "16",
+      "kcal": "1350",
+      "metin": "16\nZ.Y. TAZE FASULYE\nPİRİNÇ PİLAVI\nMEVSİM SALATA\nİRMİK HELVASI\n CAL:  1350 kcal"
+    },
+    {
+      "gun": "17",
+      "kcal": "1420",
+      "metin": "17\nPİRİNÇ ÇORBASI\nFIR. KAR. MÜCVER\nKEKLİK PİLAVI\nMEYVE\n                         CAL:  1420 kcal"
+    },
+    {
+      "gun": "18",
+      "kcal": "1390",
+      "metin": "18\nEZOGELİN ÇORBASI\nSEBZE SOTE\nPİRİNÇ PİLAVI\nKIŞ SALATASI\n                         CAL:  1390 kcal"
+    },
+    {
+      "gun": "19",
+      "kcal": "1490",
+      "metin": "19\nMERCİMEK ÇORBASI\nGAR.ÇITIR KARNABAHAR\nMAKARNA\nKAKAO TOPU\n                                         CAL: 1490 kcal"
+    },
+    {
+      "gun": "20",
+      "kcal": "1250",
+      "metin": "20\nZ.Y. NOHUT\nKÖYLÜ PİLAVI\nKARIŞIK TURŞU\nMEYVE\n                                           CAL:1250 kcal"
+    },
+    {
+      "gun": "21",
+      "kcal": "1358",
+      "metin": "21\nDOMATES ÇORBASI\nZ.Y. BAMYA\nBONFRİT\nMEYVE\n                                              CAL:1358 kcal"
+    },
+    {
+      "gun": "22",
+      "kcal": "1290",
+      "metin": "22\nSEBZE ÇORBA\nBARBUNYA PİLAKİ\nPİRİNÇ PİLAVI\nMEVSİM SALATA\n                                        CAL: 1290 kcal"
+    },
+    {
+      "gun": "23",
+      "kcal": "1360",
+      "metin": "23\nEZOGELİN ÇORBASI\nP. ÜSTÜ KURU FASULYE\nYEŞİL SALATA\nMEYVE\n                                       CAL: 1360 kcal"
+    },
+    {
+      "gun": "24",
+      "kcal": "1450",
+      "metin": "24\nZ.Y. Y. MERCİMEK\nERİŞTE\nMEVSİM SALATA\nUN HELVASI\n                                         CAL:1450 kcal"
+    },
+    {
+      "gun": "25",
+      "kcal": "1420",
+      "metin": "25\nSEBZE ÇORBA\nZ.Y. TAZE FASULYE\nPİRİNÇ PİLAVI\nMEYVE\n                         CAL:  1420 kcal"
+    },
+    {
+      "gun": "26",
+      "kcal": "1400",
+      "metin": "26\nZ.Y. BAMYA\nBULGUR  PİLAVI\nÇOBAN SALATA\nKAKAO TOPU\n                       CAL: 1400 kcal"
+    },
+    {
+      "gun": "27",
+      "kcal": "1350",
+      "metin": "27\nMERCİMEK ÇORBASI\nKISIR\nMEVSİM SALATA\nTAHİN HELVA\n                                        CAL: 1350 kcal"
+    },
+    {
+      "gun": "28",
+      "kcal": "1420",
+      "metin": "28\nMANTAR ÇORBA\nSEBZE SOTE\nŞEH. PİRİNÇ PİLAVI\nMEYVE\n\n                                           CAL:  1420 kcal"
+    },
+    {
+      "gun": "29",
+      "kcal": "1380",
+      "metin": "29\nZ.Y. KURU FASULYE\nBULGUR PİLAVI\nKARIŞIK TURŞU\nMEVSİM SALATA\n\n                                        CAL:  1380 kcal"
+    },
+    {
+      "gun": "30",
+      "kcal": "1350",
+      "metin": "30\nHAVUÇLU BEZELYE\nŞEH. PİRİNÇ PİLAVI\nMEVSİM SALATA\nİRMİK HELVASI\n                                        CAL:  1350"
+    }
+  ],
+  "Ege_Kasim_2026_Vejetaryen": [
+    {
+      "gun": "01",
+      "kcal": "1350",
+      "metin": "01\nKR. DOMATES ÇORBA\nŞAKŞUKA\nPİRİNÇ PİLAVI\nSUPANGLE\nCAL: 1350  kcal"
+    },
+    {
+      "gun": "02",
+      "kcal": "1250",
+      "metin": "02\nZ.Y. NOHUT\nŞEH. PİRİNÇ PİLAVI\nYOĞURT\nKARIŞIK TURŞU\n                                        CAL:  1250 kcal"
+    },
+    {
+      "gun": "03",
+      "kcal": "1550",
+      "metin": "03\nMERCİMEK ÇORBASI\nSEBZE SOTE\nFES. SOS. MAKARNA\nKAZANDİBİ\n                                       CAL:  1550 kcal"
+    },
+    {
+      "gun": "04",
+      "kcal": "1370",
+      "metin": "04\nKR.SEBZE ÇORBASI\nFIR. KAR. MÜCVER\nKISIR\nAYRAN\nCAL: 1370 kcal"
+    },
+    {
+      "gun": "05",
+      "kcal": "1390",
+      "metin": "05\nEZOGELİN ÇORBASI\nZ.Y. TAZE FASULYE\nTER. PİRİNÇ PİLAVI\nYOĞURT\nCAL:1390 kcal"
+    },
+    {
+      "gun": "06",
+      "kcal": "1360",
+      "metin": "06\nMAHLUTA ÇORBASI\nYOĞ. ISPANAK\nPATATESLİ BÖREK\nŞAMBALİ\nCAL:1360 kcal "
+    },
+    {
+      "gun": "07",
+      "kcal": "1358",
+      "metin": "07\nKR. DOMATES ÇORBASI\nGAR. SEBZELİ PİZZA\nTAVA PATATES\nAYRAN\nCAL: 1358 kcal"
+    },
+    {
+      "gun": "08",
+      "kcal": "1290",
+      "metin": "08\nKR. MANTAR ÇORBA\nBARBUNYA PİLAKİ\nTER. PİRİNÇ PİLAVI\nYOĞURT\nCAL: 1290 kcal"
+    },
+    {
+      "gun": "09",
+      "kcal": "1350",
+      "metin": "09\nEZOGELİN ÇORBASI\nP.ÜSTÜ NOHUT\nMEVSİM SALATA\nAYRAN\n CAL:  1350 kcal"
+    },
+    {
+      "gun": "10",
+      "kcal": "1380",
+      "metin": "10\nMELANZENE\nBULGUR PİLAVI\nKURU CACIK\nSARAY BURMA\nCAL: 1380 kcal"
+    },
+    {
+      "gun": "11",
+      "kcal": "1490",
+      "metin": "11\nYAYLA ÇORBASI\nSEBZE SOTE\nNAP. SOS. MAKARNA\nPEMBE SULTAN\n                          CAL: 1490 kcal"
+    },
+    {
+      "gun": "12",
+      "kcal": "1250",
+      "metin": "12\nZ.Y. KURU FASULYE\nTER. PİRİNÇ PİLAVI\nYOĞURT\nMEYVE \nCAL:  1250 kcal"
+    },
+    {
+      "gun": "13",
+      "kcal": "1350",
+      "metin": "13\nKR. DOMATES ÇORBASI\nKISIR\nBÖRÜLCE PİYAZI\nMAGNOLYA\nCAL:1350 kcal "
+    },
+    {
+      "gun": "14",
+      "kcal": "1280",
+      "metin": "14\nTARHANA ÇORBASI\nMEVSİM TÜRLÜ\nBULGUR PİLAVI\nYOĞURT\nCAL: 1280 kcal"
+    },
+    {
+      "gun": "15",
+      "kcal": "1390",
+      "metin": "15\nŞAFAK ÇORBA\nKAR. KIZARTMA\nNAP. SOS. MAKARNA\nKURU CACIK\nCAL: 1390 kcal"
+    },
+    {
+      "gun": "16",
+      "kcal": "1350",
+      "metin": "16\nZ.Y. TAZE FASULYE\nTER. PİRİNÇ PİLAVI\nYOĞURT\nCEV. BAKLAVA\n CAL:  1350 kcal"
+    },
+    {
+      "gun": "17",
+      "kcal": "1420",
+      "metin": "17\nYOĞURT ÇORBASI\nFIR. KAR. MÜCVER\nKEKLİK PİLAVI\nMEYVE\n                         CAL:  1420 kcal"
+    },
+    {
+      "gun": "18",
+      "kcal": "1390",
+      "metin": "18\nEZOGELİN ÇORBASI\nSEBZE SOTE\nTER. PİRİNÇ PİLAVI\nKIŞ SALATASI\n                         CAL:  1390 kcal"
+    },
+    {
+      "gun": "19",
+      "kcal": "1490",
+      "metin": "19\nMERCİMEK ÇORBASI\nGAR.ÇITIR KARNABAHAR\nFES. SOS. MAKARNA\nSUPANGLE\n                                         CAL: 1490 kcal"
+    },
+    {
+      "gun": "20",
+      "kcal": "1250",
+      "metin": "20\nZ.Y. NOHUT\nKÖYLÜ PİLAVI\nYOĞURT\nKARIŞIK TURŞU\n                                           CAL:1250 kcal"
+    },
+    {
+      "gun": "21",
+      "kcal": "1358",
+      "metin": "21\nTARHANA ÇORBASI\nGAR. SEBZELİ PİZZA\nBONFRİT\nAYRAN\n                                              CAL:1358 kcal"
+    },
+    {
+      "gun": "22",
+      "kcal": "1290",
+      "metin": "22\nKR. SEBZE ÇORBA\nBARBUNYA PİLAKİ\nTER. PİRİNÇ PİLAVI\nYOĞURT\n                                        CAL: 1290 kcal"
+    },
+    {
+      "gun": "23",
+      "kcal": "1360",
+      "metin": "23\nEZOGELİN ÇORBASI\nP. ÜSTÜ KURU FASULYE\nYEŞİL SALATA\nAYRAN\n                                       CAL: 1360 kcal"
+    },
+    {
+      "gun": "24",
+      "kcal": "1450",
+      "metin": "24\nZ.Y. Y. MERCİMEK\nPEYNİRLİ ERİŞTE\nYOĞURT\nŞÖBİYET                               \n                                         CAL:1450 kcal"
+    },
+    {
+      "gun": "25",
+      "kcal": "1420",
+      "metin": "25\nKR. SEBZE ÇORBA\nZ.Y. TAZE FASULYE\nTER. PİRİNÇ PİLAVI\nKURU CACIK\n                         CAL:  1420 kcal"
+    },
+    {
+      "gun": "26",
+      "kcal": "1400",
+      "metin": "26\nZ.Y. BAMYA\nBULGUR  PİLAVI\nYOĞURT\nCEVİZLİ BROWNİE\n                       CAL: 1400 kcal"
+    },
+    {
+      "gun": "27",
+      "kcal": "1350",
+      "metin": "27\nMERCİMEK ÇORBASI\nKISIR\nMEVSİM SALATA\nTAHİN HELVA\n                                        CAL: 1350 kcal"
+    },
+    {
+      "gun": "28",
+      "kcal": "1420",
+      "metin": "28\nKR. MANTAR ÇORBA\nSEBZE SOTE\nŞEH. PİRİNÇ PİLAVI\nAYRAN\n\n                                           CAL:  1420 kcal"
+    },
+    {
+      "gun": "29",
+      "kcal": "1380",
+      "metin": "29\nZ.Y. KURU FASULYE\nBULGUR PİLAVI\nYOĞURT\nKARIŞIK TURŞU\n\n                                        CAL:  1380 kcal"
+    },
+    {
+      "gun": "30",
+      "kcal": "1350",
+      "metin": "30\nHAVUÇLU BEZELYE\nŞEH. PİRİNÇ PİLAVI\nYOĞURT\nCEV. BAKLAVA\n                                        CAL:  1350"
+    }
+  ],
+  "Ege_Kasim_2026_Glutensiz": [
+    {
+      "gun": "01",
+      "kcal": "1350",
+      "metin": "01\nKR. DOMATES ÇORBA\nSEBZELİ ET SOTE\nŞAKŞUKA\nYOĞURT\nCAL: 1350  kcal"
+    },
+    {
+      "gun": "02",
+      "kcal": "1250",
+      "metin": "02\nETLİ NOHUT\nPİRİNÇ PİLAVI\nYOĞURT\nKARIŞIK TURŞU\n                                        CAL:  1250 kcal"
+    },
+    {
+      "gun": "03",
+      "kcal": "1550",
+      "metin": "03\nMERCİMEK ÇORBASI\nSEB. KIYMA SOTE\nPİRİNÇ PİLAVI\nMEYVE\n                                       CAL:  1550 kcal"
+    },
+    {
+      "gun": "04",
+      "kcal": "1370",
+      "metin": "04\nKR.SEBZE ÇORBASI\nGAR. SEPCİAL BUT\nPİRİNÇ PİLAVI\nAYRAN\nCAL: 1370 kcal"
+    },
+    {
+      "gun": "05",
+      "kcal": "1390",
+      "metin": "05\nEZOGELİN ÇORBASI\nKIR KEBABI\nPİRİNÇ PİLAVI\nYOĞURT\nCAL:1390 kcal"
+    },
+    {
+      "gun": "06",
+      "kcal": "1360",
+      "metin": "06\nMAHLUTA ÇORBASI\nZ.Y. ISPANAK\nPATATES TAVA\nYOĞURT\nCAL:1360 kcal "
+    },
+    {
+      "gun": "07",
+      "kcal": "1358",
+      "metin": "07\nKR. DOMATES ÇORBASI\nZ.Y. TAZE FASULYE\nTAVA PATATES\nAYRAN\nCAL: 1358 kcal"
+    },
+    {
+      "gun": "08",
+      "kcal": "1290",
+      "metin": "08\nKR. MANTAR ÇORBA\nBARBUNYA PİLAKİ\nPİRİNÇ PİLAVI\nYOĞURT\nCAL: 1290 kcal"
+    },
+    {
+      "gun": "09",
+      "kcal": "1350",
+      "metin": "09\nEZOGELİN ÇORBASI\nP.ÜSTÜ NOHUT\nMEVSİM SALATA\nAYRAN\n CAL:  1350 kcal"
+    },
+    {
+      "gun": "10",
+      "kcal": "1380",
+      "metin": "10\nPATLICAN MUSAKKA\nPİRİNÇ  PİLAVI\nKURU CACIK\nMEYVE\nCAL: 1380 kcal"
+    },
+    {
+      "gun": "11",
+      "kcal": "1490",
+      "metin": "11\nYAYLA ÇORBASI\nFIR. GAR. PİLİÇ BAGET\nPİRİNÇ PİLAVI\nPEMBE SULTAN\n                          CAL: 1490 kcal"
+    },
+    {
+      "gun": "12",
+      "kcal": "1250",
+      "metin": "12\nZ.Y. KURU FASULYE\nPİRİNÇ PİLAVI\nYOĞURT\nMEYVE \nCAL:  1250 kcal"
+    },
+    {
+      "gun": "13",
+      "kcal": "1350",
+      "metin": "13\nKR. DOMATES ÇORBASI\nSEBZELİ ET SOTE\nBÖRÜLCE PİYAZI\nMAGNOLYA\nCAL:1350 kcal "
+    },
+    {
+      "gun": "14",
+      "kcal": "1280",
+      "metin": "14\nDOMATES ÇORBASI\nETLİ MEVSİM TÜRLÜ\nPİRİNÇ PİLAVI\nYOĞURT\nCAL: 1280 kcal"
+    },
+    {
+      "gun": "15",
+      "kcal": "1390",
+      "metin": "15\nŞAFAK ÇORBA\nSEB. KIYMA KAVURMA\nPATATES TAVA\nKURU CACIK\nCAL: 1390 kcal"
+    },
+    {
+      "gun": "16",
+      "kcal": "1350",
+      "metin": "16\nZ.Y. TAZE FASULYE\nPİRİNÇ PİLAVI\nYOĞURT\nMEYVE\n CAL:  1350 kcal"
+    },
+    {
+      "gun": "17",
+      "kcal": "1420",
+      "metin": "17\nYOĞURT ÇORBASI\nTAS KEBABI\nPİRİNÇ PİLAVI\nMEYVE\n                         CAL:  1420 kcal"
+    },
+    {
+      "gun": "18",
+      "kcal": "1390",
+      "metin": "18\nEZOGELİN ÇORBASI\nSEB. KIYMA KAVURMA\nPİRİNÇ PİLAVI\nKIŞ SALATASI\n                         CAL:  1390 kcal"
+    },
+    {
+      "gun": "19",
+      "kcal": "1490",
+      "metin": "19\nMERCİMEK ÇORBASI\nPİLİÇ KAVURMA\nPİRİNÇ PİLAVI\nMEVSİM SALATA\n                                         CAL: 1490 kcal"
+    },
+    {
+      "gun": "20",
+      "kcal": "1250",
+      "metin": "20\nZ.Y. NOHUT\nPİRİNÇ PİLAVI\nYOĞURT\nKARIŞIK TURŞU\n                                           CAL:1250 kcal"
+    },
+    {
+      "gun": "21",
+      "kcal": "1358",
+      "metin": "21\nDOMATES ÇORBASI\nZ.Y. BAMYA\nBONFRİT\nAYRAN\n                                              CAL:1358 kcal"
+    },
+    {
+      "gun": "22",
+      "kcal": "1290",
+      "metin": "22\nKR. SEBZE ÇORBA\nBARBUNYA PİLAKİ\nPİRİNÇ PİLAVI\nYOĞURT\n                                        CAL: 1290 kcal"
+    },
+    {
+      "gun": "23",
+      "kcal": "1360",
+      "metin": "23\nEZOGELİN ÇORBASI\nP. ÜSTÜ KURU FASULYE\nYEŞİL SALATA\nAYRAN\n                                       CAL: 1360 kcal"
+    },
+    {
+      "gun": "24",
+      "kcal": "1450",
+      "metin": "24\nKIY. Y. MERCİMEK\nPİRİNÇ PİLAVI\nYOĞURT\nMEYVE                               \n                                         CAL:1450 kcal"
+    },
+    {
+      "gun": "25",
+      "kcal": "1420",
+      "metin": "25\nKR. SEBZE ÇORBA\nET SOTE\nPİRİNÇ PİLAVI\nKURU CACIK\n                         CAL:  1420 kcal"
+    },
+    {
+      "gun": "26",
+      "kcal": "1400",
+      "metin": "26\nZ.Y. BAMYA\nPİRİNÇ PİLAVI\nYOĞURT\nMEYVE\n                       CAL: 1400 kcal"
+    },
+    {
+      "gun": "27",
+      "kcal": "1350",
+      "metin": "27\nMERCİMEK ÇORBASI\nBALIK TAVA\nMEVSİM SALATA\nMEYVE\n                                        CAL: 1350 kcal"
+    },
+    {
+      "gun": "28",
+      "kcal": "1420",
+      "metin": "28\nKR. MANTAR ÇORBA\nPAT. KIYMA KAVURMA\nPİRİNÇ PİLAVI\nAYRAN\n                                           CAL:  1420 kcal"
+    },
+    {
+      "gun": "29",
+      "kcal": "1380",
+      "metin": "29\nZ.Y. KURU FASULYE\nPİRİNÇ PİLAVI\nYOĞURT\nKARIŞIK TURŞU\n                                        CAL:  1380 kcal"
+    },
+    {
+      "gun": "30",
+      "kcal": "1350",
+      "metin": "30\nHAVUÇLU BEZELYE\nPİRİNÇ PİLAVI\nYOĞURT\nMEYVE\n                                        CAL:  1350"
+    }
+  ]
+}

@@ -1,0 +1,2082 @@
+[
+  {
+    "yemek": "ANKARA TAVA",
+    "icindekiler": "Ayçiçek Yağı, Çarliston Biber, Dana Eti, Dereotu, Domates, Arpa Şehriye, Kuru Soğan, Tuz",
+    "pdf_sayfa": 1,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "DANA EMENSE",
+    "icindekiler": "Ayçiçek Yağı, Çarliston Biber, Kapya Biber, Dana Eti, Domates, Kuru Soğan, Kültür Mantarı, Maydanoz, Tuz, Domates Salçası.",
+    "pdf_sayfa": 1,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "MANTARLI SALÇALI BİFTEK",
+    "icindekiler": "Ayçiçek Yağı, Çarliston Biber, Kapya Biber, Dana Eti, Domates, Kuru Soğan, Kültür Mantarı, Domates Salçası, Tuz, Buğday Unu, Tuz.",
+    "pdf_sayfa": 1,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "ELBASAN TAVA",
+    "icindekiler": "Ayçiçek Yağı, Çarliston Biber, Kapya Biber, Dana Eti, Domates, Kaşar Peyniri, Kuru Soğan, Domates Salçası, Süt, Buğday Unu, Yumurta, Tuz.",
+    "pdf_sayfa": 1,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "İSLİM KEBAP",
+    "icindekiler": "Ayçiçek Yağı, Çarliston Biber, Kapya Biber, Dana Eti, Domates, Kuru Soğan, Domates Salçası, Tuz, Patlıcan.",
+    "pdf_sayfa": 1,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "SALÇALI KEBAP",
+    "icindekiler": "Çarliston Biber, Dana Eti, Domates, Kapya Biber, Domates Salçası, Tuz, Ayçiçek Yağı.",
+    "pdf_sayfa": 1,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "BOSTAN KEBABI",
+    "icindekiler": "Ayçiçek Yağı, Çarliston Biber, Kapya Biber, Buğday Unu, Süt, Dana Eti, Yumurta, Kaşar Peyniri, Domates, Kuru Soğan, Domates Salçası, Tuz, Patlıcan, Maydanoz.",
+    "pdf_sayfa": 1,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "BAHÇIVAN KEBABI",
+    "icindekiler": "Ayçiçek Yağı, Kabak, Çarliston Biber, Kapya Biber, Dana Eti, Domates, Kuru Soğan, Domates Salçası, Tuz, Patlıcan, Patates.",
+    "pdf_sayfa": 1,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "ET HAŞLAMA",
+    "icindekiler": "Ayçiçek Yağı, Dana Eti, Havuç, Limon, Kuru Soğan, Patates, Tuz.",
+    "pdf_sayfa": 1,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "ÇİFTLİK KEBABI",
+    "icindekiler": "Ayçiçek Yağı, Çarliston Biber, Kapya Biber, Dana Eti, Domates, Havuç, Domates Salçası, Tuz, Bezelye, Patates.",
+    "pdf_sayfa": 1,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "ALİ NAZİK",
+    "icindekiler": "Patlıcan, Dana Eti, Domates, Çarliston Biber, Kapya Biber, Yoğurt, Buğday Unu, Ayçiçek Yağı, Tuz.",
+    "pdf_sayfa": 1,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "PÜRELİ KEBAP",
+    "icindekiler": "Ayçiçek Yağı, Çarliston Biber, Kapya Biber, Dana Eti, Kuru Soğan, Patates, Domates Salçası, Süt, Tuz.",
+    "pdf_sayfa": 1,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "ÇARDAK KEBABI",
+    "icindekiler": "Ayçiçek Yağı, Çarliston Biber, Kapya Biber, Dana Eti, Yufka, Kuru Soğan, Yoğurt, Domates Salçası, Tuz, Buğday Unu, Yumurta.",
+    "pdf_sayfa": 1,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "BEĞENDİ KEBAP",
+    "icindekiler": "Ayçiçek Yağı, Çarliston Biber, Kapya Biber, Dana Eti, Domates, Kuru Soğan, Kaşar Peyniri, Tuz, Patlıcan, Süt, Buğday Unu.",
+    "pdf_sayfa": 1,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "ORMAN KEBABI",
+    "icindekiler": "Ayçiçek Yağı, Çarliston Biber, Kapya Biber, Dana Eti, Bezelye, Domates, Havuç, Kuru Soğan, Patates, Tuz.",
+    "pdf_sayfa": 1,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "MANTARLI ET SOTE",
+    "icindekiler": "Ayçiçek Yağı, Çarliston Biber, Kapya Biber, Dana Eti, Domates, Kuru Soğan, Kültür Mantarı, Domates Salçası, Tuz.",
+    "pdf_sayfa": 1,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "PATLICAN KEBABI",
+    "icindekiler": "Patlıcan, Dana Eti, Domates, Domates Salçası, Çarliston Biber, Yoğurt, Ayçiçek Yağı, Tuz.",
+    "pdf_sayfa": 1,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "SARAY KEBABI",
+    "icindekiler": "Ayçiçek Yağı, Badem İçi, Dana Eti, Kuru Soğan, Kültür Mantarı, Tuz, Yeşil Soğan.",
+    "pdf_sayfa": 1,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "TEPSİ KEBABI",
+    "icindekiler": "Ayçiçek Yağı, Bezelye, Çarliston Biber, Kapya Biber, Dana Eti, Domates, Kuru Soğan, Patates, Domates Salçası, Havuç, Tuz.",
+    "pdf_sayfa": 1,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "AVCI KEBABI",
+    "icindekiler": "Ayçiçek Yağı, Çarliston Biber, Kapya Biber, Dana Eti, Domates, Tuz, Domates Salçası, Kuru Soğan, Patates, Havuç, Bezelye.",
+    "pdf_sayfa": 2,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "SANDAL KEBABI",
+    "icindekiler": "Ayçiçek Yağı, Çarliston Biber, Kapya Biber, Buğday Unu, Yumurta, Dana Eti, Domates, Kabak, Kaşar Peyniri, Kuru Soğan, Domates Salçası, Süt, Tuz.",
+    "pdf_sayfa": 2,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "YOĞURTLU KEBAP",
+    "icindekiler": "Dana Eti, Yoğurt, Domates Salçası, Ayçiçek Yağı, Kuru Nane, Tuz, Kuru Soğan, Çarliston Biber, Kapya Biber.",
+    "pdf_sayfa": 2,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "ŞEHRİYELİ GÜVEÇ",
+    "icindekiler": "Arpa Şehriye, Ayçiçek Yağı, Çarliston Biber, Kapya Biber, Dana Eti, Domates, Kuru Soğan, Tuz.",
+    "pdf_sayfa": 2,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "MACAR GULUŞ",
+    "icindekiler": "Ayçiçek Yağı, Çarliston Biber, Kapya Biber, Dana Eti, Havuç, Kuru Soğan, Patates, Domates Salçası, Tuz.",
+    "pdf_sayfa": 2,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "ET SOTE",
+    "icindekiler": "Ayçiçek Yağı, Çarliston Biber, Kapya Biber, Dana Eti, Domates, Kuru Soğan, Domates Salçası, Tuz.",
+    "pdf_sayfa": 2,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "ÇOBAN KAVURMA",
+    "icindekiler": "Dana Eti, Ayçiçek Yağı, Çarliston Biber, Kapya Biber, Domates, Kuru Soğan, Tuz.",
+    "pdf_sayfa": 2,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "TAS KEBABI",
+    "icindekiler": "Ayçiçek Yağı, Çarliston Biber, Kapya Biber, Dana Eti, Domates, Kuru Soğan, Patates, Domates Salçası, Tuz.",
+    "pdf_sayfa": 2,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "SEBZELİ GÜVEÇ",
+    "icindekiler": "Ayçiçek Yağı, Bezelye, Dana Eti, Havuç, Kuru Soğan, Domates, Patates, Domates Salçası, Tuz.",
+    "pdf_sayfa": 2,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "ÇÖKERTME KEBABI",
+    "icindekiler": "Ayçiçek Yağı, Kibrit Patates, Dana Eti, Yoğurt, Kuru Soğan, Domates, Çarliston Biber, Kapya Biber, Domates Salçası, Tuz.",
+    "pdf_sayfa": 2,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "HAMSİ TAVA",
+    "icindekiler": "Ayçiçek Yağı, Hamsi (Temizlenmiş), Limon, Mısır Unu, Tuz, Havuç, Buğday Unu, Beyaz Lahana, Maydanoz, Turp, Marul.",
+    "pdf_sayfa": 2,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "MEZGİT TAVA",
+    "icindekiler": "Ayçiçek Yağı, Mezgit (Temizlenmiş), Limon, Mısır Unu, Tuz, Havuç, Buğday Unu, Beyaz Lahana, Maydanoz, Turp, Marul.",
+    "pdf_sayfa": 2,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "SARDALYE TAVA",
+    "icindekiler": "Ayçiçek Yağı, Sardalye (Temizlenmiş), Limon, Mısır Unu, Tuz, Havuç, Buğday Unu, Beyaz Lahana, Maydanoz, Turp, Marul.",
+    "pdf_sayfa": 2,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "HİNDİ SOTE",
+    "icindekiler": "Ayçiçek Yağı, Çarliston Biber, Domates, Hindi Eti, Kuru Soğan, Domates Salçası, Tuz.",
+    "pdf_sayfa": 2,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "MANTARLI HİNDİ SOTE",
+    "icindekiler": "Ayçiçek Yağı, Çarliston Biber, Domates, Hindi Eti, Kuru Soğan, Domates Salçası, Tuz, Kültür Mantarı.",
+    "pdf_sayfa": 2,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "HİNDİ TANDIR",
+    "icindekiler": "Ayçiçek Yağı, Havuç, Hindi Eti, Kuru Soğan, Domates Salçası, Tuz.",
+    "pdf_sayfa": 2,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "ROSTO KÖFTE (PÜRELİ)",
+    "icindekiler": "Dana Eti, Patates, Domates Salçası, Tuz, Kuru Soğan, Süt, Ayçiçek Yağı, Yumurta, Maydanoz, Çarliston Biber, Ekmek, Domates.",
+    "pdf_sayfa": 3,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "İZMİR KÖFTE",
+    "icindekiler": "Dana Eti, Patates, Ekmek, Domates Salçası, Domates, Tuz, Ayçiçek Yağı, Kuru Soğan, Kimyon, Yumurta, Karabiber, Maydanoz.",
+    "pdf_sayfa": 3,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "KADINBUDU KÖFTE",
+    "icindekiler": "Dana Eti, Ayçiçek Yağı, Ekmek, Yumurta, Pirinç, Kuru Soğan, Tuz, Karabiber, Maydanoz, Domates, Patates.",
+    "pdf_sayfa": 3,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "SALÇALI KÖFTE",
+    "icindekiler": "Dana Eti, Patates, Domates Salçası, Domates, Tuz, Kuru Soğan, Ayçiçek Yağı, Yumurta, Havuç, Çarliston Biber, Maydanoz, Kimyon, Karabiber, Ekmek.",
+    "pdf_sayfa": 3,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "FIRIN KÖFTE",
+    "icindekiler": "Dana Eti, Patates, Domates Salçası, Domates, Tuz, Ayçiçek Yağı, Karabiber, Yumurta, Ekmek, Kimyon, Çarliston Biber, Havuç, Kuru Soğan.",
+    "pdf_sayfa": 3,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "NOHUTLU KÖFTE",
+    "icindekiler": "Nohut, Dana Eti, Ayçiçek Yağı, Havuç, Çarliston Biber, Patates, Tuz, Maydanoz, Domates, Domates Salçası, Karabiber, Ekmek, Yumurta.",
+    "pdf_sayfa": 3,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "PATATESLİ KURU KÖFTE",
+    "icindekiler": "Dana Eti, Ayçiçek Yağı, Tuz, Kırmızıbiber Toz, Karabiber, Kimyon, Ekmek, Yumurta, Maydanoz, Kuru Soğan, Patates.",
+    "pdf_sayfa": 3,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "MECİDİYE KÖFTE",
+    "icindekiler": "Ayçiçek Yağı, Dana Eti, Çarliston Biber, Patlıcan, Tuz, Domates Salçası, Domates, Kuru Soğan, Kırmızıbiber Toz, Ekmek, Yumurta.",
+    "pdf_sayfa": 3,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "BAHÇIVAN KÖFTE",
+    "icindekiler": "Ayçiçek Yağı, Çarliston Biber, Domates, Ekmek, Havuç, Dana Eti, Kuru Soğan, Maydanoz, Tuz.",
+    "pdf_sayfa": 3,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "MİSKET KÖFTE",
+    "icindekiler": "Dana Eti, Ayçiçek Yağı, Tuz, Çarliston Biber, Karabiber, Kimyon, Ekmek, Yumurta, Maydanoz, Kuru Soğan, Patates, Domates Salçası.",
+    "pdf_sayfa": 3,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "İNEGÖL KÖFTE",
+    "icindekiler": "Dana Eti, Ayçiçek Yağı, Tuz, Kırmızıbiber Toz, Karabiber, Kimyon, Ekmek, Yumurta, Maydanoz, Kuru Soğan, Patates, Limon.",
+    "pdf_sayfa": 3,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "TEPSİ KÖFTE",
+    "icindekiler": "Ayçiçek Yağı, Buğday Unu, Ekmek, Dana Eti, Havuç, Karabiber, Kimyon, Kuru Soğan, Maydanoz, Patates, Salça, Tuz, Yumurta.",
+    "pdf_sayfa": 3,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "HASANPAŞA KÖFTE",
+    "icindekiler": "Ayçiçek Yağı, Dana Eti, Karabiber, Ekmek, Kuru Soğan, Maydanoz, Patates, Domates, Domates Salçası, Süt, Tuz, Yumurta, Kaşar Peyniri, Çarliston Biber.",
+    "pdf_sayfa": 3,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "SEBZELİ KÖFTE",
+    "icindekiler": "Ayçiçek Yağı, Bezelye, Ekmek, Dana Eti, Havuç, Karabiber, Kimyon, Kuru Soğan, Maydanoz, Domates, Patates, Domates Salçası, Tuz, Yumurta.",
+    "pdf_sayfa": 3,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "SOSLU KURU KÖFTE",
+    "icindekiler": "Dana Eti, Ayçiçek Yağı, Tuz, Karabiber, Kimyon, Ekmek, Yumurta, Maydanoz, Kuru Soğan, Patates, Domates, Çarliston Biber, Domates Salçası.",
+    "pdf_sayfa": 3,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "KÜRDAN KÖFTE",
+    "icindekiler": "Dana Eti, Ayçiçek Yağı, Tuz, Kırmızıbiber Toz, Karabiber, Kimyon, Ekmek, Yumurta, Kuru Soğan, Patates, Domates, Çarliston Biber, Domates Salçası.",
+    "pdf_sayfa": 3,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "KURU KÖFTE (SEBZE GARNİTÜRLÜ)",
+    "icindekiler": "Dana Eti, Ekmek, Ayçiçek Yağı, Tuz, Kırmızıbiber Toz, Karabiber, Kimyon, Patates, Yumurta, Maydanoz, Kuru Soğan, Bezelye, Domates, Çarliston Biber, Kabak, Patlıcan, Havuç.",
+    "pdf_sayfa": 3,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "PATATES PÜRELİ ÇILDIR KÖFTE",
+    "icindekiler": "Dana Eti, Ayçiçek Yağı, Tuz, Kırmızıbiber Toz, Karabiber, Kimyon, Ekmek, Yumurta, Patates, Süt, Kaşar Peyniri, Domates Salçası, Yoğurt, Domates.",
+    "pdf_sayfa": 4,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "ÇİFTLİK KÖFTE",
+    "icindekiler": "Ayçiçek Yağı, Bezelye, Dana Eti, Havuç, Karabiber, Ekmek, Kuru Soğan, Maydanoz, Domates, Patates, Domates Salçası, Tuz, Yumurta.",
+    "pdf_sayfa": 4,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "SEBZELİ ROSTO KÖFTE",
+    "icindekiler": "Dana Eti, Ayçiçek Yağı, Tuz, Kırmızıbiber Toz, Karabiber, Kimyon, Ekmek, Kabak, Patlıcan, Yumurta, Kuru Soğan, Patates, Çarliston Biber, Bezelye.",
+    "pdf_sayfa": 4,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "İSLİM KÖFTE",
+    "icindekiler": "Ayçiçek Yağı, Çarliston Biber, Dana Eti, Domates, Kuru Soğan, Patlıcan, Domates Salçası, Tuz.",
+    "pdf_sayfa": 4,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "DALYAN KÖFTE (PATATES KIZARTMALI)",
+    "icindekiler": "Dana Eti, Domates Salçası, Domates, Tuz, Kuru Soğan, Ayçiçek Yağı, Karabiber, Çarliston Biber, Bezelye, Maydanoz, Patates, Yumurta, Ekmek, Havuç.",
+    "pdf_sayfa": 4,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "EKŞİLİ KÖFTE",
+    "icindekiler": "Dana Eti, Ayçiçek Yağı, Tuz, Kuru Soğan, Patates, Limon, Havuç, Yoğurt, Pirinç, Karabiber, Kimyon, Yumurta, Maydanoz, Ekmek, Bezelye.",
+    "pdf_sayfa": 4,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "SOSLU SEBZELİ TAVUK",
+    "icindekiler": "Tavuk But, Bezelye, Havuç, Kabak, Patates, Ayçiçek Yağı, Maydanoz, Karabiber, Kekik, Çarliston Biber, Domates, Tuz, Domates Salçası.",
+    "pdf_sayfa": 4,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "TAVUK YAHNİ",
+    "icindekiler": "Tavuk But, Patates, Domates Salçası, Tuz, Ayçiçek Yağı, Karabiber, Çarliston Biber, Domates, Havuç, Buğday Unu, Kuru Soğan, Kekik.",
+    "pdf_sayfa": 4,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "TAVUKLU SULTAN KEBABI",
+    "icindekiler": "Ayçiçek Yağı, Çarliston Biber, Domates, Tuz, Patlıcan, Domates Salçası, Tavuk Bonfile, Buğday Unu, Bezelye, Yufka, Yumurta, Süt, Kaşar Peyniri.",
+    "pdf_sayfa": 4,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "FIRIN TAVUK",
+    "icindekiler": "Ayçiçek Yağı, Karabiber, Patates, Domates Salçası, Tavuk But, Tuz, Havuç, Bezelye, Kırmızıbiber.",
+    "pdf_sayfa": 4,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "TAVUK HAŞLAMA",
+    "icindekiler": "Ayçiçek Yağı, Havuç, Karabiber, Maydanoz, Patates, Tavuk But, Tuz.",
+    "pdf_sayfa": 4,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "TAVUK ROTİ",
+    "icindekiler": "Ayçiçek Yağı, Çarliston Biber, Domates, Karabiber, Kültür Mantarı, Patates, Domates Salçası, Tavuk But, Tuz.",
+    "pdf_sayfa": 4,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "TAVUKLU BEYKOZ KEBAP",
+    "icindekiler": "Patlıcan, Tavuk Bonfile, Süt, Patates, Kaşar Peyniri, Ayçiçek Yağı, Domates Salçası, Domates, Kuru Soğan, Tuz.",
+    "pdf_sayfa": 4,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "TAVUK SOTE",
+    "icindekiler": "Ayçiçek Yağı, Çarliston Biber, Domates, Patates, Kuru Soğan, Domates Salçası, Tavuk Bonfile, Tuz.",
+    "pdf_sayfa": 4,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "TAVUKLU İSLİM KEBAP",
+    "icindekiler": "Ayçiçek Yağı, Çarliston Biber, Domates, Karabiber, Patlıcan, Domates Salçası, Tavuk Bonfile, Tuz.",
+    "pdf_sayfa": 4,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "TAVUK ŞİNİTZEL",
+    "icindekiler": "Ayçiçek Yağı, Galeta Unu, Karabiber, Tavuk Bonfile, Patates, Buğday Unu, Yumurta, Süt, Tuz.",
+    "pdf_sayfa": 4,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "SUSAMLI TAVUK",
+    "icindekiler": "Ayçiçek Yağı, Susam, Süt, Tavuk Bonfile, Patates, Buğday Unu, Yumurta, Galeta Unu, Tuz.",
+    "pdf_sayfa": 4,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "ÇITIR TAVUK",
+    "icindekiler": "Ayçiçek Yağı, Karabiber, Toz Kırmızıbiber, Tavuk Bonfile, Tuz, Süt, Galeta Unu, Patates, Buğday Unu.",
+    "pdf_sayfa": 4,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "SEBZELİ ÇITIR TAVUK",
+    "icindekiler": "Ayçiçek Yağı, Karabiber, Toz Kırmızıbiber, Tavuk Bonfile, Tuz, Süt, Havuç, Beyaz Lahana, Maydanoz, Turp, Marul, Galeta Unu, Buğday Unu.",
+    "pdf_sayfa": 5,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "KEKİKLİ TAVUK PİRZOLA",
+    "icindekiler": "Ayçiçek Yağı, Bezelye, Tavuk Pirzola, Havuç, Kekik, Maydanoz, Patates, Tuz.",
+    "pdf_sayfa": 5,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "PİLİÇ TOPKAPI",
+    "icindekiler": "Ayçiçek Yağı, Badem, Karabiber, Kuru Soğan, Kuş Üzümü, Kültür Mantarı, Maydanoz, Pirinç, Tavuk Bonfile, Tuz.",
+    "pdf_sayfa": 5,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "MANTARLI TAVUK SOTE",
+    "icindekiler": "Ayçiçek Yağı, Çarliston Biber, Domates, Karabiber, Kültür Mantarı, Tavuk Bonfile, Domates Salçası, Tuz, Süt.",
+    "pdf_sayfa": 5,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "KÖRİ SOSLU TAVUK",
+    "icindekiler": "Ayçiçek Yağı, Köri, Kuru Soğan, Karabiber, Yoğurt, Tavuk Bonfile, Tuz, Patates, Havuç, Kapya Biber, Çarliston Biber.",
+    "pdf_sayfa": 5,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "TAVUKLU ÇÖKERTME KEBABI",
+    "icindekiler": "Ayçiçek Yağı, Kibrit Patates, Tavuk Bonfile, Yoğurt, Kuru Soğan, Domates, Karabiber, Domates Salçası, Çarliston Biber, Tuz.",
+    "pdf_sayfa": 5,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "KEKİKLİ TAVUK SOTE",
+    "icindekiler": "Ayçiçek Yağı, Kekik, Kuru Soğan, Karabiber, Süt, Tavuk Bonfile, Tuz, Çarliston Biber, Domates.",
+    "pdf_sayfa": 5,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "TAVUK FAJİTA",
+    "icindekiler": "Ayçiçek Yağı, Çarliston Biber, Tavuk Bonfile, Tuz, Toz Kırmızıbiber, Kuru Soğan, Kapya Biber.",
+    "pdf_sayfa": 5,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "TAVUK DÖNER",
+    "icindekiler": "Ayçiçek Yağı, Karabiber, Tavuk Döner, Tuz, Patates.",
+    "pdf_sayfa": 5,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "SEBZELİ TAVUK DÖNER",
+    "icindekiler": "Ayçiçek Yağı, Karabiber, Tavuk Döner, Tuz, Havuç, Beyaz Lahana, Maydanoz, Turp, Marul.",
+    "pdf_sayfa": 5,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "TAVUK PİRZOLA",
+    "icindekiler": "Ayçiçek Yağı, Karabiber, Tavuk Pirzola, Tuz, Patates.",
+    "pdf_sayfa": 5,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "TAVUK BAGET",
+    "icindekiler": "Ayçiçek Yağı, Karabiber, Tavuk Baget, Tuz, Patates.",
+    "pdf_sayfa": 5,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "KIYMALI BEZELYE",
+    "icindekiler": "Ayçiçek Yağı, Bezelye, Dana Eti, Domates, Havuç, Kuru Soğan, Patates, Domates Salçası, Tuz.",
+    "pdf_sayfa": 5,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "ETLİ TÜRLÜ",
+    "icindekiler": "Taze Fasulye, Dana Eti, Ayçiçek Yağı, Tuz, Kuru Soğan, Patates, Havuç, Domates Salçası, Bezelye, Kabak, Patlıcan.",
+    "pdf_sayfa": 5,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "KIYMALI ISPANAK",
+    "icindekiler": "Ayçiçek Yağı, Domates, Havuç, Ispanak, Dana Eti, Pirinç, Domates Salçası, Tuz, Yoğurt.",
+    "pdf_sayfa": 5,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "KIYMALI PIRASA",
+    "icindekiler": "Ayçiçek Yağı, Domates, Dana Eti, Pırasa, Pirinç, Havuç, Domates Salçası, Tuz, Limon.",
+    "pdf_sayfa": 5,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "KIYMALI KAPUSKA",
+    "icindekiler": "Ayçiçek Yağı, Çarliston Biber, Dana Eti, Kuru Soğan, Lahana, Domates Salçası, Tuz, Pirinç.",
+    "pdf_sayfa": 5,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "KIYMALI TAZE FASULYE",
+    "icindekiler": "Ayçiçek Yağı, Dana Eti, Domates, Kuru Soğan, Havuç, Domates Salçası, Taze Fasulye, Tuz.",
+    "pdf_sayfa": 5,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "KARNABAHAR GRATEN",
+    "icindekiler": "Ayçiçek Yağı, Karnabahar, Kaşar Peyniri, Süt, Dana Eti, Yumurta, Buğday Unu, Tuz.",
+    "pdf_sayfa": 5,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "KIYMALI KARNABAHAR",
+    "icindekiler": "Ayçiçek Yağı, Çarliston Biber, Domates, Karnabahar, Havuç, Dana Eti, Kuru Soğan, Tuz.",
+    "pdf_sayfa": 5,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "KABAK GRATEN",
+    "icindekiler": "Ayçiçek Yağı, Kabak, Kaşar Peyniri, Süt, Dana Eti, Yumurta, Buğday Unu.",
+    "pdf_sayfa": 5,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "SEBZE GRATEN",
+    "icindekiler": "Ayçiçek Yağı, Bezelye, Taze Fasulye, Havuç, Kabak, Kaşar Peyniri, Patates, Patlıcan, Süt, Dana Eti, Yumurta, Buğday Unu.",
+    "pdf_sayfa": 5,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "SANDAL SEFASI",
+    "icindekiler": "Ayçiçek Yağı, Dana Eti, Kuru Soğan, Domates Salçası, Çarliston Biber, Tuz, Buğday Unu, Süt, Kaşar Peyniri, Yumurta, Domates Salçası, Kabak.",
+    "pdf_sayfa": 6,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "KIYMALI KAŞARLI FIRIN PATATES",
+    "icindekiler": "Ayçiçeği Yağı, Çarliston Biber, Domates, Dana Eti, Kuru Soğan, Maydanoz, Patates, Domates Salçası, Kaşar Peyniri, Tuz.",
+    "pdf_sayfa": 6,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "KABAK KALYE",
+    "icindekiler": "Kabak, Dana Eti, Tuz, Ayçiçek Yağı, Domates Salçası, Domates, Maydanoz, Kuru Nane, Kuru Soğan, Dereotu, Çarliston Biber, Sarımsak, Kırmızıbiber Toz.",
+    "pdf_sayfa": 6,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "ETLİ TERBİYELİ KEREVİZ",
+    "icindekiler": "Ayçiçek Yağı, Dana Eti, Kereviz, Kuru Soğan, Limon, Maydanoz, Patates, Havuç, Domates Salçası, Buğday Unu, Yoğurt, Tuz.",
+    "pdf_sayfa": 6,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "ETLİ BİBER DOLMA",
+    "icindekiler": "Ayçiçek Yağı, Dolmalık Biber, Taze Nane, Domates, Dana Eti, Kuru Soğan, Pirinç, Domates Salçası, Tuz, Maydanoz, Dereotu, Yoğurt.",
+    "pdf_sayfa": 6,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "ETLİ BAMYA",
+    "icindekiler": "Ayçiçek Yağı, Bamya, Domates, Kuru Soğan, Limon, Domates Salçası, Dana Eti, Tuz.",
+    "pdf_sayfa": 6,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "LAHANA SARMA",
+    "icindekiler": "Ayçiçek Yağı, Domates, Taze Nane, Dereotu, Maydanoz, Dana Eti, Kuru Soğan, Lahana, Pirinç, Salça, Tuz.",
+    "pdf_sayfa": 6,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "KARNIYARIK",
+    "icindekiler": "Ayçiçek Yağı, Çarliston Biber, Domates, Dana Eti, Kuru Soğan, Maydanoz, Patlıcan, Domates Salçası, Tuz.",
+    "pdf_sayfa": 6,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "PATATES GRATEN",
+    "icindekiler": "Ayçiçeği Yağı, Patates, Süt, Kaşar Peyniri, Tuz, Yumurta, Buğday Unu, Dana Eti.",
+    "pdf_sayfa": 6,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "KABAK MUSAKKA",
+    "icindekiler": "Ayçiçek Yağı, Dereotu, Domates, Kabak, Dana Eti, Kuru Soğan, Domates Salçası, Tuz.",
+    "pdf_sayfa": 6,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "PATLICAN MUSAKKA",
+    "icindekiler": "Ayçiçek Yağı, Çarliston Biber, Domates, Dana Eti, Kuru Soğan, Patlıcan, Domates Salçası, Tuz.",
+    "pdf_sayfa": 6,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "KARIŞIK DOLMA",
+    "icindekiler": "Ayçiçek Yağı, Domates, Kabak, Dana Eti, Kuru Soğan, Maydanoz, Patlıcan, Domates Salçası, Tuz, Taze Nane, Dereotu, Yoğurt.",
+    "pdf_sayfa": 6,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "KABAK DOLMA",
+    "icindekiler": "Ayçiçek Yağı, Dereotu, Domates, Kabak, Dana Eti, Pirinç, Domates Salçası, Kuru Soğan, Tuz, Taze Nane, Dereotu, Yoğurt.",
+    "pdf_sayfa": 6,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "PATLICAN DOLMA",
+    "icindekiler": "Ayçiçek Yağı, Domates, Dana Eti, Kuru Soğan, Maydanoz, Patlıcan, Domates Salçası, Taze Nane, Dereotu, Tuz.",
+    "pdf_sayfa": 6,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "ETLİ KURU FASULYE",
+    "icindekiler": "Ayçiçek Yağı, Çarliston Biber, Dana Eti, Domates, Kuru Fasulye, Kuru Soğan, Domates Salçası, Tuz.",
+    "pdf_sayfa": 6,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "ETLİ NOHUT",
+    "icindekiler": "Ayçiçek Yağı, Çarliston Biber, Dana Eti, Domates, Kuru Soğan, Nohut, Domates Salçası, Tuz.",
+    "pdf_sayfa": 6,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "KIYMALI YEŞİL MERCİMEK",
+    "icindekiler": "Ayçiçek Yağı, Domates, Dana Eti, Domates Salçası, Tuz, Kuru Soğan, Çarliston Biber, Kapya Biber, Yeşil Mercimek.",
+    "pdf_sayfa": 6,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "KAŞARLI DOMATES ÇORBASI",
+    "icindekiler": "Ayçiçek Yağı, Kaşar Peyniri, Domates Salçası, Süt, Tuz, Buğday Unu.",
+    "pdf_sayfa": 7,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "ISPANAK ÇORBASI",
+    "icindekiler": "Ayçiçek Yağı, Ispanak, Süt, Tuz, Buğday Unu.",
+    "pdf_sayfa": 7,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "HAVUÇ ÇORBASI",
+    "icindekiler": "Ayçiçek Yağı, Havuç, Kuru Soğan, Süt, Tuz, Buğday Unu.",
+    "pdf_sayfa": 7,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "MANTAR ÇORBASI",
+    "icindekiler": "Ayçiçek Yağı, Kültür Mantarı, Süt, Tuz, Buğday Unu.",
+    "pdf_sayfa": 7,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "MISIR ÇORBASI",
+    "icindekiler": "Ayçiçek Yağı, Mısır, Süt, Tuz, Buğday Unu, Dereotu.",
+    "pdf_sayfa": 7,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "BROKOLİ ÇORBASI",
+    "icindekiler": "Ayçiçek Yağı, Brokoli, Süt, Tuz, Buğday Unu.",
+    "pdf_sayfa": 7,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "BEZELYE ÇORBASI",
+    "icindekiler": "Ayçiçek Yağı, Bezelye, Süt, Tuz, Buğday Unu.",
+    "pdf_sayfa": 7,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "SEBZE ÇORBASI",
+    "icindekiler": "Ayçiçek Yağı, Dereotu, Havuç, Kabak, Patates, Süt, Tuz, Buğday Unu.",
+    "pdf_sayfa": 7,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "DOMATESLİ PİRİNÇ ÇORBASI",
+    "icindekiler": "Pirinç, Ayçiçek Yağı, Domates, Domates Salçası, Limon, Tuz.",
+    "pdf_sayfa": 7,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "PATATESLİ HAVUÇ ÇORBASI",
+    "icindekiler": "Ayçiçek Yağı, Buğday Unu, Havuç, Patates, Süt, Tuz.",
+    "pdf_sayfa": 7,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "KABAK ÇORBASI",
+    "icindekiler": "Ayçiçek Yağı, Buğday Unu, Dereotu, Süt, Kabak, Tuz.",
+    "pdf_sayfa": 7,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "NOHUTLU ŞEHRİYE ÇORBASI",
+    "icindekiler": "Şehriye, Nohut, Ayçiçek Yağı, Tuz, Buğday Unu, Toz Kırmızıbiber, Maydanoz.",
+    "pdf_sayfa": 7,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "PİRİNÇ ÇORBASI",
+    "icindekiler": "Pirinç, Buğday Unu, Ayçiçek Yağı, Limon, Tuz, Maydanoz.",
+    "pdf_sayfa": 7,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "HÜNKÂR ÇORBASI",
+    "icindekiler": "Ayçiçek Yağı, Tuz, Kırmızıbiber Toz, Yoğurt, Buğday Unu, Ekmek.",
+    "pdf_sayfa": 7,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "YOĞURT ÇORBASI",
+    "icindekiler": "Ayçiçek Yağı, Buğday Unu, Kuru Nane, Tuz, Yoğurt.",
+    "pdf_sayfa": 7,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "YAYLA ÇORBASI",
+    "icindekiler": "Ayçiçek Yağı, Kuru Nane, Pirinç, Tuz, Buğday Unu, Yoğurt.",
+    "pdf_sayfa": 7,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "DÜĞÜN ÇORBASI",
+    "icindekiler": "Buğday Unu, Tuz, Ayçiçek Yağı, Yoğurt, Dana Eti, Toz Şeker, Limon.",
+    "pdf_sayfa": 7,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "TERBİYELİ TAVUK ÇORBASI",
+    "icindekiler": "Ayçiçek Yağı, Limon, Şehriye, Tuz, Buğday Unu, Yoğurt, Tavuk Eti Bonfile.",
+    "pdf_sayfa": 7,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "ŞEHRİYE ÇORBASI (TAVUK ETLİ)",
+    "icindekiler": "Tavuk Eti Bonfile, Ayçiçek Yağı, Şehriye, Domates Salçası, Domates, Buğday Unu, Tuz, Limon, Maydanoz.",
+    "pdf_sayfa": 7,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "TEL ŞEHRİYE ÇORBASI",
+    "icindekiler": "Ayçiçek Yağı, Buğday Unu, Kırmızıbiber, Limon, Tuz, Domates, Domates Salçası, Tel Şehriye.",
+    "pdf_sayfa": 7,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "TERBİYELİ ŞEHRİYE ÇORBASI",
+    "icindekiler": "Ayçiçek Yağı, Limon, Yumurta, Şehriye, Tuz, Buğday Unu, Yoğurt, Maydanoz.",
+    "pdf_sayfa": 7,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "TOYGA ÇORBASI",
+    "icindekiler": "Ayçiçek Yağı, Kuru Nane, Nohut, Tuz, Buğday Unu, Aşurelik Buğday, Yoğurt, Yumurta.",
+    "pdf_sayfa": 7,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "AŞURELİK BUĞDAYLI YOĞURT ÇORBASI",
+    "icindekiler": "Ayçiçek Yağı, Aşurelik Buğday, Kuru Nane, Yoğurt, Yumurta, Tuz, Buğday Unu.",
+    "pdf_sayfa": 7,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "ARPA ŞEHRİYE ÇORBASI",
+    "icindekiler": "Arpa Şehriye, Ayçiçek Yağı, Buğday Unu, Limon, Domates Salçası, Domates, Tuz, Kırmızıbiber Toz.",
+    "pdf_sayfa": 7,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "GEMİCİ ÇORBASI",
+    "icindekiler": "Ayçiçek Yağı, Kuru Fasulye, Kuru Nane, Nohut, Tuz, Buğday Unu, Aşurelik Buğday, Yoğurt, Yumurta.",
+    "pdf_sayfa": 7,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "EZOGELİN ÇORBASI",
+    "icindekiler": "Ayçiçek Yağı, Bulgur, Limon, Kırmızı Mercimek, Kuru Nane, Pirinç, Domates Salçası, Tuz, Buğday Unu.",
+    "pdf_sayfa": 7,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "NOHUTLU ERİŞTE ÇORBASI",
+    "icindekiler": "Ayçiçek Yağı, Erişte, Kuru Nane, Domates Salçası, Tuz, Buğday Unu, Nohut.",
+    "pdf_sayfa": 7,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "MERCİMEK ÇORBASI",
+    "icindekiler": "Ayçiçek Yağı, Limon, Kırmızı Mercimek, Tuz, Buğday Unu.",
+    "pdf_sayfa": 7,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "TARHANA ÇORBASI",
+    "icindekiler": "Ayçiçek Yağı, Domates Salçası, Tarhana, Tuz.",
+    "pdf_sayfa": 8,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "SOĞUK AYRAN AŞI ÇORBASI",
+    "icindekiler": "Yoğurt, Aşurelik Buğday, Taze Nane, Ayçiçek Yağı, Tuz.",
+    "pdf_sayfa": 8,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "YEŞİL MERCİMEKLİ ERİŞTELİ ÇORBA",
+    "icindekiler": "Ayçiçek Yağı, Erişte, Kuru Nane, Domates Salçası, Tuz, Buğday Unu, Yeşil Mercimek.",
+    "pdf_sayfa": 8,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "KÖYLÜ ÇORBASI",
+    "icindekiler": "Yoğurt, Ayçiçek Yağı, Tuz, Yumurta, Aşurelik Buğday, Buğday Unu, Kuru Nane.",
+    "pdf_sayfa": 8,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "YEŞİL MERCİMEK ÇORBASI",
+    "icindekiler": "Ayçiçek Yağı, Kuru Nane, Domates Salçası, Tuz, Buğday Unu, Yeşil Mercimek.",
+    "pdf_sayfa": 8,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "ARABAŞI ÇORBASI",
+    "icindekiler": "Ayçiçek Yağı, Kuru Nane, Limon, Kırmızı Pul Biber, Domates Salçası, Tavuk Eti Bonfile, Tuz, Buğday Unu.",
+    "pdf_sayfa": 8,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "SÜLEYMANİYE ÇORBASI",
+    "icindekiler": "Ayçiçek Yağı, Kuru Soğan, Ispanak, Tuz, Yoğurt, Sarımsak, Buğday Unu, Aşurelik Buğday, Kuru Nane.",
+    "pdf_sayfa": 8,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "PİRİNÇ PİLAVI",
+    "icindekiler": "Ayçiçek Yağı, Pirinç, Tuz.",
+    "pdf_sayfa": 8,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "ŞEHRİYELİ PİRİNÇ PİLAVI",
+    "icindekiler": "Ayçiçek Yağı, Pirinç, Şehriye, Tuz.",
+    "pdf_sayfa": 8,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "NOHUTLU PİRİNÇ PİLAVI",
+    "icindekiler": "Ayçiçek Yağı, Nohut, Pirinç, Tuz.",
+    "pdf_sayfa": 8,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "PATLICANLI PİRİNÇ PİLAVI",
+    "icindekiler": "Ayçiçek Yağı, Patlıcan, Pirinç, Tuz.",
+    "pdf_sayfa": 8,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "SEBZELİ PİLAV",
+    "icindekiler": "Pirinç, Ayçiçek Yağı, Maydanoz, Bezelye, Havuç, Tuz.",
+    "pdf_sayfa": 8,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "DOMATESLİ PİRİNÇ PİLAVI",
+    "icindekiler": "Pirinç, Ayçiçek Yağı, Toz Kırmızıbiber, Tuz, Domates Salçası, Domates.",
+    "pdf_sayfa": 8,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "DÜĞÜN PİLAVI",
+    "icindekiler": "Pirinç, Ayçiçek Yağı, Domates Salçası, Domates, Tuz, Arpa Şehriye, Dana Eti.",
+    "pdf_sayfa": 8,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "MISIRLI PİRİNÇ PİLAVI",
+    "icindekiler": "Ayçiçek Yağı, Mısır, Pirinç, Tuz.",
+    "pdf_sayfa": 8,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "HAVUÇLU PİRİNÇ PİLAVI",
+    "icindekiler": "Pirinç, Ayçiçek Yağı, Havuç, Tuz.",
+    "pdf_sayfa": 8,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "BEZELYELİ PİRİNÇ PİLAVI",
+    "icindekiler": "Ayçiçek Yağı, Pirinç, Dereotu, Bezelye, Tuz.",
+    "pdf_sayfa": 8,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "İÇ PERDE PİLAVI",
+    "icindekiler": "Ayçiçek Yağı, Badem, Havuç, Kuş Üzümü, Pirinç, Tuz.",
+    "pdf_sayfa": 8,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "İÇ PİLAV",
+    "icindekiler": "Ayçiçek Yağı, Kuru Soğan, Kuş Üzümü, Pirinç, Tuz.",
+    "pdf_sayfa": 8,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "ÖZBEK PİLAVI",
+    "icindekiler": "Ayçiçek Yağı, Bezelye, Dereotu, Havuç, Pirinç, Dana Eti, Tuz.",
+    "pdf_sayfa": 8,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "MANTI",
+    "icindekiler": "Ayçiçek Yağı, Mantı, Kırmızıbiber, Kuru Nane, Domates Salçası, Tuz, Yoğurt, Sumak.",
+    "pdf_sayfa": 8,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "SALÇALI MAKARNA",
+    "icindekiler": "Ayçiçek Yağı, Makarna, Domates Salçası, Tuz.",
+    "pdf_sayfa": 8,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "ŞEHRİYELİ BULGUR PİLAVI",
+    "icindekiler": "Ayçiçek Yağı, Bulgur, Tel Şehriye, Domates, Domates Salçası, Tuz.",
+    "pdf_sayfa": 8,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "DOMATESLİ BULGUR PİLAVI",
+    "icindekiler": "Ayçiçek Yağı, Bulgur, Domates, Tuz, Domates Salçası.",
+    "pdf_sayfa": 8,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "BULGUR PİLAVI",
+    "icindekiler": "Ayçiçek Yağı, Çarliston Biber, Bulgur, Tuz, Domates Salçası.",
+    "pdf_sayfa": 8,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "MEYHANE PİLAVI",
+    "icindekiler": "Ayçiçek Yağı, Çarliston Biber, Bulgur, Domates, Kuru Soğan, Domates Salçası, Tuz, Kuru Nane.",
+    "pdf_sayfa": 8,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "MERCİMEKLİ BULGUR PİLAVI",
+    "icindekiler": "Ayçiçek Yağı, Çarliston Biber, Bulgur, Domates, Domates Salçası, Kuru Soğan, Tuz, Yeşil Mercimek.",
+    "pdf_sayfa": 9,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "NOHUTLU BULGUR PİLAVI",
+    "icindekiler": "Bulgur, Nohut, Tuz, Çarliston Biber, Ayçiçek Yağı, Kuru Soğan, Domates Salçası, Domates.",
+    "pdf_sayfa": 9,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "SEBZELİ MAKARNA",
+    "icindekiler": "Havuç, Bezelye, Makarna, Patates, Mısır, Ayçiçek Yağı, Tuz.",
+    "pdf_sayfa": 9,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "SPAGETTİ",
+    "icindekiler": "Ayçiçek Yağı, Spagetti, Tuz, Domates Salçası.",
+    "pdf_sayfa": 9,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "KAŞARLI MAKARNA",
+    "icindekiler": "Makarna, Tuz, Ayçiçek Yağı, Kaşar Peyniri.",
+    "pdf_sayfa": 9,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "KISIR",
+    "icindekiler": "Köftelik Bulgur, Domates Salçası, Biber Salçası, Salatalık, Kornişon Turşu, Kuru Soğan, Ayçiçek Yağı, Zeytinyağı, Tuz, Maydanoz, Domates, Limon, Marul.",
+    "pdf_sayfa": 9,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "ŞEHRİYE PİLAVI",
+    "icindekiler": "Şehriye, Domates, Tuz, Çarliston Biber, Kuru Soğan, Ayçiçek Yağı.",
+    "pdf_sayfa": 9,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "PEYNİRLİ MAKARNA",
+    "icindekiler": "Ayçiçek Yağı, Makarna, Maydanoz, Lor Peyniri, Tuz.",
+    "pdf_sayfa": 9,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "MAKARNA NAPOLİTEN",
+    "icindekiler": "Ayçiçek Yağı, Çarliston Biber, Domates, Maydanoz, Domates Salçası, Makarna, Tuz.",
+    "pdf_sayfa": 9,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "MAKARNA BOLONEZ",
+    "icindekiler": "Ayçiçek Yağı, Çarliston Biber, Domates, Havuç, Dana Eti, Kuru Soğan, Domates Salçası, Spagetti, Tuz.",
+    "pdf_sayfa": 9,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "KIYMALI MAKARNA",
+    "icindekiler": "Ayçiçek Yağı, Çarliston Biber, Domates, Karabiber, Dana Eti, Kuru Soğan, Makarna, Domates Salçası, Tuz.",
+    "pdf_sayfa": 9,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "FIRIN MAKARNA",
+    "icindekiler": "Ayçiçek Yağı, Lor Peyniri, Kaşar Peyniri, Makarna, Maydanoz, Süt, Tuz, Buğday Unu, Yumurta.",
+    "pdf_sayfa": 9,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "YOĞURTLU MAKARNA",
+    "icindekiler": "Makarna, Tuz, Ayçiçek Yağı, Kuru Nane, Yoğurt.",
+    "pdf_sayfa": 9,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "SEBZELİ YOĞURTLU MAKARNA",
+    "icindekiler": "Makarna, Tuz, Ayçiçek Yağı, Kuru Nane, Yoğurt, Patlıcan, Kabak, Bezelye, Havuç.",
+    "pdf_sayfa": 9,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "ERİŞTE",
+    "icindekiler": "Erişte, Ayçiçek Yağı, Domates Salçası, Tuz.",
+    "pdf_sayfa": 9,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "CEVİZLİ ERİŞTE",
+    "icindekiler": "Ayçiçek Yağı, Ceviz İçi, Erişte, Tuz.",
+    "pdf_sayfa": 9,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "YOĞURTLU ERİŞTE",
+    "icindekiler": "Ayçiçek Yağı, Kırmızıbiber Toz, Erişte, Tuz, Yoğurt.",
+    "pdf_sayfa": 9,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "SEBZELİ KUSKUS",
+    "icindekiler": "Ayçiçek Yağı, Bezelye, Kuskus, Tuz, Patates, Havuç.",
+    "pdf_sayfa": 9,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "KUSKUS",
+    "icindekiler": "Ayçiçek Yağı, Kuskus, Tuz.",
+    "pdf_sayfa": 9,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "KIYMALI TEPSİ BÖREĞİ",
+    "icindekiler": "Ayçiçek Yağı, Dana Eti, Kuru Soğan, Maydanoz, Süt, Tuz, Yufka, Yumurta, Çörekotu, Susam.",
+    "pdf_sayfa": 9,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "PATATESLİ TEPSİ BÖREĞİ",
+    "icindekiler": "Ayçiçek Yağı, Kuru Soğan, Maydanoz, Patates, Süt, Tuz, Yufka, Yumurta, Karabiber, Çörekotu, Susam.",
+    "pdf_sayfa": 9,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "PEYNİRLİ TEPSİ BÖREĞİ",
+    "icindekiler": "Ayçiçek Yağı, Maydanoz, Lor Peyniri, Süt, Yufka, Yumurta, Çörekotu, Susam.",
+    "pdf_sayfa": 9,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "KIYMALI PATATESLİ TEPSİ BÖREĞİ",
+    "icindekiler": "Ayçiçek Yağı, Dana Eti, Kuru Soğan, Maydanoz, Süt, Tuz, Yufka, Yumurta, Patates, Çörekotu, Susam.",
+    "pdf_sayfa": 9,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "PEYNİRLİ KALEM BÖREĞİ",
+    "icindekiler": "Ayçiçek Yağı, Maydanoz, Lor Peyniri, Yufka, Tuz.",
+    "pdf_sayfa": 9,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "ISPANAKLI TEPSİ BÖREĞİ",
+    "icindekiler": "Yufka, Ispanak, Tuz, Ayçiçek Yağı, Kuru Soğan, Yumurta, Süt, Karabiber, Çörekotu, Susam.",
+    "pdf_sayfa": 9,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "PATATESLİ KALEM BÖREĞİ",
+    "icindekiler": "Yufka, Ayçiçek Yağı, Kırmızıbiber Toz, Tuz, Maydanoz, Patates, Karabiber, Kuru Soğan.",
+    "pdf_sayfa": 10,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "AVCI BÖREĞİ",
+    "icindekiler": "Ayçiçek Yağı, Bezelye, Dana Eti, Galeta Unu, Havuç, Kuru Soğan, Maydanoz, Tuz, Yufka, Yumurta, Süt, Karabiber.",
+    "pdf_sayfa": 10,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "ZEYTİNYAĞLI KARNABAHAR",
+    "icindekiler": "Karnabahar, Zeytinyağı, Havuç, Tuz, Maydanoz, Limon.",
+    "pdf_sayfa": 10,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "ZEYTİNYAĞLI PIRASA",
+    "icindekiler": "Havuç, Limon, Pırasa, Pirinç, Domates Salçası, Tuz, Zeytinyağı.",
+    "pdf_sayfa": 10,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "ZEYTİNYAĞLI BROKOLİ",
+    "icindekiler": "Zeytinyağı, Domates, Çarliston Biber, Brokoli, Kuru Soğan, Tuz.",
+    "pdf_sayfa": 10,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "ZEYTİNYAĞLI KEREVİZ",
+    "icindekiler": "Kuru Soğan, Bezelye, Havuç, Kereviz, Limon, Patates, Tuz, Buğday Unu, Zeytinyağı.",
+    "pdf_sayfa": 10,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "ZEYTİNYAĞLI BEZELYE",
+    "icindekiler": "Bezelye, Zeytinyağı, Çarliston Biber, Kuru Soğan, Domates Salçası, Patates, Kırmızıbiber Toz, Havuç, Tuz.",
+    "pdf_sayfa": 10,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "ZEYTİNYAĞLI BİBER DOLMA",
+    "icindekiler": "Dolmalık Biber, Domates, Karabiber, Limon, Kuru Nane, Pirinç, Kuru Soğan, Tuz, Zeytinyağı.",
+    "pdf_sayfa": 10,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "ZEYTİNYAĞLI TAZE FASULYE",
+    "icindekiler": "Taze Fasulye, Zeytinyağı, Tuz, Domates Salçası, Domates, Maydanoz, Kuru Soğan, Karabiber, Toz Şeker.",
+    "pdf_sayfa": 10,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "ZEYTİNYAĞLI İMAM BAYILDI",
+    "icindekiler": "Patlıcan, Domates, Kuru Soğan, Tuz, Maydanoz, Karabiber, Çarliston Biber, Zeytinyağı.",
+    "pdf_sayfa": 10,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "ZEYTİNYAĞLI KABAK MUSAKKA",
+    "icindekiler": "Kabak, Zeytinyağı, Tuz, Domates Salçası, Domates, Maydanoz, Kuru Soğan.",
+    "pdf_sayfa": 10,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "ZEYTİNYAĞLI TÜRLÜ",
+    "icindekiler": "Kabak, Zeytinyağı, Patates, Patlıcan, Çarliston Biber, Tuz, Domates Salçası, Domates, Kuru Soğan.",
+    "pdf_sayfa": 10,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "ZEYTİNYAĞLI SEMİZOTU",
+    "icindekiler": "Havuç, Limon, Pirinç, Domates Salçası, Semizotu, Tuz, Zeytinyağı.",
+    "pdf_sayfa": 10,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "ZEYTİNYAĞLI PATLICAN",
+    "icindekiler": "Çarliston Biber, Domates, Kuru Soğan, Patlıcan, Domates Salçası, Tuz, Zeytinyağı.",
+    "pdf_sayfa": 10,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "ZEYTİNYAĞLI BAKLA",
+    "icindekiler": "Dereotu, Kuru Soğan, Limon, Taze Bakla, Tuz, Buğday Unu, Zeytinyağı.",
+    "pdf_sayfa": 10,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "ZEYTİNYAĞLI HAVUÇ",
+    "icindekiler": "Havuç, Maydanoz, Pirinç, Tuz, Zeytinyağı.",
+    "pdf_sayfa": 10,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "ZEYTİNYAĞLI KABAK",
+    "icindekiler": "Kabak, Kuru Soğan, Domates, Zeytinyağı, Tuz, Şeker.",
+    "pdf_sayfa": 10,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "PİYAZ",
+    "icindekiler": "Kuru fasulye, Maydanoz, Tuz, Limon, Siyah Zeytin, Zeytinyağı.",
+    "pdf_sayfa": 10,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "KABAK MÜCVER",
+    "icindekiler": "Kabak, Soğan, Buğday Unu, Yumurta, Karabiber, Dereotu, Patates, Ayçiçek Yağı, Tuz.",
+    "pdf_sayfa": 10,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "YOĞURTLU PATLICAN VE BİBER KIZARTMA",
+    "icindekiler": "Ayçiçek Yağı, Çarliston Biber, Kapya Biber, Patlıcan, Tuz, Yoğurt.",
+    "pdf_sayfa": 10,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "KARNABAHAR PANE",
+    "icindekiler": "Ayçiçek Yağı, Karnabahar, Tuz, Galeta Unu, Yumurta, Yoğurt.",
+    "pdf_sayfa": 10,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "HAVUÇ KARNABAHAR KIZARTMA",
+    "icindekiler": "Ayçiçek Yağı, Havuç, Karnabahar, Tuz, Buğday Unu, Yumurta, Yoğurt, Süt.",
+    "pdf_sayfa": 11,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "SOSLU KARIŞIK KIZARTMA",
+    "icindekiler": "Ayçiçek Yağı, Kabak, Kuru Soğan, Patates, Çarliston Biber, Kapya Biber, Patlıcan, Tuz, Domates, Domates Salçası.",
+    "pdf_sayfa": 11,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "YOĞURTLU KARIŞIK KIZARTMA",
+    "icindekiler": "Ayçiçek Yağı, Kabak, Patates, Kuru Soğan, Çarliston Biber, Kapya Biber, Patlıcan, Tuz, Yoğurt, Domates Salçası.",
+    "pdf_sayfa": 11,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "SOSLU PATLICAN BİBER KIZARTMA",
+    "icindekiler": "Ayçiçek Yağı, Çarliston Biber, Kapya Biber, Patlıcan, Tuz, Domates, Domates Salçası.",
+    "pdf_sayfa": 11,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "MEVSİM SALATA - YAZ",
+    "icindekiler": "Domates, Salatalık, Kıvırcık, Limon, Maydanoz, Havuç, Zeytinyağı.",
+    "pdf_sayfa": 11,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "MEVSİM SALATA - KIŞ",
+    "icindekiler": "Havuç, Mor Lahana, Kıvırcık, Limon, Mısır, Turp, Maydanoz, Beyaz Lahana, Zeytinyağı.",
+    "pdf_sayfa": 11,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "MOR LAHANALI HAVUÇ SALATASI",
+    "icindekiler": "Havuç, Zeytinyağı, Turp, Maydanoz, Tuz, Mor Lahana, Limon.",
+    "pdf_sayfa": 11,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "ÇOBAN SALATA",
+    "icindekiler": "Domates, Zeytinyağı, Salatalık, Kuru Soğan, Maydanoz, Limon, Çarliston Biber.",
+    "pdf_sayfa": 11,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "DOMATESLİ KIVIRCIK SALATA",
+    "icindekiler": "Kıvırcık, Domates, Limon, Maydanoz, Zeytinyağı.",
+    "pdf_sayfa": 11,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "HAVUÇLU KIVIRCIK SALATA",
+    "icindekiler": "Kıvırcık, Havuç, Limon, Maydanoz, Zeytinyağı.",
+    "pdf_sayfa": 11,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "YOĞURTLU SEMİZOTU SALATA",
+    "icindekiler": "Zeytinyağı, Semizotu, Tuz, Yoğurt.",
+    "pdf_sayfa": 11,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "SÖĞÜŞ",
+    "icindekiler": "Domates, Salatalık, Maydanoz, Limon, Zeytinyağı.",
+    "pdf_sayfa": 11,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "SEMİZOTLU SALATA",
+    "icindekiler": "Zeytinyağı, Semizotu, Mısır, Domates.",
+    "pdf_sayfa": 11,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "PATATES SALATASI",
+    "icindekiler": "Patates, Zeytinyağı, Çarliston Biber, Kıvırcık, Yeşil Soğan, Tuz, Limon, Kırmızıbiber Toz, Maydanoz.",
+    "pdf_sayfa": 11,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "MAKARNA SALATASI",
+    "icindekiler": "Makarna, Havuç, Yoğurt, Kuru Nane, Tuz, Bezelye, Mısır, Salatalık Turşusu.",
+    "pdf_sayfa": 11,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "REVANİ",
+    "icindekiler": "Buğday İrmiği, Tereyağı, Kabartma Tozu, Yumurta, Hindistan Cevizi, Vanilya, Toz Şeker, Buğday Unu, Yoğurt.",
+    "pdf_sayfa": 11,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "ŞEKERPARE",
+    "icindekiler": "Buğday İrmiği, Kabartma Tozu, Toz Şeker, Tereyağı, Pudra Şekeri, Şeker, Buğday Unu, Vanilya, Hindistan Cevizi, Yumurta, Limon.",
+    "pdf_sayfa": 11,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "PELTE",
+    "icindekiler": "Süt, Buğday Nişastası, Ceviz.",
+    "pdf_sayfa": 11,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "CEVİZLİ BAKLAVA",
+    "icindekiler": "Ceviz İçi, Limon, Buğday Nişastası, Toz Şeker, Tereyağı, Buğday Unu, Yumurta.",
+    "pdf_sayfa": 11,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "TULUMBA TATLISI",
+    "icindekiler": "Buğday Unu, Toz Şeker, Ayçiçek Yağı, Yumurta, Limon, Nişasta, Vanilya.",
+    "pdf_sayfa": 11,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "LOKMA TATLISI",
+    "icindekiler": "Buğday Unu, Toz Şeker, Ayçiçek Yağı, Limon, Vanilya.",
+    "pdf_sayfa": 11,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "KALBURABASTI",
+    "icindekiler": "Ayçiçek Yağı, Tereyağı, Şeker, Pudra Şekeri, Hindistan Cevizi, Buğday Unu, Yumurta, Yoğurt, Buğday İrmiği, Limon.",
+    "pdf_sayfa": 12,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "İRMİK HELVASI",
+    "icindekiler": "Buğday İrmiği, Tereyağı, Süt, Şeker, Çam Fıstığı.",
+    "pdf_sayfa": 12,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "TEL KADAYIF",
+    "icindekiler": "Ceviz İçi, Tel Kadayıf, Şeker, Tereyağı.",
+    "pdf_sayfa": 12,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "CEVİZLİ İRMİK HELVASI",
+    "icindekiler": "Buğday İrmiği, Şeker, Süt, Ceviz İçi, Tarçın, Tereyağı, Buğday Unu.",
+    "pdf_sayfa": 12,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "UN HELVASI",
+    "icindekiler": "Buğday Unu, Şeker, Tereyağı.",
+    "pdf_sayfa": 12,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "KAKAOLU PUDİNG",
+    "icindekiler": "Süt, Toz Şeker, Hindistan Cevizi, Buğday Nişastası, Yumurta, Tereyağı, Vanilya, Kakao Tozu.",
+    "pdf_sayfa": 12,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "KAZANDİBİ",
+    "icindekiler": "Buğday Nişastası, Pudra Şekeri, Süt, Şeker, Vanilya, Yumurta.",
+    "pdf_sayfa": 12,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "SÜTLÜ İRMİK TATLISI",
+    "icindekiler": "Süt, Toz Şeker, Buğday İrmiği, Vanilya, Hindistan Cevizi, Tereyağı, Tarçın.",
+    "pdf_sayfa": 12,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "TRİLEÇE",
+    "icindekiler": "Süt, Toz Şeker, Buğday Unu, Karamel, Krem Şanti, Vanilya, Buğday Nişastası, Tereyağı, Yumurta.",
+    "pdf_sayfa": 12,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "SÜTLAÇ",
+    "icindekiler": "Pirinç, Vanilya, Buğday Nişastası, Süt, Toz Şeker, Tarçın.",
+    "pdf_sayfa": 12,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "FINDIKLI KEŞKÜL",
+    "icindekiler": "Buğday Nişastası, Süt, Şeker, Fındık İçi, Vanilya, Yumurta, Hindistan Cevizi.",
+    "pdf_sayfa": 12,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "FRAMBUAZLI KEŞKÜL",
+    "icindekiler": "Buğday Nişastası, Süt, Şeker, Vanilya, Yumurta, Frambuaz.",
+    "pdf_sayfa": 12,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "İNCİRLİ KEŞKÜL",
+    "icindekiler": "Kuru İncir, Buğday Nişastası, Pirinç Unu, Süt, Toz Şeker, Vanilya.",
+    "pdf_sayfa": 12,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "ARMUT TATLISI",
+    "icindekiler": "Armut, Şeker, Ceviz İçi.",
+    "pdf_sayfa": 12,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "AYVA TATLISI",
+    "icindekiler": "Ayva, Ceviz İçi, Elma, Krem Şanti, Şeker.",
+    "pdf_sayfa": 12,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "KABAK TATLISI",
+    "icindekiler": "Balkabağı, Toz Şeker, Limon, Ceviz İçi.",
+    "pdf_sayfa": 12,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "FRAMBUAZLI KARE PASTA",
+    "icindekiler": "Frambuaz, Kabartma Tozu, Şeker, Süt, Buğday Unu, Tereyağı, Vanilya, Yumurta, Buğday Nişastası.",
+    "pdf_sayfa": 12,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "PROFİTEROL",
+    "icindekiler": "Süt, Toz Şeker, Hindistan Cevizi, Buğday Unu, Buğday Nişastası, Yumurta, Vanilya, Kakao Tozu, Tereyağı.",
+    "pdf_sayfa": 12,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "AŞURE",
+    "icindekiler": "Aşurelik Buğday, Ceviz İçi, Fındık İçi, İncir, Kayısı, Kuru Fasulye, Kuru Üzüm, Buğday Nişastası, Nohut, Şeker.",
+    "pdf_sayfa": 12,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "EKLER PASTA",
+    "icindekiler": "Tereyağı, Mısır Nişastası, Buğday Nişastası, Kakao Tozu, Süt, Şeker, Buğday Unu, Vanilya, Yumurta, Hindistan Cevizi.",
+    "pdf_sayfa": 12,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "MUZLU KARE PASTA",
+    "icindekiler": "Muz, Kabartma Tozu, Şeker, Süt, Buğday Unu, Tereyağı, Vanilya, Yumurta, Buğday Nişastası.",
+    "pdf_sayfa": 12,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "BROWNİ",
+    "icindekiler": "Ayçiçek Yağı, Vanilya, Yumurta, Şeker, Buğday Unu, Kakao Tozu, Hindistan Cevizi.",
+    "pdf_sayfa": 12,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "DONDURMA",
+    "icindekiler": "Dondurma Vanilyalı veya Çikolatalı.",
+    "pdf_sayfa": 12,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "TAHİN HELVASI",
+    "icindekiler": "Tahin Helva.",
+    "pdf_sayfa": 12,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "KOMPOSTO",
+    "icindekiler": "Taze Meyveler (Elma, Armut, Kiraz, Kayısı, Erik, Ayva, Üzüm, Çilek), Toz Şeker.",
+    "pdf_sayfa": 12,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "HOŞAF",
+    "icindekiler": "Kuru Meyveler (Elma, Armut, Kiraz, Kayısı, Erik, Ayva, Üzüm, İncir), Toz Şeker.",
+    "pdf_sayfa": 12,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "TURŞU",
+    "icindekiler": "Karışık Turşu (Lahana, Salatalık, Havuç, Biber).",
+    "pdf_sayfa": 12,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "YOĞURT",
+    "icindekiler": "Yoğurt.",
+    "pdf_sayfa": 12,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "AYRAN",
+    "icindekiler": "Paket Ayran.",
+    "pdf_sayfa": 12,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  },
+  {
+    "yemek": "CACIK",
+    "icindekiler": "Yoğurt, Salatalık, Tuz, Kuru Nane.",
+    "pdf_sayfa": 12,
+    "kaynak": "IYTE_Icindekiler_Beyani.pdf",
+    "gecerlilik": "Genel kurum beyanı; Kasım reçete sürümü belirtilmiyor",
+    "aktarim": "Tablolardan otomatik çıkarım; tüm satırlarda görsel denetim yapılmadı"
+  }
+]

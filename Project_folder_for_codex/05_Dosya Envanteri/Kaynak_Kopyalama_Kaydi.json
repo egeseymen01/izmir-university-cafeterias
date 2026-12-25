@@ -1,0 +1,632 @@
+[
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\outputs\\Ege_Kasim_2026_Ogle_Menusu.docx",
+    "arsiv_yolu": "01_Üniversiteler\\Ege Üniversitesi\\01_Menüler ve Kaynaklar\\Ege_Kasim_2026_Ogle_Menusu.docx",
+    "kategori": "Üniversite",
+    "boyut": 100450,
+    "sha256": "a069bb9d091e50bab7b8e2d13a35f99e253af4ddedc49312779ed9bdf4d22a23"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\outputs\\Dokuz_Eylul_Kasim_2026_Menu.jpg",
+    "arsiv_yolu": "01_Üniversiteler\\Dokuz Eylül Üniversitesi\\01_Menüler ve Kaynaklar\\Dokuz_Eylul_Kasim_2026_Menu.jpg",
+    "kategori": "Üniversite",
+    "boyut": 491433,
+    "sha256": "b12f2f9cc417ba6dd462485486609eea2fb1b60d66925f8cb792a2eccfc7340d"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\outputs\\IYTE_Kasim_2026_Menu.xlsx",
+    "arsiv_yolu": "01_Üniversiteler\\İzmir Yüksek Teknoloji Enstitüsü\\01_Menüler ve Kaynaklar\\IYTE_Kasim_2026_Menu.xlsx",
+    "kategori": "Üniversite",
+    "boyut": 11698,
+    "sha256": "fe2b454d7557011d21e8ca5cad27fcddb758fdbbe6a1693ad10a857f927b5de8"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\outputs\\Demokrasi_Kasim_2026_Menu.jpg",
+    "arsiv_yolu": "01_Üniversiteler\\İzmir Demokrasi Üniversitesi\\01_Menüler ve Kaynaklar\\Demokrasi_Kasim_2026_Menu.jpg",
+    "kategori": "Üniversite",
+    "boyut": 833290,
+    "sha256": "7a3963f44aacc30b088290649f96529de5dd3fd3c8fa92bdb7b42b47f725bbb3"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\outputs\\Bakircay_Kasim_2026_Menu.md",
+    "arsiv_yolu": "01_Üniversiteler\\İzmir Bakırçay Üniversitesi\\01_Menüler ve Kaynaklar\\Bakircay_Kasim_2026_Menu.md",
+    "kategori": "Üniversite",
+    "boyut": 1980,
+    "sha256": "cddff0428ede2002092181339e88c57d3fffa8813a478df44e8789ef0112e1b8"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\outputs\\Katip_Celebi_Kasim_2026_KISMI.md",
+    "arsiv_yolu": "01_Üniversiteler\\İzmir Kâtip Çelebi Üniversitesi\\01_Menüler ve Kaynaklar\\Katip_Celebi_Kasim_2026_KISMI.md",
+    "kategori": "Üniversite",
+    "boyut": 627,
+    "sha256": "fcafbf2b0d7fe2a5f5990436a2a835f9a4e4df0e09f5d18322e5d60e0050e221"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\outputs\\Katip_Celebi_Kasim_2026_Standart.pdf",
+    "arsiv_yolu": "01_Üniversiteler\\İzmir Kâtip Çelebi Üniversitesi\\01_Menüler ve Kaynaklar\\Katip_Celebi_Kasim_2026_Standart.pdf",
+    "kategori": "Üniversite",
+    "boyut": 342617,
+    "sha256": "6142c80cbdb80577960758cb819383cdf3802c1484fa4e706c69ef9c2366e37f"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\outputs\\Katip_Celebi_Kasim_2026_Vejetaryen.pdf",
+    "arsiv_yolu": "01_Üniversiteler\\İzmir Kâtip Çelebi Üniversitesi\\01_Menüler ve Kaynaklar\\Katip_Celebi_Kasim_2026_Vejetaryen.pdf",
+    "kategori": "Üniversite",
+    "boyut": 348484,
+    "sha256": "674f8f6a48a0d13f1027cd288f0b0d98a1dae0e2068f6fb170a9236025e5b8f9"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\work\\Katip_Celebi_Kasim_2026_Standart.png",
+    "arsiv_yolu": "01_Üniversiteler\\İzmir Kâtip Çelebi Üniversitesi\\03_Okuma ve Kontrol Görselleri\\Katip_Celebi_Kasim_2026_Standart.png",
+    "kategori": "Kontrol görüntüsü",
+    "boyut": 203972,
+    "sha256": "40666fbd26db8fb4baf22572b76bb6dde0f39a709f9fb3e20aec156401d7bf88"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\work\\Katip_Celebi_Kasim_2026_Vejetaryen.png",
+    "arsiv_yolu": "01_Üniversiteler\\İzmir Kâtip Çelebi Üniversitesi\\03_Okuma ve Kontrol Görselleri\\Katip_Celebi_Kasim_2026_Vejetaryen.png",
+    "kategori": "Kontrol görüntüsü",
+    "boyut": 196088,
+    "sha256": "ea2375759242b83a726e976afc8c60685988ea9609f3464efd712780ea6c1232"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\outputs\\Yasar_Kasim_2026_Menuler.pdf",
+    "arsiv_yolu": "01_Üniversiteler\\Yaşar Üniversitesi\\01_Menüler ve Kaynaklar\\Yasar_Kasim_2026_Menuler.pdf",
+    "kategori": "Üniversite",
+    "boyut": 265431,
+    "sha256": "3ec5917bbe632b032c7a2018919dc1343c100e01d61511984d3ce37c504ce97a"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\outputs\\Detayli_Inceleme\\Yasar_Ogle_Kaynak_Metin.txt",
+    "arsiv_yolu": "01_Üniversiteler\\Yaşar Üniversitesi\\02_İncelemeler ve Veriler\\Yasar_Ogle_Kaynak_Metin.txt",
+    "kategori": "Üniversite",
+    "boyut": 10492,
+    "sha256": "9ec70a6c28b6cfa41fb60bae57a050bca5cb66508a547d949e6be79e07525c9f"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\work\\yas.png",
+    "arsiv_yolu": "01_Üniversiteler\\Yaşar Üniversitesi\\03_Okuma ve Kontrol Görselleri\\yas.png",
+    "kategori": "Kontrol görüntüsü",
+    "boyut": 118288,
+    "sha256": "b4e8f5d17fd510f29ff055f55c2151fa57af7ee30e1ef60a323d5830402fe0cd"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\work\\yasar_detay.png",
+    "arsiv_yolu": "01_Üniversiteler\\Yaşar Üniversitesi\\03_Okuma ve Kontrol Görselleri\\yasar_detay.png",
+    "kategori": "Kontrol görüntüsü",
+    "boyut": 423213,
+    "sha256": "3164adfc855893607bc87d543d4403d43c75157e761bf0775f0797db6374c32c"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\work\\yasar_ogle_kontrol.txt",
+    "arsiv_yolu": "01_Üniversiteler\\Yaşar Üniversitesi\\03_Okuma ve Kontrol Görselleri\\yasar_ogle_kontrol.txt",
+    "kategori": "Kontrol görüntüsü",
+    "boyut": 9591,
+    "sha256": "125a92d583980c4a9dc6d15fae9d5018a7cbfd85688691827cd09f01607b5a84"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\outputs\\Tinaztepe_Kasim_2026_Menu.pdf",
+    "arsiv_yolu": "01_Üniversiteler\\İzmir Tınaztepe Üniversitesi\\01_Menüler ve Kaynaklar\\Tinaztepe_Kasim_2026_Menu.pdf",
+    "kategori": "Üniversite",
+    "boyut": 186702,
+    "sha256": "91f0cd672021fc7abcf48cfb7c891bdb184749f3bbfe0df7e7edbba71e551a3a"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\work\\tin.png",
+    "arsiv_yolu": "01_Üniversiteler\\İzmir Tınaztepe Üniversitesi\\03_Okuma ve Kontrol Görselleri\\tin.png",
+    "kategori": "Kontrol görüntüsü",
+    "boyut": 115688,
+    "sha256": "b7eca0af4459e3e046898c66509ba8d2d2e1917fb4b353faf5542e2126d9660e"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\work\\tin_kontrol_0.png",
+    "arsiv_yolu": "01_Üniversiteler\\İzmir Tınaztepe Üniversitesi\\03_Okuma ve Kontrol Görselleri\\tin_kontrol_0.png",
+    "kategori": "Kontrol görüntüsü",
+    "boyut": 188650,
+    "sha256": "c0c18ce3c34d9474597b6bc9d2964278b57a1afe3f880164971dd8091ae6c0c9"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\work\\tin_kontrol_1.png",
+    "arsiv_yolu": "01_Üniversiteler\\İzmir Tınaztepe Üniversitesi\\03_Okuma ve Kontrol Görselleri\\tin_kontrol_1.png",
+    "kategori": "Kontrol görüntüsü",
+    "boyut": 9460,
+    "sha256": "9c6dedb094a5df9a5258002c5a1201932790b64591c3c5620d8e8455620ff6c6"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\outputs\\Ekonomi_Kasim_2026_Menu.md",
+    "arsiv_yolu": "01_Üniversiteler\\İzmir Ekonomi Üniversitesi\\01_Menüler ve Kaynaklar\\Ekonomi_Kasim_2026_Menu.md",
+    "kategori": "Üniversite",
+    "boyut": 10633,
+    "sha256": "a822e72e1f14946734ba02c21d57dca581b7dfc7302d4b2202bf3028553a2bd0"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\outputs\\Ekonomi_Kasim_2026_Menu_Fotograf_1.jpeg",
+    "arsiv_yolu": "01_Üniversiteler\\İzmir Ekonomi Üniversitesi\\01_Menüler ve Kaynaklar\\Ekonomi_Kasim_2026_Menu_Fotograf_1.jpeg",
+    "kategori": "Üniversite",
+    "boyut": 230750,
+    "sha256": "84c0e3261f650e57de692f9f89de30461e7d2dfb229e7e20ffb62a82cd2b8ec9"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\outputs\\Ekonomi_Kasim_2026_Menu_Fotograf_2.jpeg",
+    "arsiv_yolu": "01_Üniversiteler\\İzmir Ekonomi Üniversitesi\\01_Menüler ve Kaynaklar\\Ekonomi_Kasim_2026_Menu_Fotograf_2.jpeg",
+    "kategori": "Üniversite",
+    "boyut": 257505,
+    "sha256": "8eedb54e40310f1065db25430c3a006d652ea2299c0dec302d2c1f83a70ec9ab"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\outputs\\Detayli_Inceleme\\Ekonomi_Inceleme_2026-11-05.md",
+    "arsiv_yolu": "01_Üniversiteler\\İzmir Ekonomi Üniversitesi\\02_İncelemeler ve Veriler\\Ekonomi_Inceleme_2026-11-05.md",
+    "kategori": "Üniversite",
+    "boyut": 6866,
+    "sha256": "38b304dd014321a222a4d8646530448085303095fa17eab991019f3cdc0f49ac"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\outputs\\Detayli_Inceleme\\Ekonomi_Kasim_2026_Verileri.json",
+    "arsiv_yolu": "01_Üniversiteler\\İzmir Ekonomi Üniversitesi\\02_İncelemeler ve Veriler\\Ekonomi_Kasim_2026_Verileri.json",
+    "kategori": "Üniversite",
+    "boyut": 28940,
+    "sha256": "45fc4314497013024afccd4b9ed20f9e8a46dd3d9409552e7f934288f78d62a4"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\work\\ekonomi_first_week_alt.png",
+    "arsiv_yolu": "01_Üniversiteler\\İzmir Ekonomi Üniversitesi\\03_Okuma ve Kontrol Görselleri\\ekonomi_first_week_alt.png",
+    "kategori": "Kontrol görüntüsü",
+    "boyut": 597008,
+    "sha256": "3f3c5b8fb37b1fad37f3fa59f3d64364a02bb83bceee4872d0f763a964b40dcb"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\work\\ekonomi_read_0.png",
+    "arsiv_yolu": "01_Üniversiteler\\İzmir Ekonomi Üniversitesi\\03_Okuma ve Kontrol Görselleri\\ekonomi_read_0.png",
+    "kategori": "Kontrol görüntüsü",
+    "boyut": 644789,
+    "sha256": "5aafc5a100b3a729e6dace8b1f88900513c1b47f13e05efecb98acf7d022d724"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\work\\ekonomi_read_1.png",
+    "arsiv_yolu": "01_Üniversiteler\\İzmir Ekonomi Üniversitesi\\03_Okuma ve Kontrol Görselleri\\ekonomi_read_1.png",
+    "kategori": "Kontrol görüntüsü",
+    "boyut": 710606,
+    "sha256": "3c655df8d165344898f2083639994700ecb41fb560f6810c60ed80c700bef129"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\work\\ekonomi_read_2.png",
+    "arsiv_yolu": "01_Üniversiteler\\İzmir Ekonomi Üniversitesi\\03_Okuma ve Kontrol Görselleri\\ekonomi_read_2.png",
+    "kategori": "Kontrol görüntüsü",
+    "boyut": 681684,
+    "sha256": "24d0581384d1d4187e59479e8a149dc1806a2af4b2d0b42473145d75f4649609"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\work\\ekonomi_read_3.png",
+    "arsiv_yolu": "01_Üniversiteler\\İzmir Ekonomi Üniversitesi\\03_Okuma ve Kontrol Görselleri\\ekonomi_read_3.png",
+    "kategori": "Kontrol görüntüsü",
+    "boyut": 647588,
+    "sha256": "8285f584ae8ebc74647dc52b37d42a4e012a30e6fc4fb6ce280e684424adc16d"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\work\\ekonomi_read_4.png",
+    "arsiv_yolu": "01_Üniversiteler\\İzmir Ekonomi Üniversitesi\\03_Okuma ve Kontrol Görselleri\\ekonomi_read_4.png",
+    "kategori": "Kontrol görüntüsü",
+    "boyut": 127793,
+    "sha256": "c6d946105c9b8e3731508566cf975f2e7b9aa9e9707b59bd73dc94fd601d9a29"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\outputs\\Bakircay_Kasim_2026_Menu.md",
+    "arsiv_yolu": "99_Özgün Çalışma Arşivi\\outputs\\Bakircay_Kasim_2026_Menu.md",
+    "kategori": "Özgün çalışma kopyası",
+    "boyut": 1980,
+    "sha256": "cddff0428ede2002092181339e88c57d3fffa8813a478df44e8789ef0112e1b8"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\outputs\\Demokrasi_Kasim_2026_Menu.jpg",
+    "arsiv_yolu": "99_Özgün Çalışma Arşivi\\outputs\\Demokrasi_Kasim_2026_Menu.jpg",
+    "kategori": "Özgün çalışma kopyası",
+    "boyut": 833290,
+    "sha256": "7a3963f44aacc30b088290649f96529de5dd3fd3c8fa92bdb7b42b47f725bbb3"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\outputs\\Dokuz_Eylul_Kasim_2026_Menu.jpg",
+    "arsiv_yolu": "99_Özgün Çalışma Arşivi\\outputs\\Dokuz_Eylul_Kasim_2026_Menu.jpg",
+    "kategori": "Özgün çalışma kopyası",
+    "boyut": 491433,
+    "sha256": "b12f2f9cc417ba6dd462485486609eea2fb1b60d66925f8cb792a2eccfc7340d"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\outputs\\Ege_Kasim_2026_Ogle_Menusu.docx",
+    "arsiv_yolu": "99_Özgün Çalışma Arşivi\\outputs\\Ege_Kasim_2026_Ogle_Menusu.docx",
+    "kategori": "Özgün çalışma kopyası",
+    "boyut": 100450,
+    "sha256": "a069bb9d091e50bab7b8e2d13a35f99e253af4ddedc49312779ed9bdf4d22a23"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\outputs\\Ekonomi_Kasim_2026_Menu.md",
+    "arsiv_yolu": "99_Özgün Çalışma Arşivi\\outputs\\Ekonomi_Kasim_2026_Menu.md",
+    "kategori": "Özgün çalışma kopyası",
+    "boyut": 10633,
+    "sha256": "a822e72e1f14946734ba02c21d57dca581b7dfc7302d4b2202bf3028553a2bd0"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\outputs\\Ekonomi_Kasim_2026_Menu_Fotograf_1.jpeg",
+    "arsiv_yolu": "99_Özgün Çalışma Arşivi\\outputs\\Ekonomi_Kasim_2026_Menu_Fotograf_1.jpeg",
+    "kategori": "Özgün çalışma kopyası",
+    "boyut": 230750,
+    "sha256": "84c0e3261f650e57de692f9f89de30461e7d2dfb229e7e20ffb62a82cd2b8ec9"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\outputs\\Ekonomi_Kasim_2026_Menu_Fotograf_2.jpeg",
+    "arsiv_yolu": "99_Özgün Çalışma Arşivi\\outputs\\Ekonomi_Kasim_2026_Menu_Fotograf_2.jpeg",
+    "kategori": "Özgün çalışma kopyası",
+    "boyut": 257505,
+    "sha256": "8eedb54e40310f1065db25430c3a006d652ea2299c0dec302d2c1f83a70ec9ab"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\outputs\\Fiyat_Arastirmasi_2026-11-04.md",
+    "arsiv_yolu": "99_Özgün Çalışma Arşivi\\outputs\\Fiyat_Arastirmasi_2026-11-04.md",
+    "kategori": "Özgün çalışma kopyası",
+    "boyut": 7723,
+    "sha256": "4f393a48212bf404083c6ce8d465f7fd7c355b3c400a712c8185806b08949b09"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\outputs\\Fiyat_Arastirmasi_2026-11-04.md",
+    "arsiv_yolu": "02_Ortak Araştırmalar\\Fiyat_Arastirmasi_2026-11-04.md",
+    "kategori": "Ortak rapor",
+    "boyut": 7723,
+    "sha256": "4f393a48212bf404083c6ce8d465f7fd7c355b3c400a712c8185806b08949b09"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\outputs\\Genisletilmis_Yemek_Bilgi_Envanteri_2026-11-04.md",
+    "arsiv_yolu": "99_Özgün Çalışma Arşivi\\outputs\\Genisletilmis_Yemek_Bilgi_Envanteri_2026-11-04.md",
+    "kategori": "Özgün çalışma kopyası",
+    "boyut": 21358,
+    "sha256": "3c2da3010618121c5d0714a6c216a5a1a99a0ba4414130cffac21297d37a5110"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\outputs\\Genisletilmis_Yemek_Bilgi_Envanteri_2026-11-04.md",
+    "arsiv_yolu": "02_Ortak Araştırmalar\\Genisletilmis_Yemek_Bilgi_Envanteri_2026-11-04.md",
+    "kategori": "Ortak rapor",
+    "boyut": 21358,
+    "sha256": "3c2da3010618121c5d0714a6c216a5a1a99a0ba4414130cffac21297d37a5110"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\outputs\\IYTE_Kasim_2026_Menu.xlsx",
+    "arsiv_yolu": "99_Özgün Çalışma Arşivi\\outputs\\IYTE_Kasim_2026_Menu.xlsx",
+    "kategori": "Özgün çalışma kopyası",
+    "boyut": 11698,
+    "sha256": "fe2b454d7557011d21e8ca5cad27fcddb758fdbbe6a1693ad10a857f927b5de8"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\outputs\\Katip_Celebi_Kasim_2026_KISMI.md",
+    "arsiv_yolu": "99_Özgün Çalışma Arşivi\\outputs\\Katip_Celebi_Kasim_2026_KISMI.md",
+    "kategori": "Özgün çalışma kopyası",
+    "boyut": 627,
+    "sha256": "fcafbf2b0d7fe2a5f5990436a2a835f9a4e4df0e09f5d18322e5d60e0050e221"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\outputs\\Katip_Celebi_Kasim_2026_Standart.pdf",
+    "arsiv_yolu": "99_Özgün Çalışma Arşivi\\outputs\\Katip_Celebi_Kasim_2026_Standart.pdf",
+    "kategori": "Özgün çalışma kopyası",
+    "boyut": 342617,
+    "sha256": "6142c80cbdb80577960758cb819383cdf3802c1484fa4e706c69ef9c2366e37f"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\outputs\\Katip_Celebi_Kasim_2026_Vejetaryen.pdf",
+    "arsiv_yolu": "99_Özgün Çalışma Arşivi\\outputs\\Katip_Celebi_Kasim_2026_Vejetaryen.pdf",
+    "kategori": "Özgün çalışma kopyası",
+    "boyut": 348484,
+    "sha256": "674f8f6a48a0d13f1027cd288f0b0d98a1dae0e2068f6fb170a9236025e5b8f9"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\outputs\\Kontrol_2026-11-04.md",
+    "arsiv_yolu": "99_Özgün Çalışma Arşivi\\outputs\\Kontrol_2026-11-04.md",
+    "kategori": "Özgün çalışma kopyası",
+    "boyut": 2719,
+    "sha256": "25a48f6214cf88d5d964e6940e22c5eb54aefbb2824f5800a7a584efe6a7ee2a"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\outputs\\Kontrol_2026-11-04.md",
+    "arsiv_yolu": "02_Ortak Araştırmalar\\Kontrol_2026-11-04.md",
+    "kategori": "Ortak rapor",
+    "boyut": 2719,
+    "sha256": "25a48f6214cf88d5d964e6940e22c5eb54aefbb2824f5800a7a584efe6a7ee2a"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\outputs\\OKU_Kaynaklar_ve_Kapsam.md",
+    "arsiv_yolu": "99_Özgün Çalışma Arşivi\\outputs\\OKU_Kaynaklar_ve_Kapsam.md",
+    "kategori": "Özgün çalışma kopyası",
+    "boyut": 4702,
+    "sha256": "d3acf20aa2462acea7e89aa6a3ce05ed33cce09d500fc9d5495436f7ea0959e5"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\outputs\\OKU_Kaynaklar_ve_Kapsam.md",
+    "arsiv_yolu": "02_Ortak Araştırmalar\\OKU_Kaynaklar_ve_Kapsam.md",
+    "kategori": "Ortak rapor",
+    "boyut": 4702,
+    "sha256": "d3acf20aa2462acea7e89aa6a3ce05ed33cce09d500fc9d5495436f7ea0959e5"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\outputs\\Proje_Takip_Notu.md",
+    "arsiv_yolu": "99_Özgün Çalışma Arşivi\\outputs\\Proje_Takip_Notu.md",
+    "kategori": "Özgün çalışma kopyası",
+    "boyut": 2860,
+    "sha256": "744cf66f5455e2a827fb56a6898c3409bcb1467a6cb4feba32dc11507e9b40f1"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\outputs\\Proje_Takip_Notu.md",
+    "arsiv_yolu": "02_Ortak Araştırmalar\\Proje_Takip_Notu.md",
+    "kategori": "Ortak rapor",
+    "boyut": 2860,
+    "sha256": "744cf66f5455e2a827fb56a6898c3409bcb1467a6cb4feba32dc11507e9b40f1"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\outputs\\Tinaztepe_Kasim_2026_Menu.pdf",
+    "arsiv_yolu": "99_Özgün Çalışma Arşivi\\outputs\\Tinaztepe_Kasim_2026_Menu.pdf",
+    "kategori": "Özgün çalışma kopyası",
+    "boyut": 186702,
+    "sha256": "91f0cd672021fc7abcf48cfb7c891bdb184749f3bbfe0df7e7edbba71e551a3a"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\outputs\\Yasar_Kasim_2026_Menuler.pdf",
+    "arsiv_yolu": "99_Özgün Çalışma Arşivi\\outputs\\Yasar_Kasim_2026_Menuler.pdf",
+    "kategori": "Özgün çalışma kopyası",
+    "boyut": 265431,
+    "sha256": "3ec5917bbe632b032c7a2018919dc1343c100e01d61511984d3ce37c504ce97a"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\outputs\\Detayli_Inceleme\\Ekonomi_Inceleme_2026-11-05.md",
+    "arsiv_yolu": "99_Özgün Çalışma Arşivi\\outputs\\Detayli_Inceleme\\Ekonomi_Inceleme_2026-11-05.md",
+    "kategori": "Özgün çalışma kopyası",
+    "boyut": 6866,
+    "sha256": "38b304dd014321a222a4d8646530448085303095fa17eab991019f3cdc0f49ac"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\outputs\\Detayli_Inceleme\\Ekonomi_Kasim_2026_Verileri.json",
+    "arsiv_yolu": "99_Özgün Çalışma Arşivi\\outputs\\Detayli_Inceleme\\Ekonomi_Kasim_2026_Verileri.json",
+    "kategori": "Özgün çalışma kopyası",
+    "boyut": 28940,
+    "sha256": "45fc4314497013024afccd4b9ed20f9e8a46dd3d9409552e7f934288f78d62a4"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\outputs\\Detayli_Inceleme\\Enerji_Kayitlari.json",
+    "arsiv_yolu": "99_Özgün Çalışma Arşivi\\outputs\\Detayli_Inceleme\\Enerji_Kayitlari.json",
+    "kategori": "Özgün çalışma kopyası",
+    "boyut": 54743,
+    "sha256": "3b907663487f258b6f4868499bd919dfebf1b31155706a2adb90d3cbd1b13716"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\outputs\\Detayli_Inceleme\\Enerji_Kayitlari.json",
+    "arsiv_yolu": "02_Ortak Araştırmalar\\Detayli_Inceleme\\Enerji_Kayitlari.json",
+    "kategori": "Ortak rapor",
+    "boyut": 54743,
+    "sha256": "3b907663487f258b6f4868499bd919dfebf1b31155706a2adb90d3cbd1b13716"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\outputs\\Detayli_Inceleme\\Gunluk_Enerji_Tablosu.md",
+    "arsiv_yolu": "99_Özgün Çalışma Arşivi\\outputs\\Detayli_Inceleme\\Gunluk_Enerji_Tablosu.md",
+    "kategori": "Özgün çalışma kopyası",
+    "boyut": 2821,
+    "sha256": "77ed6bdd47e4decf65657362970a88f692ed8db857182e698094c8c524839773"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\outputs\\Detayli_Inceleme\\Gunluk_Enerji_Tablosu.md",
+    "arsiv_yolu": "02_Ortak Araştırmalar\\Detayli_Inceleme\\Gunluk_Enerji_Tablosu.md",
+    "kategori": "Ortak rapor",
+    "boyut": 2821,
+    "sha256": "77ed6bdd47e4decf65657362970a88f692ed8db857182e698094c8c524839773"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\outputs\\Detayli_Inceleme\\Inceleme_Raporu.md",
+    "arsiv_yolu": "99_Özgün Çalışma Arşivi\\outputs\\Detayli_Inceleme\\Inceleme_Raporu.md",
+    "kategori": "Özgün çalışma kopyası",
+    "boyut": 16306,
+    "sha256": "97abc742c91d9ba4b959527262c9111e1c788398b726a70320eb85efca263dbe"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\outputs\\Detayli_Inceleme\\Inceleme_Raporu.md",
+    "arsiv_yolu": "02_Ortak Araştırmalar\\Detayli_Inceleme\\Inceleme_Raporu.md",
+    "kategori": "Ortak rapor",
+    "boyut": 16306,
+    "sha256": "97abc742c91d9ba4b959527262c9111e1c788398b726a70320eb85efca263dbe"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\outputs\\Detayli_Inceleme\\Yasar_Ogle_Kaynak_Metin.txt",
+    "arsiv_yolu": "99_Özgün Çalışma Arşivi\\outputs\\Detayli_Inceleme\\Yasar_Ogle_Kaynak_Metin.txt",
+    "kategori": "Özgün çalışma kopyası",
+    "boyut": 10492,
+    "sha256": "9ec70a6c28b6cfa41fb60bae57a050bca5cb66508a547d949e6be79e07525c9f"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\work\\ekonomi_extract.py",
+    "arsiv_yolu": "99_Özgün Çalışma Arşivi\\work\\ekonomi_extract.py",
+    "kategori": "Çalışma yardımcı dosyası",
+    "boyut": 7832,
+    "sha256": "0b4c34d3b70f3fbc2bdcd55e5f829e074828dcf153407cd32d6bab96afd37b66"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\work\\ekonomi_first_week_alt.png",
+    "arsiv_yolu": "99_Özgün Çalışma Arşivi\\work\\ekonomi_first_week_alt.png",
+    "kategori": "Çalışma yardımcı dosyası",
+    "boyut": 597008,
+    "sha256": "3f3c5b8fb37b1fad37f3fa59f3d64364a02bb83bceee4872d0f763a964b40dcb"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\work\\ekonomi_integrate.py",
+    "arsiv_yolu": "99_Özgün Çalışma Arşivi\\work\\ekonomi_integrate.py",
+    "kategori": "Çalışma yardımcı dosyası",
+    "boyut": 7131,
+    "sha256": "41b0f49fd52cdd152b5fd7d7e4d1098b74ff6e784f2952d3a2401718ad061fd9"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\work\\ekonomi_read_0.png",
+    "arsiv_yolu": "99_Özgün Çalışma Arşivi\\work\\ekonomi_read_0.png",
+    "kategori": "Çalışma yardımcı dosyası",
+    "boyut": 644789,
+    "sha256": "5aafc5a100b3a729e6dace8b1f88900513c1b47f13e05efecb98acf7d022d724"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\work\\ekonomi_read_1.png",
+    "arsiv_yolu": "99_Özgün Çalışma Arşivi\\work\\ekonomi_read_1.png",
+    "kategori": "Çalışma yardımcı dosyası",
+    "boyut": 710606,
+    "sha256": "3c655df8d165344898f2083639994700ecb41fb560f6810c60ed80c700bef129"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\work\\ekonomi_read_2.png",
+    "arsiv_yolu": "99_Özgün Çalışma Arşivi\\work\\ekonomi_read_2.png",
+    "kategori": "Çalışma yardımcı dosyası",
+    "boyut": 681684,
+    "sha256": "24d0581384d1d4187e59479e8a149dc1806a2af4b2d0b42473145d75f4649609"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\work\\ekonomi_read_3.png",
+    "arsiv_yolu": "99_Özgün Çalışma Arşivi\\work\\ekonomi_read_3.png",
+    "kategori": "Çalışma yardımcı dosyası",
+    "boyut": 647588,
+    "sha256": "8285f584ae8ebc74647dc52b37d42a4e012a30e6fc4fb6ce280e684424adc16d"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\work\\ekonomi_read_4.png",
+    "arsiv_yolu": "99_Özgün Çalışma Arşivi\\work\\ekonomi_read_4.png",
+    "kategori": "Çalışma yardımcı dosyası",
+    "boyut": 127793,
+    "sha256": "c6d946105c9b8e3731508566cf975f2e7b9aa9e9707b59bd73dc94fd601d9a29"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\work\\Katip_Celebi_Kasim_2026_Standart.png",
+    "arsiv_yolu": "99_Özgün Çalışma Arşivi\\work\\Katip_Celebi_Kasim_2026_Standart.png",
+    "kategori": "Çalışma yardımcı dosyası",
+    "boyut": 203972,
+    "sha256": "40666fbd26db8fb4baf22572b76bb6dde0f39a709f9fb3e20aec156401d7bf88"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\work\\Katip_Celebi_Kasim_2026_Vejetaryen.png",
+    "arsiv_yolu": "99_Özgün Çalışma Arşivi\\work\\Katip_Celebi_Kasim_2026_Vejetaryen.png",
+    "kategori": "Çalışma yardımcı dosyası",
+    "boyut": 196088,
+    "sha256": "ea2375759242b83a726e976afc8c60685988ea9609f3464efd712780ea6c1232"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\work\\menu_audit.py",
+    "arsiv_yolu": "99_Özgün Çalışma Arşivi\\work\\menu_audit.py",
+    "kategori": "Çalışma yardımcı dosyası",
+    "boyut": 4065,
+    "sha256": "b167df0e062132aadd76d3c70f3fba6ee26e3ef8e0bf62bd27a1aa158c054d3d"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\work\\tin.png",
+    "arsiv_yolu": "99_Özgün Çalışma Arşivi\\work\\tin.png",
+    "kategori": "Çalışma yardımcı dosyası",
+    "boyut": 115688,
+    "sha256": "b7eca0af4459e3e046898c66509ba8d2d2e1917fb4b353faf5542e2126d9660e"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\work\\tin_kontrol_0.png",
+    "arsiv_yolu": "99_Özgün Çalışma Arşivi\\work\\tin_kontrol_0.png",
+    "kategori": "Çalışma yardımcı dosyası",
+    "boyut": 188650,
+    "sha256": "c0c18ce3c34d9474597b6bc9d2964278b57a1afe3f880164971dd8091ae6c0c9"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\work\\tin_kontrol_1.png",
+    "arsiv_yolu": "99_Özgün Çalışma Arşivi\\work\\tin_kontrol_1.png",
+    "kategori": "Çalışma yardımcı dosyası",
+    "boyut": 9460,
+    "sha256": "9c6dedb094a5df9a5258002c5a1201932790b64591c3c5620d8e8455620ff6c6"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\work\\update_manifest.py",
+    "arsiv_yolu": "99_Özgün Çalışma Arşivi\\work\\update_manifest.py",
+    "kategori": "Çalışma yardımcı dosyası",
+    "boyut": 890,
+    "sha256": "63155a6185f7e22334c879284db517a1ef52bef60c6b4d984c4e96f5dbbfb5e6"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\work\\yas.png",
+    "arsiv_yolu": "99_Özgün Çalışma Arşivi\\work\\yas.png",
+    "kategori": "Çalışma yardımcı dosyası",
+    "boyut": 118288,
+    "sha256": "b4e8f5d17fd510f29ff055f55c2151fa57af7ee30e1ef60a323d5830402fe0cd"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\work\\yasar_detay.png",
+    "arsiv_yolu": "99_Özgün Çalışma Arşivi\\work\\yasar_detay.png",
+    "kategori": "Çalışma yardımcı dosyası",
+    "boyut": 423213,
+    "sha256": "3164adfc855893607bc87d543d4403d43c75157e761bf0775f0797db6374c32c"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\work\\yasar_ogle_kontrol.txt",
+    "arsiv_yolu": "99_Özgün Çalışma Arşivi\\work\\yasar_ogle_kontrol.txt",
+    "kategori": "Çalışma yardımcı dosyası",
+    "boyut": 9591,
+    "sha256": "125a92d583980c4a9dc6d15fae9d5018a7cbfd85688691827cd09f01607b5a84"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\Izmir_Kasim_2026_Detayli_Inceleme.zip",
+    "arsiv_yolu": "04_Önceki ZIP Paketleri\\Izmir_Kasim_2026_Detayli_Inceleme.zip",
+    "kategori": "Tarihsel ZIP",
+    "boyut": 14259,
+    "sha256": "fd79999bf7469ade0aae713ecf64c52d68b9697f24064ec2c6d5e5af3ee5cd5f"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\Izmir_Kasim_2026_Guncel_Arastirma_5_Kasim.zip",
+    "arsiv_yolu": "04_Önceki ZIP Paketleri\\Izmir_Kasim_2026_Guncel_Arastirma_5_Kasim.zip",
+    "kategori": "Tarihsel ZIP",
+    "boyut": 2566976,
+    "sha256": "c873a221e9ad09dbbb510d1f68324fc46fdb40e3652895b8d00396eebbf8adc4"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\Izmir_Kasim_2026_Menu_Kaynaklari.zip",
+    "arsiv_yolu": "04_Önceki ZIP Paketleri\\Izmir_Kasim_2026_Menu_Kaynaklari.zip",
+    "kategori": "Tarihsel ZIP",
+    "boyut": 1393916,
+    "sha256": "704c2ac048129a43e2b1e7c9d1461e48ef2613148fbb08b8ac71f76d42cba39f"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\Izmir_Kasim_2026_Menu_Kaynaklari_4_Kasim.zip",
+    "arsiv_yolu": "04_Önceki ZIP Paketleri\\Izmir_Kasim_2026_Menu_Kaynaklari_4_Kasim.zip",
+    "kategori": "Tarihsel ZIP",
+    "boyut": 2053952,
+    "sha256": "a1dac8d209ca86fd3f6fe7506f009b62eaa065b18fd87555dcbb387e81992cd9"
+  },
+  {
+    "kaynak": "C:\\Users\\Ege Seymen\\Documents\\Codex\\2026-10-07\\b\\work\\sohbet_arsivi.json",
+    "arsiv_yolu": "03_Sohbet ve Proje Süreci\\Sohbet_Arsivi.json",
+    "kategori": "Sohbet kaydı",
+    "boyut": 77606,
+    "sha256": "4a53faeee65b294f9cb9d8bb53cc58e8e3150d9a5594d97d7042549b185237f0"
+  },
+  {
+    "kaynak": "C:\\Users\\EGESEY~1\\AppData\\Local\\Temp\\codex-clipboard-35908830-ce82-45ed-b166-59a5b2e7d530.png",
+    "arsiv_yolu": "00_Proje ve Ders Belgeleri\\Gönderilen Görseller\\Assignment_1.png",
+    "kategori": "Kullanıcı eki",
+    "boyut": 52107,
+    "sha256": "057f4eb7de18eb2d0673f70af009c6d6b69a1d1c70fbbab7010bf9d383fd2c31"
+  },
+  {
+    "kaynak": "C:\\Users\\EGESEY~1\\AppData\\Local\\Temp\\codex-clipboard-47fa81a1-e331-414b-b968-d9b977384b3c.png",
+    "arsiv_yolu": "00_Proje ve Ders Belgeleri\\Gönderilen Görseller\\Haftalik_Analiz.png",
+    "kategori": "Kullanıcı eki",
+    "boyut": 29688,
+    "sha256": "80dcdd414f98355c665d1cf457b05c2c980d57823291dd191eeb029c7b09c225"
+  },
+  {
+    "kaynak": "C:\\Users\\EGESEY~1\\AppData\\Local\\Temp\\codex-clipboard-938a6149-ccd6-4955-a5f0-cd4f23b25ebf.png",
+    "arsiv_yolu": "00_Proje ve Ders Belgeleri\\Gönderilen Görseller\\Assignment_2.png",
+    "kategori": "Kullanıcı eki",
+    "boyut": 49356,
+    "sha256": "60e554fa7f7c059dcacd816638b378d54bb48aee48250e34226ff59d0d9e877c"
+  },
+  {
+    "kaynak": "C:\\Users\\EGESEY~1\\AppData\\Local\\Temp\\codex-clipboard-adcee502-b100-4e87-9292-3fc0450cb6cd.png",
+    "arsiv_yolu": "00_Proje ve Ders Belgeleri\\Gönderilen Görseller\\Proje_Dusunce_Gunlugu_Orijinal.png",
+    "kategori": "Kullanıcı eki",
+    "boyut": 186892,
+    "sha256": "9081de515c58e89ef7648758818957dc5ad541f1a7292776706d45a3663bde55"
+  },
+  {
+    "kaynak": "C:\\Users\\EGESEY~1\\AppData\\Local\\Temp\\codex-clipboard-b2bd528a-eaeb-4c2e-87f7-3516f03c23d8.png",
+    "arsiv_yolu": "01_Üniversiteler\\Ege Üniversitesi\\01_Menüler ve Kaynaklar\\Ege_Ogrenci_Fiyat_Mesaji_2026-11-05.png",
+    "kategori": "Kullanıcı eki",
+    "boyut": 51989,
+    "sha256": "5ead0884d7cd1205bd11afe3e62a5cffd011871872cb38f5e4ae2c8a82757281"
+  }
+]

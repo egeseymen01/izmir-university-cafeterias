@@ -1,0 +1,1682 @@
+[
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-01",
+    "menu_turu": "Standart",
+    "yemekler": [
+      "KR. DOMATES ÇORBA",
+      "ETLİ MANTI",
+      "ŞAKŞUKA",
+      "SUPANGLE"
+    ],
+    "yayinlanan_kcal": 1350,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-02",
+    "menu_turu": "Standart",
+    "yemekler": [
+      "ETLİ NOHUT",
+      "ŞEH. PİRİNÇ PİLAVI",
+      "YOĞURT",
+      "KARIŞIK TURŞU"
+    ],
+    "yayinlanan_kcal": 1250,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-03",
+    "menu_turu": "Standart",
+    "yemekler": [
+      "MERCİMEK ÇORBASI",
+      "İZMİR KÖFTE",
+      "FES. SOS. MAKARNA",
+      "KAZANDİBİ"
+    ],
+    "yayinlanan_kcal": 1550,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-04",
+    "menu_turu": "Standart",
+    "yemekler": [
+      "KR.SEBZE ÇORBASI",
+      "FIR. GAR. SPECİAL BUT",
+      "KISIR",
+      "AYRAN"
+    ],
+    "yayinlanan_kcal": 1370,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-05",
+    "menu_turu": "Standart",
+    "yemekler": [
+      "EZOGELİN ÇORBASI",
+      "KIR KEBABI",
+      "TER. PİRİNÇ PİLAVI",
+      "YOĞURT"
+    ],
+    "yayinlanan_kcal": 1390,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-06",
+    "menu_turu": "Standart",
+    "yemekler": [
+      "MAHLUTA ÇORBASI",
+      "YOĞ. ISPANAK",
+      "PATATESLİ BÖREK",
+      "ŞAMBALİ"
+    ],
+    "yayinlanan_kcal": 1360,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-07",
+    "menu_turu": "Standart",
+    "yemekler": [
+      "KR. DOMATES ÇORBASI",
+      "GAR. KAR. PİZZA",
+      "TAVA PATATES",
+      "AYRAN"
+    ],
+    "yayinlanan_kcal": 1358,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-08",
+    "menu_turu": "Standart",
+    "yemekler": [
+      "KR. MANTAR ÇORBA",
+      "BARBUNYA PİLAKİ",
+      "TER. PİRİNÇ PİLAVI",
+      "YOĞURT"
+    ],
+    "yayinlanan_kcal": 1290,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-09",
+    "menu_turu": "Standart",
+    "yemekler": [
+      "EZOGELİN ÇORBASI",
+      "P.ÜSTÜ ET DÖNER",
+      "MEVSİM SALATA",
+      "AYRAN"
+    ],
+    "yayinlanan_kcal": 1350,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-10",
+    "menu_turu": "Standart",
+    "yemekler": [
+      "PATLICAN MUSAKKA",
+      "BULGUR PİLAVI",
+      "KURU CACIK",
+      "SARAY BURMA"
+    ],
+    "yayinlanan_kcal": 1380,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-11",
+    "menu_turu": "Standart",
+    "yemekler": [
+      "YAYLA ÇORBASI",
+      "FIR. GAR. PİLİÇ BAGET",
+      "NAP. SOS. MAKARNA",
+      "PEMBE SULTAN"
+    ],
+    "yayinlanan_kcal": 1490,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-12",
+    "menu_turu": "Standart",
+    "yemekler": [
+      "Z.Y. KURU FASULYE",
+      "TER. PİRİNÇ PİLAVI",
+      "YOĞURT",
+      "MEYVE"
+    ],
+    "yayinlanan_kcal": 1250,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-13",
+    "menu_turu": "Standart",
+    "yemekler": [
+      "KR. DOMATES ÇORBASI",
+      "ETLİ MANTI",
+      "BÖRÜLCE PİYAZI",
+      "MAGNOLYA"
+    ],
+    "yayinlanan_kcal": 1350,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-14",
+    "menu_turu": "Standart",
+    "yemekler": [
+      "TARHANA ÇORBASI",
+      "ETLİ MEVSİM TÜRLÜ",
+      "BULGUR PİLAVI",
+      "YOĞURT"
+    ],
+    "yayinlanan_kcal": 1280,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-15",
+    "menu_turu": "Standart",
+    "yemekler": [
+      "ŞAFAK ÇORBA",
+      "FIR. KÖFTE PATATES",
+      "NAP. SOS. MAKARNA",
+      "KURU CACIK"
+    ],
+    "yayinlanan_kcal": 1390,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-16",
+    "menu_turu": "Standart",
+    "yemekler": [
+      "Z.Y. TAZE FASULYE",
+      "TER. PİRİNÇ PİLAVI",
+      "YOĞURT",
+      "CEV. BAKLAVA"
+    ],
+    "yayinlanan_kcal": 1350,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-17",
+    "menu_turu": "Standart",
+    "yemekler": [
+      "YOĞURT ÇORBASI",
+      "PÜR. TAS KEBABI",
+      "KEKLİK PİLAVI",
+      "MEYVE"
+    ],
+    "yayinlanan_kcal": 1420,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-18",
+    "menu_turu": "Standart",
+    "yemekler": [
+      "EZOGELİN ÇORBASI",
+      "SEBZELİ KÖFTE",
+      "TER. PİRİNÇ PİLAVI",
+      "KIŞ SALATASI"
+    ],
+    "yayinlanan_kcal": 1390,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-19",
+    "menu_turu": "Standart",
+    "yemekler": [
+      "MERCİMEK ÇORBASI",
+      "GAR. ÇITIR PİLİÇ",
+      "FES. SOS. MAKARNA",
+      "SUPANGLE"
+    ],
+    "yayinlanan_kcal": 1490,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-20",
+    "menu_turu": "Standart",
+    "yemekler": [
+      "Z.Y. NOHUT",
+      "KÖYLÜ PİLAVI",
+      "YOĞURT",
+      "KARIŞIK TURŞU"
+    ],
+    "yayinlanan_kcal": 1250,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-21",
+    "menu_turu": "Standart",
+    "yemekler": [
+      "TARHANA ÇORBASI",
+      "GAR. KAR. PİZZA",
+      "BONFRİT",
+      "AYRAN"
+    ],
+    "yayinlanan_kcal": 1358,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-22",
+    "menu_turu": "Standart",
+    "yemekler": [
+      "KR. SEBZE ÇORBA",
+      "BARBUNYA PİLAKİ",
+      "TER. PİRİNÇ PİLAVI",
+      "YOĞURT"
+    ],
+    "yayinlanan_kcal": 1290,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-23",
+    "menu_turu": "Standart",
+    "yemekler": [
+      "EZOGELİN ÇORBASI",
+      "P. ÜSTÜ TAVUK DÖNER",
+      "YEŞİL SALATA",
+      "AYRAN"
+    ],
+    "yayinlanan_kcal": 1360,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-24",
+    "menu_turu": "Standart",
+    "yemekler": [
+      "KIY. Y. MERCİMEK",
+      "PEYNİRLİ ERİŞTE",
+      "YOĞURT",
+      "ŞÖBİYET"
+    ],
+    "yayinlanan_kcal": 1450,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-25",
+    "menu_turu": "Standart",
+    "yemekler": [
+      "KR. SEBZE ÇORBA",
+      "PÜR. ET SOTE",
+      "TER. PİRİNÇ PİLAVI",
+      "KURU CACIK"
+    ],
+    "yayinlanan_kcal": 1420,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-26",
+    "menu_turu": "Standart",
+    "yemekler": [
+      "Z.Y. BAMYA",
+      "BULGUR  PİLAVI",
+      "YOĞURT",
+      "CEVİZLİ BROWNİE"
+    ],
+    "yayinlanan_kcal": 1400,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-27",
+    "menu_turu": "Standart",
+    "yemekler": [
+      "MERCİMEK ÇORBASI",
+      "BALIK TAVA",
+      "MEVSİM SALATA",
+      "TAHİN HELVA"
+    ],
+    "yayinlanan_kcal": 1350,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-28",
+    "menu_turu": "Standart",
+    "yemekler": [
+      "KR. MANTAR ÇORBA",
+      "PÜR. MİSKET KÖFTE",
+      "ŞEH. PİRİNÇ PİLAVI",
+      "AYRAN"
+    ],
+    "yayinlanan_kcal": 1420,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-29",
+    "menu_turu": "Standart",
+    "yemekler": [
+      "Z.Y. KURU FASULYE",
+      "BULGUR PİLAVI",
+      "YOĞURT",
+      "KARIŞIK TURŞU"
+    ],
+    "yayinlanan_kcal": 1380,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-30",
+    "menu_turu": "Standart",
+    "yemekler": [
+      "HAVUÇLU BEZELYE",
+      "ŞEH. PİRİNÇ PİLAVI",
+      "YOĞURT",
+      "CEV. BAKLAVA"
+    ],
+    "yayinlanan_kcal": 1350,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-01",
+    "menu_turu": "Vegan",
+    "yemekler": [
+      "DOMATES ÇORBA",
+      "ŞAKŞUKA",
+      "PİRİNÇ PİLAVI",
+      "KAKAO TOPU"
+    ],
+    "yayinlanan_kcal": 1350,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-02",
+    "menu_turu": "Vegan",
+    "yemekler": [
+      "Z.Y. NOHUT",
+      "ŞEH. PİRİNÇ PİLAVI",
+      "KARIŞIK TURŞU",
+      "MEYVE"
+    ],
+    "yayinlanan_kcal": 1250,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-03",
+    "menu_turu": "Vegan",
+    "yemekler": [
+      "MERCİMEK ÇORBASI",
+      "SEBZE SOTE",
+      "MAKARNA",
+      "MEVSİM SALATA"
+    ],
+    "yayinlanan_kcal": 1550,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-04",
+    "menu_turu": "Vegan",
+    "yemekler": [
+      "SEBZE ÇORBASI",
+      "FIR. KAR. MÜCVER",
+      "KISIR",
+      "MEYVE"
+    ],
+    "yayinlanan_kcal": 1370,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-05",
+    "menu_turu": "Vegan",
+    "yemekler": [
+      "EZOGELİN ÇORBASI",
+      "Z.Y. TAZE FASULYE",
+      "PİRİNÇ PİLAVI",
+      "TAHİN HELVA"
+    ],
+    "yayinlanan_kcal": 1390,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-06",
+    "menu_turu": "Vegan",
+    "yemekler": [
+      "MAHLUTA ÇORBASI",
+      "Z.Y. ISPANAK",
+      "PATATESLİ BÖREK",
+      "İRMİK HELVASI"
+    ],
+    "yayinlanan_kcal": 1360,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-07",
+    "menu_turu": "Vegan",
+    "yemekler": [
+      "DOMATES ÇORBASI",
+      "Z.Y. TAZE FASULYE",
+      "TAVA PATATES",
+      "MEYVE"
+    ],
+    "yayinlanan_kcal": 1358,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-08",
+    "menu_turu": "Vegan",
+    "yemekler": [
+      "MANTAR ÇORBA",
+      "BARBUNYA PİLAKİ",
+      "PİRİNÇ PİLAVI",
+      "TAHİN HELVA"
+    ],
+    "yayinlanan_kcal": 1290,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-09",
+    "menu_turu": "Vegan",
+    "yemekler": [
+      "EZOGELİN ÇORBASI",
+      "P.ÜSTÜ NOHUT",
+      "MEVSİM SALATA",
+      "MEYVE"
+    ],
+    "yayinlanan_kcal": 1350,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-10",
+    "menu_turu": "Vegan",
+    "yemekler": [
+      "MELANZENE",
+      "BULGUR PİLAVI",
+      "MEVSİM SALATA",
+      "UN HELVASI"
+    ],
+    "yayinlanan_kcal": 1380,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-11",
+    "menu_turu": "Vegan",
+    "yemekler": [
+      "PİRİNÇ ÇORBASI",
+      "SEBZE SOTE",
+      "NAP. SOS. MAKARNA",
+      "Z.Y. PANCAR EZME"
+    ],
+    "yayinlanan_kcal": 1490,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-12",
+    "menu_turu": "Vegan",
+    "yemekler": [
+      "Z.Y. KURU FASULYE",
+      "PİRİNÇ PİLAVI",
+      "MEVSİM SALATA",
+      "MEYVE"
+    ],
+    "yayinlanan_kcal": 1250,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-13",
+    "menu_turu": "Vegan",
+    "yemekler": [
+      "DOMATES ÇORBASI",
+      "KISIR",
+      "BÖRÜLCE PİYAZI",
+      "MUZ TOPU"
+    ],
+    "yayinlanan_kcal": 1350,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-14",
+    "menu_turu": "Vegan",
+    "yemekler": [
+      "DOMATES ÇORBASI",
+      "MEVSİM TÜRLÜ",
+      "BULGUR PİLAVI",
+      "MEYVE"
+    ],
+    "yayinlanan_kcal": 1280,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-15",
+    "menu_turu": "Vegan",
+    "yemekler": [
+      "ŞAFAK ÇORBA",
+      "KAR. KIZARTMA",
+      "NAP. SOS. MAKARNA",
+      "ÇOBAN SALATA"
+    ],
+    "yayinlanan_kcal": 1390,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-16",
+    "menu_turu": "Vegan",
+    "yemekler": [
+      "Z.Y. TAZE FASULYE",
+      "PİRİNÇ PİLAVI",
+      "MEVSİM SALATA",
+      "İRMİK HELVASI"
+    ],
+    "yayinlanan_kcal": 1350,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-17",
+    "menu_turu": "Vegan",
+    "yemekler": [
+      "PİRİNÇ ÇORBASI",
+      "FIR. KAR. MÜCVER",
+      "KEKLİK PİLAVI",
+      "MEYVE"
+    ],
+    "yayinlanan_kcal": 1420,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-18",
+    "menu_turu": "Vegan",
+    "yemekler": [
+      "EZOGELİN ÇORBASI",
+      "SEBZE SOTE",
+      "PİRİNÇ PİLAVI",
+      "KIŞ SALATASI"
+    ],
+    "yayinlanan_kcal": 1390,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-19",
+    "menu_turu": "Vegan",
+    "yemekler": [
+      "MERCİMEK ÇORBASI",
+      "GAR.ÇITIR KARNABAHAR",
+      "MAKARNA",
+      "KAKAO TOPU"
+    ],
+    "yayinlanan_kcal": 1490,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-20",
+    "menu_turu": "Vegan",
+    "yemekler": [
+      "Z.Y. NOHUT",
+      "KÖYLÜ PİLAVI",
+      "KARIŞIK TURŞU",
+      "MEYVE"
+    ],
+    "yayinlanan_kcal": 1250,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-21",
+    "menu_turu": "Vegan",
+    "yemekler": [
+      "DOMATES ÇORBASI",
+      "Z.Y. BAMYA",
+      "BONFRİT",
+      "MEYVE"
+    ],
+    "yayinlanan_kcal": 1358,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-22",
+    "menu_turu": "Vegan",
+    "yemekler": [
+      "SEBZE ÇORBA",
+      "BARBUNYA PİLAKİ",
+      "PİRİNÇ PİLAVI",
+      "MEVSİM SALATA"
+    ],
+    "yayinlanan_kcal": 1290,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-23",
+    "menu_turu": "Vegan",
+    "yemekler": [
+      "EZOGELİN ÇORBASI",
+      "P. ÜSTÜ KURU FASULYE",
+      "YEŞİL SALATA",
+      "MEYVE"
+    ],
+    "yayinlanan_kcal": 1360,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-24",
+    "menu_turu": "Vegan",
+    "yemekler": [
+      "Z.Y. Y. MERCİMEK",
+      "ERİŞTE",
+      "MEVSİM SALATA",
+      "UN HELVASI"
+    ],
+    "yayinlanan_kcal": 1450,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-25",
+    "menu_turu": "Vegan",
+    "yemekler": [
+      "SEBZE ÇORBA",
+      "Z.Y. TAZE FASULYE",
+      "PİRİNÇ PİLAVI",
+      "MEYVE"
+    ],
+    "yayinlanan_kcal": 1420,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-26",
+    "menu_turu": "Vegan",
+    "yemekler": [
+      "Z.Y. BAMYA",
+      "BULGUR  PİLAVI",
+      "ÇOBAN SALATA",
+      "KAKAO TOPU"
+    ],
+    "yayinlanan_kcal": 1400,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-27",
+    "menu_turu": "Vegan",
+    "yemekler": [
+      "MERCİMEK ÇORBASI",
+      "KISIR",
+      "MEVSİM SALATA",
+      "TAHİN HELVA"
+    ],
+    "yayinlanan_kcal": 1350,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-28",
+    "menu_turu": "Vegan",
+    "yemekler": [
+      "MANTAR ÇORBA",
+      "SEBZE SOTE",
+      "ŞEH. PİRİNÇ PİLAVI",
+      "MEYVE"
+    ],
+    "yayinlanan_kcal": 1420,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-29",
+    "menu_turu": "Vegan",
+    "yemekler": [
+      "Z.Y. KURU FASULYE",
+      "BULGUR PİLAVI",
+      "KARIŞIK TURŞU",
+      "MEVSİM SALATA"
+    ],
+    "yayinlanan_kcal": 1380,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-30",
+    "menu_turu": "Vegan",
+    "yemekler": [
+      "HAVUÇLU BEZELYE",
+      "ŞEH. PİRİNÇ PİLAVI",
+      "MEVSİM SALATA",
+      "İRMİK HELVASI"
+    ],
+    "yayinlanan_kcal": 1350,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-01",
+    "menu_turu": "Vejetaryen",
+    "yemekler": [
+      "KR. DOMATES ÇORBA",
+      "ŞAKŞUKA",
+      "PİRİNÇ PİLAVI",
+      "SUPANGLE"
+    ],
+    "yayinlanan_kcal": 1350,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-02",
+    "menu_turu": "Vejetaryen",
+    "yemekler": [
+      "Z.Y. NOHUT",
+      "ŞEH. PİRİNÇ PİLAVI",
+      "YOĞURT",
+      "KARIŞIK TURŞU"
+    ],
+    "yayinlanan_kcal": 1250,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-03",
+    "menu_turu": "Vejetaryen",
+    "yemekler": [
+      "MERCİMEK ÇORBASI",
+      "SEBZE SOTE",
+      "FES. SOS. MAKARNA",
+      "KAZANDİBİ"
+    ],
+    "yayinlanan_kcal": 1550,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-04",
+    "menu_turu": "Vejetaryen",
+    "yemekler": [
+      "KR.SEBZE ÇORBASI",
+      "FIR. KAR. MÜCVER",
+      "KISIR",
+      "AYRAN"
+    ],
+    "yayinlanan_kcal": 1370,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-05",
+    "menu_turu": "Vejetaryen",
+    "yemekler": [
+      "EZOGELİN ÇORBASI",
+      "Z.Y. TAZE FASULYE",
+      "TER. PİRİNÇ PİLAVI",
+      "YOĞURT"
+    ],
+    "yayinlanan_kcal": 1390,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-06",
+    "menu_turu": "Vejetaryen",
+    "yemekler": [
+      "MAHLUTA ÇORBASI",
+      "YOĞ. ISPANAK",
+      "PATATESLİ BÖREK",
+      "ŞAMBALİ"
+    ],
+    "yayinlanan_kcal": 1360,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-07",
+    "menu_turu": "Vejetaryen",
+    "yemekler": [
+      "KR. DOMATES ÇORBASI",
+      "GAR. SEBZELİ PİZZA",
+      "TAVA PATATES",
+      "AYRAN"
+    ],
+    "yayinlanan_kcal": 1358,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-08",
+    "menu_turu": "Vejetaryen",
+    "yemekler": [
+      "KR. MANTAR ÇORBA",
+      "BARBUNYA PİLAKİ",
+      "TER. PİRİNÇ PİLAVI",
+      "YOĞURT"
+    ],
+    "yayinlanan_kcal": 1290,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-09",
+    "menu_turu": "Vejetaryen",
+    "yemekler": [
+      "EZOGELİN ÇORBASI",
+      "P.ÜSTÜ NOHUT",
+      "MEVSİM SALATA",
+      "AYRAN"
+    ],
+    "yayinlanan_kcal": 1350,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-10",
+    "menu_turu": "Vejetaryen",
+    "yemekler": [
+      "MELANZENE",
+      "BULGUR PİLAVI",
+      "KURU CACIK",
+      "SARAY BURMA"
+    ],
+    "yayinlanan_kcal": 1380,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-11",
+    "menu_turu": "Vejetaryen",
+    "yemekler": [
+      "YAYLA ÇORBASI",
+      "SEBZE SOTE",
+      "NAP. SOS. MAKARNA",
+      "PEMBE SULTAN"
+    ],
+    "yayinlanan_kcal": 1490,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-12",
+    "menu_turu": "Vejetaryen",
+    "yemekler": [
+      "Z.Y. KURU FASULYE",
+      "TER. PİRİNÇ PİLAVI",
+      "YOĞURT",
+      "MEYVE"
+    ],
+    "yayinlanan_kcal": 1250,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-13",
+    "menu_turu": "Vejetaryen",
+    "yemekler": [
+      "KR. DOMATES ÇORBASI",
+      "KISIR",
+      "BÖRÜLCE PİYAZI",
+      "MAGNOLYA"
+    ],
+    "yayinlanan_kcal": 1350,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-14",
+    "menu_turu": "Vejetaryen",
+    "yemekler": [
+      "TARHANA ÇORBASI",
+      "MEVSİM TÜRLÜ",
+      "BULGUR PİLAVI",
+      "YOĞURT"
+    ],
+    "yayinlanan_kcal": 1280,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-15",
+    "menu_turu": "Vejetaryen",
+    "yemekler": [
+      "ŞAFAK ÇORBA",
+      "KAR. KIZARTMA",
+      "NAP. SOS. MAKARNA",
+      "KURU CACIK"
+    ],
+    "yayinlanan_kcal": 1390,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-16",
+    "menu_turu": "Vejetaryen",
+    "yemekler": [
+      "Z.Y. TAZE FASULYE",
+      "TER. PİRİNÇ PİLAVI",
+      "YOĞURT",
+      "CEV. BAKLAVA"
+    ],
+    "yayinlanan_kcal": 1350,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-17",
+    "menu_turu": "Vejetaryen",
+    "yemekler": [
+      "YOĞURT ÇORBASI",
+      "FIR. KAR. MÜCVER",
+      "KEKLİK PİLAVI",
+      "MEYVE"
+    ],
+    "yayinlanan_kcal": 1420,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-18",
+    "menu_turu": "Vejetaryen",
+    "yemekler": [
+      "EZOGELİN ÇORBASI",
+      "SEBZE SOTE",
+      "TER. PİRİNÇ PİLAVI",
+      "KIŞ SALATASI"
+    ],
+    "yayinlanan_kcal": 1390,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-19",
+    "menu_turu": "Vejetaryen",
+    "yemekler": [
+      "MERCİMEK ÇORBASI",
+      "GAR.ÇITIR KARNABAHAR",
+      "FES. SOS. MAKARNA",
+      "SUPANGLE"
+    ],
+    "yayinlanan_kcal": 1490,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-20",
+    "menu_turu": "Vejetaryen",
+    "yemekler": [
+      "Z.Y. NOHUT",
+      "KÖYLÜ PİLAVI",
+      "YOĞURT",
+      "KARIŞIK TURŞU"
+    ],
+    "yayinlanan_kcal": 1250,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-21",
+    "menu_turu": "Vejetaryen",
+    "yemekler": [
+      "TARHANA ÇORBASI",
+      "GAR. SEBZELİ PİZZA",
+      "BONFRİT",
+      "AYRAN"
+    ],
+    "yayinlanan_kcal": 1358,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-22",
+    "menu_turu": "Vejetaryen",
+    "yemekler": [
+      "KR. SEBZE ÇORBA",
+      "BARBUNYA PİLAKİ",
+      "TER. PİRİNÇ PİLAVI",
+      "YOĞURT"
+    ],
+    "yayinlanan_kcal": 1290,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-23",
+    "menu_turu": "Vejetaryen",
+    "yemekler": [
+      "EZOGELİN ÇORBASI",
+      "P. ÜSTÜ KURU FASULYE",
+      "YEŞİL SALATA",
+      "AYRAN"
+    ],
+    "yayinlanan_kcal": 1360,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-24",
+    "menu_turu": "Vejetaryen",
+    "yemekler": [
+      "Z.Y. Y. MERCİMEK",
+      "PEYNİRLİ ERİŞTE",
+      "YOĞURT",
+      "ŞÖBİYET"
+    ],
+    "yayinlanan_kcal": 1450,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-25",
+    "menu_turu": "Vejetaryen",
+    "yemekler": [
+      "KR. SEBZE ÇORBA",
+      "Z.Y. TAZE FASULYE",
+      "TER. PİRİNÇ PİLAVI",
+      "KURU CACIK"
+    ],
+    "yayinlanan_kcal": 1420,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-26",
+    "menu_turu": "Vejetaryen",
+    "yemekler": [
+      "Z.Y. BAMYA",
+      "BULGUR  PİLAVI",
+      "YOĞURT",
+      "CEVİZLİ BROWNİE"
+    ],
+    "yayinlanan_kcal": 1400,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-27",
+    "menu_turu": "Vejetaryen",
+    "yemekler": [
+      "MERCİMEK ÇORBASI",
+      "KISIR",
+      "MEVSİM SALATA",
+      "TAHİN HELVA"
+    ],
+    "yayinlanan_kcal": 1350,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-28",
+    "menu_turu": "Vejetaryen",
+    "yemekler": [
+      "KR. MANTAR ÇORBA",
+      "SEBZE SOTE",
+      "ŞEH. PİRİNÇ PİLAVI",
+      "AYRAN"
+    ],
+    "yayinlanan_kcal": 1420,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-29",
+    "menu_turu": "Vejetaryen",
+    "yemekler": [
+      "Z.Y. KURU FASULYE",
+      "BULGUR PİLAVI",
+      "YOĞURT",
+      "KARIŞIK TURŞU"
+    ],
+    "yayinlanan_kcal": 1380,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-30",
+    "menu_turu": "Vejetaryen",
+    "yemekler": [
+      "HAVUÇLU BEZELYE",
+      "ŞEH. PİRİNÇ PİLAVI",
+      "YOĞURT",
+      "CEV. BAKLAVA"
+    ],
+    "yayinlanan_kcal": 1350,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-01",
+    "menu_turu": "Glutensiz",
+    "yemekler": [
+      "KR. DOMATES ÇORBA",
+      "SEBZELİ ET SOTE",
+      "ŞAKŞUKA",
+      "YOĞURT"
+    ],
+    "yayinlanan_kcal": 1350,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-02",
+    "menu_turu": "Glutensiz",
+    "yemekler": [
+      "ETLİ NOHUT",
+      "PİRİNÇ PİLAVI",
+      "YOĞURT",
+      "KARIŞIK TURŞU"
+    ],
+    "yayinlanan_kcal": 1250,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-03",
+    "menu_turu": "Glutensiz",
+    "yemekler": [
+      "MERCİMEK ÇORBASI",
+      "SEB. KIYMA SOTE",
+      "PİRİNÇ PİLAVI",
+      "MEYVE"
+    ],
+    "yayinlanan_kcal": 1550,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-04",
+    "menu_turu": "Glutensiz",
+    "yemekler": [
+      "KR.SEBZE ÇORBASI",
+      "GAR. SEPCİAL BUT",
+      "PİRİNÇ PİLAVI",
+      "AYRAN"
+    ],
+    "yayinlanan_kcal": 1370,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-05",
+    "menu_turu": "Glutensiz",
+    "yemekler": [
+      "EZOGELİN ÇORBASI",
+      "KIR KEBABI",
+      "PİRİNÇ PİLAVI",
+      "YOĞURT"
+    ],
+    "yayinlanan_kcal": 1390,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-06",
+    "menu_turu": "Glutensiz",
+    "yemekler": [
+      "MAHLUTA ÇORBASI",
+      "Z.Y. ISPANAK",
+      "PATATES TAVA",
+      "YOĞURT"
+    ],
+    "yayinlanan_kcal": 1360,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-07",
+    "menu_turu": "Glutensiz",
+    "yemekler": [
+      "KR. DOMATES ÇORBASI",
+      "Z.Y. TAZE FASULYE",
+      "TAVA PATATES",
+      "AYRAN"
+    ],
+    "yayinlanan_kcal": 1358,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-08",
+    "menu_turu": "Glutensiz",
+    "yemekler": [
+      "KR. MANTAR ÇORBA",
+      "BARBUNYA PİLAKİ",
+      "PİRİNÇ PİLAVI",
+      "YOĞURT"
+    ],
+    "yayinlanan_kcal": 1290,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-09",
+    "menu_turu": "Glutensiz",
+    "yemekler": [
+      "EZOGELİN ÇORBASI",
+      "P.ÜSTÜ NOHUT",
+      "MEVSİM SALATA",
+      "AYRAN"
+    ],
+    "yayinlanan_kcal": 1350,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-10",
+    "menu_turu": "Glutensiz",
+    "yemekler": [
+      "PATLICAN MUSAKKA",
+      "PİRİNÇ  PİLAVI",
+      "KURU CACIK",
+      "MEYVE"
+    ],
+    "yayinlanan_kcal": 1380,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-11",
+    "menu_turu": "Glutensiz",
+    "yemekler": [
+      "YAYLA ÇORBASI",
+      "FIR. GAR. PİLİÇ BAGET",
+      "PİRİNÇ PİLAVI",
+      "PEMBE SULTAN"
+    ],
+    "yayinlanan_kcal": 1490,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-12",
+    "menu_turu": "Glutensiz",
+    "yemekler": [
+      "Z.Y. KURU FASULYE",
+      "PİRİNÇ PİLAVI",
+      "YOĞURT",
+      "MEYVE"
+    ],
+    "yayinlanan_kcal": 1250,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-13",
+    "menu_turu": "Glutensiz",
+    "yemekler": [
+      "KR. DOMATES ÇORBASI",
+      "SEBZELİ ET SOTE",
+      "BÖRÜLCE PİYAZI",
+      "MAGNOLYA"
+    ],
+    "yayinlanan_kcal": 1350,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-14",
+    "menu_turu": "Glutensiz",
+    "yemekler": [
+      "DOMATES ÇORBASI",
+      "ETLİ MEVSİM TÜRLÜ",
+      "PİRİNÇ PİLAVI",
+      "YOĞURT"
+    ],
+    "yayinlanan_kcal": 1280,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-15",
+    "menu_turu": "Glutensiz",
+    "yemekler": [
+      "ŞAFAK ÇORBA",
+      "SEB. KIYMA KAVURMA",
+      "PATATES TAVA",
+      "KURU CACIK"
+    ],
+    "yayinlanan_kcal": 1390,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-16",
+    "menu_turu": "Glutensiz",
+    "yemekler": [
+      "Z.Y. TAZE FASULYE",
+      "PİRİNÇ PİLAVI",
+      "YOĞURT",
+      "MEYVE"
+    ],
+    "yayinlanan_kcal": 1350,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-17",
+    "menu_turu": "Glutensiz",
+    "yemekler": [
+      "YOĞURT ÇORBASI",
+      "TAS KEBABI",
+      "PİRİNÇ PİLAVI",
+      "MEYVE"
+    ],
+    "yayinlanan_kcal": 1420,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-18",
+    "menu_turu": "Glutensiz",
+    "yemekler": [
+      "EZOGELİN ÇORBASI",
+      "SEB. KIYMA KAVURMA",
+      "PİRİNÇ PİLAVI",
+      "KIŞ SALATASI"
+    ],
+    "yayinlanan_kcal": 1390,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-19",
+    "menu_turu": "Glutensiz",
+    "yemekler": [
+      "MERCİMEK ÇORBASI",
+      "PİLİÇ KAVURMA",
+      "PİRİNÇ PİLAVI",
+      "MEVSİM SALATA"
+    ],
+    "yayinlanan_kcal": 1490,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-20",
+    "menu_turu": "Glutensiz",
+    "yemekler": [
+      "Z.Y. NOHUT",
+      "PİRİNÇ PİLAVI",
+      "YOĞURT",
+      "KARIŞIK TURŞU"
+    ],
+    "yayinlanan_kcal": 1250,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-21",
+    "menu_turu": "Glutensiz",
+    "yemekler": [
+      "DOMATES ÇORBASI",
+      "Z.Y. BAMYA",
+      "BONFRİT",
+      "AYRAN"
+    ],
+    "yayinlanan_kcal": 1358,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-22",
+    "menu_turu": "Glutensiz",
+    "yemekler": [
+      "KR. SEBZE ÇORBA",
+      "BARBUNYA PİLAKİ",
+      "PİRİNÇ PİLAVI",
+      "YOĞURT"
+    ],
+    "yayinlanan_kcal": 1290,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-23",
+    "menu_turu": "Glutensiz",
+    "yemekler": [
+      "EZOGELİN ÇORBASI",
+      "P. ÜSTÜ KURU FASULYE",
+      "YEŞİL SALATA",
+      "AYRAN"
+    ],
+    "yayinlanan_kcal": 1360,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-24",
+    "menu_turu": "Glutensiz",
+    "yemekler": [
+      "KIY. Y. MERCİMEK",
+      "PİRİNÇ PİLAVI",
+      "YOĞURT",
+      "MEYVE"
+    ],
+    "yayinlanan_kcal": 1450,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-25",
+    "menu_turu": "Glutensiz",
+    "yemekler": [
+      "KR. SEBZE ÇORBA",
+      "ET SOTE",
+      "PİRİNÇ PİLAVI",
+      "KURU CACIK"
+    ],
+    "yayinlanan_kcal": 1420,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-26",
+    "menu_turu": "Glutensiz",
+    "yemekler": [
+      "Z.Y. BAMYA",
+      "PİRİNÇ PİLAVI",
+      "YOĞURT",
+      "MEYVE"
+    ],
+    "yayinlanan_kcal": 1400,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-27",
+    "menu_turu": "Glutensiz",
+    "yemekler": [
+      "MERCİMEK ÇORBASI",
+      "BALIK TAVA",
+      "MEVSİM SALATA",
+      "MEYVE"
+    ],
+    "yayinlanan_kcal": 1350,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-28",
+    "menu_turu": "Glutensiz",
+    "yemekler": [
+      "KR. MANTAR ÇORBA",
+      "PAT. KIYMA KAVURMA",
+      "PİRİNÇ PİLAVI",
+      "AYRAN"
+    ],
+    "yayinlanan_kcal": 1420,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-29",
+    "menu_turu": "Glutensiz",
+    "yemekler": [
+      "Z.Y. KURU FASULYE",
+      "PİRİNÇ PİLAVI",
+      "YOĞURT",
+      "KARIŞIK TURŞU"
+    ],
+    "yayinlanan_kcal": 1380,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  },
+  {
+    "universite": "Ege",
+    "tarih": "2026-11-30",
+    "menu_turu": "Glutensiz",
+    "yemekler": [
+      "HAVUÇLU BEZELYE",
+      "PİRİNÇ PİLAVI",
+      "YOĞURT",
+      "MEYVE"
+    ],
+    "yayinlanan_kcal": 1350,
+    "enerji_durumu": "Teyit gerekli: dört türde gün bazında aynı değer",
+    "ekmek_dahil": null
+  }
+]

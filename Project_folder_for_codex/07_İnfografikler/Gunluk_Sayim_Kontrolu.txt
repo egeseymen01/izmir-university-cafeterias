@@ -1,0 +1,216 @@
+# Ege Üniversitesi
+2 | ETLİ NOHUT | et
+3 | İZMİR KÖFTE | et
+4 | FIR. GAR. SPECİAL BUT | 
+5 | KIR KEBABI | 
+6 | YOĞ. ISPANAK | 
+9 | P.ÜSTÜ ET DÖNER | et
+10 | PATLICAN MUSAKKA | 
+11 | FIR. GAR. PİLİÇ BAGET | tavuk
+12 | Z.Y. KURU FASULYE | 
+13 | ETLİ MANTI | et
+16 | Z.Y. TAZE FASULYE | 
+17 | PÜR. TAS KEBABI | 
+18 | SEBZELİ KÖFTE | et
+19 | GAR. ÇITIR PİLİÇ | tavuk
+20 | Z.Y. NOHUT | 
+23 | P. ÜSTÜ TAVUK DÖNER | tavuk
+24 | KIY. Y. MERCİMEK | et
+25 | PÜR. ET SOTE | et
+26 | Z.Y. BAMYA | 
+27 | BALIK TAVA | balik
+30 | HAVUÇLU BEZELYE | 
+SAYIM {'et': 7, 'tavuk': 3, 'balik': 1, 'islenmis': 0, 'tavuk_suyu': 0} TEKRAR [] ENERJİ 1250–1550
+EN SIK [{'name': 'YOĞURT', 'days': 8}, {'name': 'TER. PİRİNÇ PİLAVI', 'days': 5}, {'name': 'EZOGELİN ÇORBASI', 'days': 4}, {'name': 'MERCİMEK ÇORBASI', 'days': 3}]
+# Dokuz Eylül Üniversitesi
+2 | Kuru fasulye | 
+3 | Tavuklu çökertme kebabı | tavuk
+4 | Karnabahar yemeği | 
+5 | Piliç sote | tavuk
+6 | Çiftlik kebabı | 
+9 | Yeşil mercimek | 
+10 | Kremalı mantarlı et sote | et
+11 | Patates graten | 
+12 | Fırın piliç baget | tavuk
+13 | Hasanpaşa köfte&püre | et
+16 | Nohut yemeği | 
+17 | Orman kebabı | 
+18 | Kış türlüsü | 
+19 | Patates püreli misket köfte | et
+20 | Fırın but | 
+23 | Gemici kuru fasulye | 
+24 | Etli bezelye yemeği | et
+25 | Fırında karışık sebze yemeği | 
+26 | Beşamel soslu sebzeli tavuk | tavuk
+27 | Püreli rosto köfte | et
+30 | Tavuklu bezelye yemeği | tavuk
+SAYIM {'et': 5, 'tavuk': 5, 'balik': 0, 'islenmis': 0, 'tavuk_suyu': 0} TEKRAR [] ENERJİ 950–1285
+EN SIK [{'name': 'Tatlı', 'days': 10}, {'name': 'Meyve', 'days': 8}, {'name': 'Yoğurt', 'days': 6}, {'name': 'Turşu', 'days': 5}]
+# İzmir Yüksek Teknoloji Enstitüsü
+2 | YOĞ. KIYMALI ISPANAK | et
+3 | KIY. KAŞARLI KABAK KALYE | et
+4 | SOSLU PAT. FIRIN KÖFTE | et
+5 | FIRIN PAT. TAVUK BAGET | tavuk
+6 | ŞEHRİYELİ GÜVEÇ | et
+9 | ETLİ KURU FASULYE | et
+10 | KIYMALI KAŞ. FIRIN PATATES | et
+11 | GAR. ROSTO KÖFTE | et
+12 | MANTARLI TAVUK SOTE | tavuk
+13 | TAS KEBABI | et
+16 | ETLİ NOHUT | et
+17 | KIYMALI MENGEN MUSAKKA | et
+18 | SEBZELİ MİSKET KÖFTE | et
+19 | TAVUK FAJİTA | tavuk
+20 | SALATA GARNİLİ BALIK TAVA | balik
+23 | SEBZELİ TAVUK DÖNER | tavuk
+24 | ETLİ KURU FASULYE | et
+25 | İZMİR KÖFTE | et
+26 | KIYMALI BEZELYE YEMEĞİ | et,tavuk_suyu
+27 | ANKARA TAVA | et
+30 | KIYMALI TAZE FASULYE | et
+SAYIM {'et': 16, 'tavuk': 4, 'balik': 1, 'islenmis': 0, 'tavuk_suyu': 1} TEKRAR [{'name': 'ETLİ KURU FASULYE', 'count': 2}] ENERJİ 740–1095
+EN SIK [{'name': 'MERCİMEK ÇORBA', 'days': 4}, {'name': 'MEYVE', 'days': 4}, {'name': 'AYRAN', 'days': 4}, {'name': 'ŞEHRİYELİ PİRİNÇ PİLAVI', 'days': 4}]
+# İzmir Demokrasi Üniversitesi
+2 | Piliç kapama / Çıtır tavuk | tavuk
+3 | Etli taze fasulye / Kıy. lahana sarma | et,tavuk_suyu
+4 | Etli patlıcan güveç / Sandal sefası | et
+5 | Etli kuru fasulye / Kıymalı ıspanak | et
+6 | İzmir köfte / Kasap köfte | et
+9 | Piliç kalamar / Karışık pizza | tavuk
+10 | Etli nohut / Etli bezelye | et
+11 | Soslu fırın köfte / Mitite köfte | et
+12 | Kıy. karışık dolma / Ege ot kavurma | et
+13 | Arnavut ciğeri / Piliç şnitzel | tavuk
+16 | Hasanpaşa köfte / Sivas köfte | et
+17 | Etli bahçe türlü / Orman kebabı | et
+18 | Fırın baget / Piliç ızgara | tavuk
+19 | Kıymalı karnabahar / Köf. karışık kızartma | et
+20 | Izgara köfte / Beğendili köfte | et
+23 | Piliç döner / Anadolu tavuk | tavuk
+24 | Etli kurufasulye / Karnıyarık | et
+25 | Balık tava / Tas kebabı | balik
+26 | Kf. karışık kızartma / Dalyan köfte | et
+27 | Piliç sote / Piliç çöp şiş | tavuk
+30 | Çiftlik köfte / Kıy. yeşil mercimek | et
+SAYIM {'et': 14, 'tavuk': 6, 'balik': 1, 'islenmis': 0, 'tavuk_suyu': 1} TEKRAR [{'name': 'Etli kuru fasulye', 'count': 2}] ENERJİ Yayımlanmamış
+EN SIK [{'name': 'Pirinç pilavı', 'days': 5}, {'name': 'Mercimek çorba', 'days': 5}, {'name': 'Ayran', 'days': 4}, {'name': 'Meyve', 'days': 4}]
+# İzmir Bakırçay Üniversitesi
+2 | Et döner | et
+3 | Çıtır tavuk | tavuk
+4 | Yoğurtlu ıspanak | 
+5 | Elbasan tava | 
+6 | Köri soslu tavuk | tavuk
+9 | Çıtır tavuk | tavuk
+10 | Çökertme kebabı | 
+11 | Kıymalı karnabahar | et
+12 | İzmir köfte | et
+13 | Biber dolması | tavuk
+16 | Şinitzel + pat. kızartması | 
+17 | Çoban kavurma | 
+18 | Nohut | 
+19 | Püreli misket köfte | et,tavuk_suyu
+20 | Tavuklu sultan kebabı | tavuk
+23 | Mantı | 
+24 | Kağıt kebabı | 
+25 | Tavuk şiş + garnitür | tavuk
+26 | Kadınbudu köfte + patates | et,tavuk_suyu
+27 | Fırın türlü | 
+30 | Tavuk külbastı | tavuk
+SAYIM {'et': 5, 'tavuk': 7, 'balik': 0, 'islenmis': 0, 'tavuk_suyu': 2} TEKRAR [{'name': 'Çıtır tavuk', 'count': 2}] ENERJİ 1040–1415
+EN SIK [{'name': 'Mercimek çorba', 'days': 4}, {'name': 'Tarhana çorbası', 'days': 4}, {'name': 'Yoğurt', 'days': 4}, {'name': 'Pirinç pilavı', 'days': 3}]
+# İzmir Kâtip Çelebi Üniversitesi
+2 | Etli nohut | et
+3 | Kekikli kremalı tavuk | tavuk
+4 | Et göveç | et
+5 | Tavuk pirzola + garnitür | tavuk
+6 | Püreli köfte | et
+9 | Orman kebabı | 
+10 | Tavuk baget + patates | tavuk
+11 | İzmir köfte | et
+12 | Ispanak beğendili tavuk | tavuk
+13 | Etli kuru fasulye | et
+16 | Etli mevsim türlü | et
+17 | Sebzeli tavuk sote | tavuk
+18 | Fırında sulu köfte | et
+19 | Tavuk pirzola + garnitür | tavuk
+20 | Kıymalı patates oturtma | et
+23 | Etli beyaz nohut | et
+24 | Fırında tavuk baget + garnitür | tavuk
+25 | Ekşili köfte | et
+26 | Püreli tavuk incik | tavuk
+27 | Sultan kebabı | 
+30 | Beşamelli tavuk | tavuk
+SAYIM {'et': 10, 'tavuk': 9, 'balik': 0, 'islenmis': 0, 'tavuk_suyu': 0} TEKRAR [{'name': 'Tavuk pirzola + garnitür', 'count': 2}] ENERJİ Yayımlanmamış
+EN SIK [{'name': 'Mercimek çorba', 'days': 6}, {'name': 'Bulgur pilavı', 'days': 4}, {'name': 'Tarhana çorba', 'days': 4}, {'name': 'Ayran', 'days': 4}]
+# Yaşar Üniversitesi
+2 | TAVUK DÖNER+ LAVAŞ+ +PATATES KIZARTMASI | tavuk
+3 | ETLİ KURU FASÜLYE | et
+4 | TAVUKLU BOHÇA KEBABI | tavuk
+5 | ROSTO KÖFTE + PATATES PÜRESİ | et
+6 | CAFE DE PARİS SOSLU TAVUK | tavuk
+9 | HAMBURGER+PATATES KIZARTMASI | 
+10 | ETLİ KURU FASULYE | et
+11 | ÇİFTLİK KEBABI | tavuk
+12 | MEKSİKAN KÖFTE | et
+13 | MEZGİT TAVA+FIRIN PATATES+ROKA+LİMON | balik
+16 | KREMALI TAVUK SOTE | tavuk
+17 | MİSKET KÖFTE | et,tavuk
+18 | ÇITIR TAVUK +PATATES KIZARTMASI | tavuk
+19 | KIYMALI FIRIN PATATES | et
+20 | PAPAZ YAHNİ | 
+23 | ETLİ KURU FASÜLYE | et
+24 | SEBZELİ TAVUK BUT | tavuk
+25 | ETLİ NOHUT | et
+26 | İZMİR KÖFTE | et
+27 | PİZZA+PATATES KIZARTMASI | balik
+30 | ET DÖNER + PATATES KIZARTMA+ LAVAŞ | et
+SAYIM {'et': 10, 'tavuk': 8, 'balik': 2, 'islenmis': 0, 'tavuk_suyu': 0} TEKRAR [{'name': 'ETLİ KURU FASÜLYE', 'count': 3}] ENERJİ Ürün bazında
+EN SIK [{'name': 'YOĞURT/AYRAN', 'days': 21}, {'name': 'MEVSİM SALATA', 'days': 21}, {'name': 'MEVSİM MEYVESİ 2 ÇEŞİT', 'days': 21}, {'name': 'MERCİMEK ÇORBASI', 'days': 5}]
+# İzmir Tınaztepe Üniversitesi
+2 | Piliç döner / lavaş | tavuk
+3 | Gemici kuru fasulye | 
+4 | Karşık ızgara dom biber | 
+5 | Fırın mevsim türlü | 
+6 | Piliç stragonof | tavuk
+9 | Anadolu nohut | tavuk_suyu
+10 | Arnavut tavuk | tavuk
+11 | Dom. bezelye | 
+12 | Arnavut köfte | et
+13 | Mantı | 
+16 | Ekşili köfte | et
+17 | Dom. taze fasulye | 
+18 | Artavut tavuk | tavuk
+19 | Mengen musakka | 
+20 | Sebzeli tavuk sote | tavuk
+23 | Kuru fasulye | tavuk_suyu
+24 | Et çökertme | et
+25 | Zy dereotlu enginar | 
+26 | Soslu makarna | 
+27 | Kıy. dom taze fasulye | et
+30 | Çiftlik kebabı | tavuk_suyu
+SAYIM {'et': 4, 'tavuk': 5, 'balik': 0, 'islenmis': 0, 'tavuk_suyu': 3} TEKRAR [{'name': 'Arnavut tavuk', 'count': 2}] ENERJİ Yayımlanmamış
+EN SIK [{'name': 'Yoğurt', 'days': 13}, {'name': 'Meyve', 'days': 10}, {'name': 'Ayran', 'days': 8}, {'name': 'Şeh. pirinç pilavı', 'days': 7}]
+# İzmir Ekonomi Üniversitesi
+2 | Bodrum köfte-saman patates | et
+3 | Soya soslu piliç kavurma | tavuk
+4 | Kıymalı biber dolma | et
+5 | Tavuk ızgara-soğanlama | tavuk
+6 | Kayseri yağlama | 
+9 | Çıtır tavuk-patates | tavuk
+10 | Kıymalı tirit | et
+11 | Fırında piliç baget | tavuk
+12 | Kadınbudu köfte-patates garn. | et
+13 | Tavuk döner-patates garn. | tavuk
+16 | Sucuklu kuru fasülye | islenmis
+17 | Keşkekli lokma köfte | et
+18 | Sebzeli tavuk graten | tavuk
+19 | Kıymalı karışık dolma | et
+20 | Piliç şnitzel-patates garn. | tavuk
+23 | Kıymalı çökertme kebabı | et
+24 | Piliç topkapı | tavuk
+25 | Tire köfte | et
+26 | Terbiyeli tavuk haşlama | tavuk
+27 | Karışık pizza-patates cips | 
+30 | Hünkar beğendi (Kıymalı) | et
+SAYIM {'et': 9, 'tavuk': 9, 'balik': 0, 'islenmis': 1, 'tavuk_suyu': 0} TEKRAR [] ENERJİ Ürün bazında
+EN SIK [{'name': 'Mevsim salata', 'days': 21}, {'name': 'Meyve', 'days': 21}, {'name': 'Pirinç pilavı', 'days': 10}, {'name': 'Makarna', 'days': 5}]

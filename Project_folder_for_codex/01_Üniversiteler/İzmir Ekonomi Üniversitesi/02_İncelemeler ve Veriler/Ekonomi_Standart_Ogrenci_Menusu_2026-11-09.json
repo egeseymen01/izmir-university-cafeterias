@@ -1,0 +1,21 @@
+{
+  "universite": "İzmir Ekonomi Üniversitesi",
+  "arastirmaya_alinma_tarihi": "2026-11-09",
+  "menu_turu": "Standart öğrenci menüsü",
+  "cesit_sayisi": 3,
+  "fiyat_tl": 117,
+  "kaynak_turu": "Kullanıcının ilettiği arkadaş mesajı; kullanıcıdan gelen MyIEU tarife ekranıyla tutar ve çeşit sayısı örtüşüyor",
+  "bagimsiz_resmi_teyit": false,
+  "kaynaklar": [
+    "Ekonomi_Standart_Ogrenci_Menusu_Mesaji_2026-11-09.png",
+    "Ekonomi_MyIEU_Fiyat_Ekrani_2026-11-09.jpeg"
+  ],
+  "mesaj_tarihi": null,
+  "mesaj_saati": "16:48",
+  "yururluk_tarihi": null,
+  "ogun_baglami": "Öğle yemeği araştırması; arkadaş mesajında öğün ayrıca yazmıyor",
+  "secim_gruplari": null,
+  "et_tavuk_dahil_olma_kosullari": null,
+  "su_ekmek_kapsami": null,
+  "diger_setlerin_kapsami": "4 çeşit 130 TL ve 5 çeşit 260 TL ekran kayıtları korunur; koşulları bilinmiyor"
+}

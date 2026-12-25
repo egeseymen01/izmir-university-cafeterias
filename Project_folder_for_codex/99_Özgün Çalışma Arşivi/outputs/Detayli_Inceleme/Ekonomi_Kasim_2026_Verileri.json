@@ -1,0 +1,1238 @@
+{
+  "universite": "İzmir Ekonomi Üniversitesi",
+  "donem": "2026-11",
+  "ogun": "Öğle",
+  "kaynak_turu": "Kullanıcının gönderdiği menü panosu fotoğrafları; web üzerinden ayrıca doğrulanmadı",
+  "alinma_tarihi": "2026-11-05",
+  "kaynaklar": [
+    "Ekonomi_Kasim_2026_Menu_Fotograf_1.jpeg",
+    "Ekonomi_Kasim_2026_Menu_Fotograf_2.jpeg"
+  ],
+  "kampus": null,
+  "isletmeci": null,
+  "ogrenci_fiyati_tl": null,
+  "ogune_dahil_secim_kurali": null,
+  "eksik_bilgi_durumu": "Kullanıcı fiyatı ve seçim sistemini sonradan gönderecek.",
+  "enerji_kapsami": "Günlük listelenen 10 satırın toplamı; tüketilen öğün/set toplamı olduğu doğrulanmadı.",
+  "aktarim_notu": "Büyük/küçük harfler okunabilirlik için düzenlendi; sayılar ve kaynak adları korundu. Tahinli ezo ve yerel yemek adları reçete olarak yorumlanmadı.",
+  "gunler": [
+    {
+      "tarih": "2026-11-02",
+      "yemekler": [
+        {
+          "sira": 1,
+          "ad": "Kremalı brokoli çorba",
+          "kaynak_kcal": 130
+        },
+        {
+          "sira": 2,
+          "ad": "Bodrum köfte-saman patates",
+          "kaynak_kcal": 312
+        },
+        {
+          "sira": 3,
+          "ad": "Zeytinyağlı pırasa",
+          "kaynak_kcal": 130
+        },
+        {
+          "sira": 4,
+          "ad": "Pirinç pilavı",
+          "kaynak_kcal": 200
+        },
+        {
+          "sira": 5,
+          "ad": "Erişte",
+          "kaynak_kcal": 190
+        },
+        {
+          "sira": 6,
+          "ad": "Vişneli ekmek kadayıfı",
+          "kaynak_kcal": 350
+        },
+        {
+          "sira": 7,
+          "ad": "Meyve",
+          "kaynak_kcal": 114
+        },
+        {
+          "sira": 8,
+          "ad": "Pancar salatası",
+          "kaynak_kcal": 120
+        },
+        {
+          "sira": 9,
+          "ad": "Mevsim salata",
+          "kaynak_kcal": 59
+        },
+        {
+          "sira": 10,
+          "ad": "Havuç tarator",
+          "kaynak_kcal": 90
+        }
+      ],
+      "kaynak_toplam_kcal": 1695,
+      "hesaplanan_tum_satirlar_kcal": 1695,
+      "ikinci_satir_sinifi": "Köfte; et türü belirtilmemiş"
+    },
+    {
+      "tarih": "2026-11-03",
+      "yemekler": [
+        {
+          "sira": 1,
+          "ad": "Sebzeli tel şehriye çorba",
+          "kaynak_kcal": 170
+        },
+        {
+          "sira": 2,
+          "ad": "Soya soslu piliç kavurma",
+          "kaynak_kcal": 295
+        },
+        {
+          "sira": 3,
+          "ad": "Zeytinyağlı kereviz",
+          "kaynak_kcal": 140
+        },
+        {
+          "sira": 4,
+          "ad": "Makarna kavurması",
+          "kaynak_kcal": 190
+        },
+        {
+          "sira": 5,
+          "ad": "Sebzeli pirinç pilavı",
+          "kaynak_kcal": 210
+        },
+        {
+          "sira": 6,
+          "ad": "Meyveli magnolya",
+          "kaynak_kcal": 250
+        },
+        {
+          "sira": 7,
+          "ad": "Meyve",
+          "kaynak_kcal": 114
+        },
+        {
+          "sira": 8,
+          "ad": "Bakliyat salatası",
+          "kaynak_kcal": 225
+        },
+        {
+          "sira": 9,
+          "ad": "Mevsim salatası",
+          "kaynak_kcal": 59
+        },
+        {
+          "sira": 10,
+          "ad": "Yoğurtlu biber",
+          "kaynak_kcal": 90
+        }
+      ],
+      "kaynak_toplam_kcal": 1743,
+      "hesaplanan_tum_satirlar_kcal": 1743,
+      "ikinci_satir_sinifi": "Tavuk/piliç açıkça yazıyor"
+    },
+    {
+      "tarih": "2026-11-04",
+      "yemekler": [
+        {
+          "sira": 1,
+          "ad": "Antep çorba",
+          "kaynak_kcal": 150
+        },
+        {
+          "sira": 2,
+          "ad": "Kıymalı biber dolma",
+          "kaynak_kcal": 330
+        },
+        {
+          "sira": 3,
+          "ad": "Manisa usulü nohut",
+          "kaynak_kcal": 250
+        },
+        {
+          "sira": 4,
+          "ad": "Peynirli börek",
+          "kaynak_kcal": 190
+        },
+        {
+          "sira": 5,
+          "ad": "Şehriyeli bulgur pilavı",
+          "kaynak_kcal": 185
+        },
+        {
+          "sira": 6,
+          "ad": "Limonlu irmik tatlısı",
+          "kaynak_kcal": 280
+        },
+        {
+          "sira": 7,
+          "ad": "Meyve",
+          "kaynak_kcal": 114
+        },
+        {
+          "sira": 8,
+          "ad": "Sebze buketi",
+          "kaynak_kcal": 145
+        },
+        {
+          "sira": 9,
+          "ad": "Mevsim salatası",
+          "kaynak_kcal": 59
+        },
+        {
+          "sira": 10,
+          "ad": "Yoğurt",
+          "kaynak_kcal": 90
+        }
+      ],
+      "kaynak_toplam_kcal": 1793,
+      "hesaplanan_tum_satirlar_kcal": 1793,
+      "ikinci_satir_sinifi": "Kıyma açıkça yazıyor; et türü belirtilmemiş"
+    },
+    {
+      "tarih": "2026-11-05",
+      "yemekler": [
+        {
+          "sira": 1,
+          "ad": "Mercimek çorba",
+          "kaynak_kcal": 140
+        },
+        {
+          "sira": 2,
+          "ad": "Tavuk ızgara-soğanlama",
+          "kaynak_kcal": 345
+        },
+        {
+          "sira": 3,
+          "ad": "Sebze güveç",
+          "kaynak_kcal": 145
+        },
+        {
+          "sira": 4,
+          "ad": "Erişte",
+          "kaynak_kcal": 190
+        },
+        {
+          "sira": 5,
+          "ad": "Pirinç pilavı",
+          "kaynak_kcal": 200
+        },
+        {
+          "sira": 6,
+          "ad": "Kazandibi",
+          "kaynak_kcal": 220
+        },
+        {
+          "sira": 7,
+          "ad": "Meyve",
+          "kaynak_kcal": 114
+        },
+        {
+          "sira": 8,
+          "ad": "Acılı ezme",
+          "kaynak_kcal": 133
+        },
+        {
+          "sira": 9,
+          "ad": "Mevsim salatası",
+          "kaynak_kcal": 59
+        },
+        {
+          "sira": 10,
+          "ad": "Ayranaşı",
+          "kaynak_kcal": 90
+        }
+      ],
+      "kaynak_toplam_kcal": 1636,
+      "hesaplanan_tum_satirlar_kcal": 1636,
+      "ikinci_satir_sinifi": "Tavuk/piliç açıkça yazıyor"
+    },
+    {
+      "tarih": "2026-11-06",
+      "yemekler": [
+        {
+          "sira": 1,
+          "ad": "Domates çorbası",
+          "kaynak_kcal": 120
+        },
+        {
+          "sira": 2,
+          "ad": "Kayseri yağlama",
+          "kaynak_kcal": 380
+        },
+        {
+          "sira": 3,
+          "ad": "Zeytinyağlı kabak yemeği",
+          "kaynak_kcal": 180
+        },
+        {
+          "sira": 4,
+          "ad": "Meyhane pilavı",
+          "kaynak_kcal": 185
+        },
+        {
+          "sira": 5,
+          "ad": "Makarna",
+          "kaynak_kcal": 190
+        },
+        {
+          "sira": 6,
+          "ad": "Kakaolu ıslak kek",
+          "kaynak_kcal": 254
+        },
+        {
+          "sira": 7,
+          "ad": "Meyve",
+          "kaynak_kcal": 114
+        },
+        {
+          "sira": 8,
+          "ad": "Piyaz",
+          "kaynak_kcal": 195
+        },
+        {
+          "sira": 9,
+          "ad": "Mevsim salatası",
+          "kaynak_kcal": 59
+        },
+        {
+          "sira": 10,
+          "ad": "Atom",
+          "kaynak_kcal": 90
+        }
+      ],
+      "kaynak_toplam_kcal": 1767,
+      "hesaplanan_tum_satirlar_kcal": 1767,
+      "ikinci_satir_sinifi": "İçerik teyidi gerekiyor"
+    },
+    {
+      "tarih": "2026-11-09",
+      "yemekler": [
+        {
+          "sira": 1,
+          "ad": "Ezogelin çorba",
+          "kaynak_kcal": 140
+        },
+        {
+          "sira": 2,
+          "ad": "Çıtır tavuk-patates",
+          "kaynak_kcal": 345
+        },
+        {
+          "sira": 3,
+          "ad": "Zeytinyağlı barbunya",
+          "kaynak_kcal": 183
+        },
+        {
+          "sira": 4,
+          "ad": "Arabiatta soslu makarna",
+          "kaynak_kcal": 210
+        },
+        {
+          "sira": 5,
+          "ad": "Pirinç pilavı",
+          "kaynak_kcal": 200
+        },
+        {
+          "sira": 6,
+          "ad": "Gelin tatlısı",
+          "kaynak_kcal": 228
+        },
+        {
+          "sira": 7,
+          "ad": "Meyve",
+          "kaynak_kcal": 114
+        },
+        {
+          "sira": 8,
+          "ad": "Kısır",
+          "kaynak_kcal": 230
+        },
+        {
+          "sira": 9,
+          "ad": "Mevsim salata",
+          "kaynak_kcal": 59
+        },
+        {
+          "sira": 10,
+          "ad": "Haydari",
+          "kaynak_kcal": 90
+        }
+      ],
+      "kaynak_toplam_kcal": 1799,
+      "hesaplanan_tum_satirlar_kcal": 1799,
+      "ikinci_satir_sinifi": "Tavuk/piliç açıkça yazıyor"
+    },
+    {
+      "tarih": "2026-11-10",
+      "yemekler": [
+        {
+          "sira": 1,
+          "ad": "Sebze çorba",
+          "kaynak_kcal": 140
+        },
+        {
+          "sira": 2,
+          "ad": "Kıymalı tirit",
+          "kaynak_kcal": 362
+        },
+        {
+          "sira": 3,
+          "ad": "Zeytinyağlı karnabahar",
+          "kaynak_kcal": 130
+        },
+        {
+          "sira": 4,
+          "ad": "Bulgur pilavı",
+          "kaynak_kcal": 185
+        },
+        {
+          "sira": 5,
+          "ad": "Erişte",
+          "kaynak_kcal": 190
+        },
+        {
+          "sira": 6,
+          "ad": "Tiramisu",
+          "kaynak_kcal": 300
+        },
+        {
+          "sira": 7,
+          "ad": "Meyve",
+          "kaynak_kcal": 114
+        },
+        {
+          "sira": 8,
+          "ad": "Zeytinyağlı ıspanak",
+          "kaynak_kcal": 130
+        },
+        {
+          "sira": 9,
+          "ad": "Mevsim salata",
+          "kaynak_kcal": 59
+        },
+        {
+          "sira": 10,
+          "ad": "Yoğurtlu köz patlıcan",
+          "kaynak_kcal": 90
+        }
+      ],
+      "kaynak_toplam_kcal": 1700,
+      "hesaplanan_tum_satirlar_kcal": 1700,
+      "ikinci_satir_sinifi": "Kıyma açıkça yazıyor; et türü belirtilmemiş"
+    },
+    {
+      "tarih": "2026-11-11",
+      "yemekler": [
+        {
+          "sira": 1,
+          "ad": "Tutmaç çorba",
+          "kaynak_kcal": 185
+        },
+        {
+          "sira": 2,
+          "ad": "Fırında piliç baget",
+          "kaynak_kcal": 350
+        },
+        {
+          "sira": 3,
+          "ad": "Patlıcan çığırtma",
+          "kaynak_kcal": 180
+        },
+        {
+          "sira": 4,
+          "ad": "Pirinç pilavı",
+          "kaynak_kcal": 200
+        },
+        {
+          "sira": 5,
+          "ad": "Makarna",
+          "kaynak_kcal": 195
+        },
+        {
+          "sira": 6,
+          "ad": "Supangle",
+          "kaynak_kcal": 290
+        },
+        {
+          "sira": 7,
+          "ad": "Meyve",
+          "kaynak_kcal": 114
+        },
+        {
+          "sira": 8,
+          "ad": "Buğday salatası",
+          "kaynak_kcal": 195
+        },
+        {
+          "sira": 9,
+          "ad": "Mevsim salatası",
+          "kaynak_kcal": 59
+        },
+        {
+          "sira": 10,
+          "ad": "Cunda mezesi",
+          "kaynak_kcal": 90
+        }
+      ],
+      "kaynak_toplam_kcal": 1858,
+      "hesaplanan_tum_satirlar_kcal": 1858,
+      "ikinci_satir_sinifi": "Tavuk/piliç açıkça yazıyor"
+    },
+    {
+      "tarih": "2026-11-12",
+      "yemekler": [
+        {
+          "sira": 1,
+          "ad": "Süzme mercimek çorba",
+          "kaynak_kcal": 140
+        },
+        {
+          "sira": 2,
+          "ad": "Kadınbudu köfte-patates garn.",
+          "kaynak_kcal": 320
+        },
+        {
+          "sira": 3,
+          "ad": "Kuru fasülye yemeği",
+          "kaynak_kcal": 295
+        },
+        {
+          "sira": 4,
+          "ad": "Şehriyeli bulgur",
+          "kaynak_kcal": 185
+        },
+        {
+          "sira": 5,
+          "ad": "Sebzeli makarna",
+          "kaynak_kcal": 200
+        },
+        {
+          "sira": 6,
+          "ad": "Fırın sütlaç",
+          "kaynak_kcal": 304
+        },
+        {
+          "sira": 7,
+          "ad": "Meyve",
+          "kaynak_kcal": 114
+        },
+        {
+          "sira": 8,
+          "ad": "Havuç kavurma",
+          "kaynak_kcal": 120
+        },
+        {
+          "sira": 9,
+          "ad": "Mevsim salatası",
+          "kaynak_kcal": 59
+        },
+        {
+          "sira": 10,
+          "ad": "Bitlis cacığı",
+          "kaynak_kcal": 90
+        }
+      ],
+      "kaynak_toplam_kcal": 1827,
+      "hesaplanan_tum_satirlar_kcal": 1827,
+      "ikinci_satir_sinifi": "Köfte; et türü belirtilmemiş"
+    },
+    {
+      "tarih": "2026-11-13",
+      "yemekler": [
+        {
+          "sira": 1,
+          "ad": "Arpa şehriye çorba",
+          "kaynak_kcal": 170
+        },
+        {
+          "sira": 2,
+          "ad": "Tavuk döner-patates garn.",
+          "kaynak_kcal": 290
+        },
+        {
+          "sira": 3,
+          "ad": "Kabak sandal",
+          "kaynak_kcal": 180
+        },
+        {
+          "sira": 4,
+          "ad": "Pirinç pilavı",
+          "kaynak_kcal": 200
+        },
+        {
+          "sira": 5,
+          "ad": "Soslu makarna",
+          "kaynak_kcal": 210
+        },
+        {
+          "sira": 6,
+          "ad": "Revani",
+          "kaynak_kcal": 300
+        },
+        {
+          "sira": 7,
+          "ad": "Meyve",
+          "kaynak_kcal": 114
+        },
+        {
+          "sira": 8,
+          "ad": "Çiğköfte",
+          "kaynak_kcal": 180
+        },
+        {
+          "sira": 9,
+          "ad": "Mevsim salata",
+          "kaynak_kcal": 59
+        },
+        {
+          "sira": 10,
+          "ad": "Alman salatası",
+          "kaynak_kcal": 200
+        }
+      ],
+      "kaynak_toplam_kcal": 1903,
+      "hesaplanan_tum_satirlar_kcal": 1903,
+      "ikinci_satir_sinifi": "Tavuk/piliç açıkça yazıyor"
+    },
+    {
+      "tarih": "2026-11-16",
+      "yemekler": [
+        {
+          "sira": 1,
+          "ad": "Düğün çorba",
+          "kaynak_kcal": 154
+        },
+        {
+          "sira": 2,
+          "ad": "Sucuklu kuru fasülye",
+          "kaynak_kcal": 310
+        },
+        {
+          "sira": 3,
+          "ad": "Zeytinyağlı brokoli yemeği",
+          "kaynak_kcal": 150
+        },
+        {
+          "sira": 4,
+          "ad": "Pirinç pilavı",
+          "kaynak_kcal": 200
+        },
+        {
+          "sira": 5,
+          "ad": "Domatesli erişte",
+          "kaynak_kcal": 200
+        },
+        {
+          "sira": 6,
+          "ad": "Kemalpaşa tatlısı",
+          "kaynak_kcal": 300
+        },
+        {
+          "sira": 7,
+          "ad": "Meyve",
+          "kaynak_kcal": 114
+        },
+        {
+          "sira": 8,
+          "ad": "Pancarlı kısır",
+          "kaynak_kcal": 230
+        },
+        {
+          "sira": 9,
+          "ad": "Mevsim salatası",
+          "kaynak_kcal": 59
+        },
+        {
+          "sira": 10,
+          "ad": "Atom",
+          "kaynak_kcal": 90
+        }
+      ],
+      "kaynak_toplam_kcal": 1807,
+      "hesaplanan_tum_satirlar_kcal": 1807,
+      "ikinci_satir_sinifi": "Sucuk; et türü belirtilmemiş"
+    },
+    {
+      "tarih": "2026-11-17",
+      "yemekler": [
+        {
+          "sira": 1,
+          "ad": "Süleymaniye çorba",
+          "kaynak_kcal": 140
+        },
+        {
+          "sira": 2,
+          "ad": "Keşkekli lokma köfte",
+          "kaynak_kcal": 350
+        },
+        {
+          "sira": 3,
+          "ad": "Sebze graten",
+          "kaynak_kcal": 145
+        },
+        {
+          "sira": 4,
+          "ad": "Arpa şehriye pilavı",
+          "kaynak_kcal": 190
+        },
+        {
+          "sira": 5,
+          "ad": "Nohutlu bulgur pilavı",
+          "kaynak_kcal": 200
+        },
+        {
+          "sira": 6,
+          "ad": "Türk kahveli kazandibi",
+          "kaynak_kcal": 220
+        },
+        {
+          "sira": 7,
+          "ad": "Meyve",
+          "kaynak_kcal": 114
+        },
+        {
+          "sira": 8,
+          "ad": "Zeytinyağlı bezelye",
+          "kaynak_kcal": 197
+        },
+        {
+          "sira": 9,
+          "ad": "Mevsim salata",
+          "kaynak_kcal": 59
+        },
+        {
+          "sira": 10,
+          "ad": "Pembe sultan",
+          "kaynak_kcal": 90
+        }
+      ],
+      "kaynak_toplam_kcal": 1705,
+      "hesaplanan_tum_satirlar_kcal": 1705,
+      "ikinci_satir_sinifi": "Köfte; et türü belirtilmemiş"
+    },
+    {
+      "tarih": "2026-11-18",
+      "yemekler": [
+        {
+          "sira": 1,
+          "ad": "Tarhana çorba",
+          "kaynak_kcal": 145
+        },
+        {
+          "sira": 2,
+          "ad": "Sebzeli tavuk graten",
+          "kaynak_kcal": 325
+        },
+        {
+          "sira": 3,
+          "ad": "Taze fasulye yemeği",
+          "kaynak_kcal": 138
+        },
+        {
+          "sira": 4,
+          "ad": "Makarna",
+          "kaynak_kcal": 190
+        },
+        {
+          "sira": 5,
+          "ad": "Pirinç pilavı",
+          "kaynak_kcal": 200
+        },
+        {
+          "sira": 6,
+          "ad": "Kıbrıs tatlısı",
+          "kaynak_kcal": 360
+        },
+        {
+          "sira": 7,
+          "ad": "Meyve",
+          "kaynak_kcal": 114
+        },
+        {
+          "sira": 8,
+          "ad": "Zeytinyağlı ot kavurma",
+          "kaynak_kcal": 190
+        },
+        {
+          "sira": 9,
+          "ad": "Mevsim salatası",
+          "kaynak_kcal": 59
+        },
+        {
+          "sira": 10,
+          "ad": "Kuru cacık",
+          "kaynak_kcal": 90
+        }
+      ],
+      "kaynak_toplam_kcal": 1811,
+      "hesaplanan_tum_satirlar_kcal": 1811,
+      "ikinci_satir_sinifi": "Tavuk/piliç açıkça yazıyor"
+    },
+    {
+      "tarih": "2026-11-19",
+      "yemekler": [
+        {
+          "sira": 1,
+          "ad": "İzmir çorba",
+          "kaynak_kcal": 165
+        },
+        {
+          "sira": 2,
+          "ad": "Kıymalı karışık dolma",
+          "kaynak_kcal": 330
+        },
+        {
+          "sira": 3,
+          "ad": "Bezelye yemeği",
+          "kaynak_kcal": 197
+        },
+        {
+          "sira": 4,
+          "ad": "Peynirli rulo börek",
+          "kaynak_kcal": 190
+        },
+        {
+          "sira": 5,
+          "ad": "Erişte",
+          "kaynak_kcal": 190
+        },
+        {
+          "sira": 6,
+          "ad": "Damla sakızlı muhallebi",
+          "kaynak_kcal": 280
+        },
+        {
+          "sira": 7,
+          "ad": "Meyve",
+          "kaynak_kcal": 114
+        },
+        {
+          "sira": 8,
+          "ad": "Pancar turşusu",
+          "kaynak_kcal": 120
+        },
+        {
+          "sira": 9,
+          "ad": "Mevsim salatası",
+          "kaynak_kcal": 59
+        },
+        {
+          "sira": 10,
+          "ad": "Yoğurtlu köz biber",
+          "kaynak_kcal": 90
+        }
+      ],
+      "kaynak_toplam_kcal": 1735,
+      "hesaplanan_tum_satirlar_kcal": 1735,
+      "ikinci_satir_sinifi": "Kıyma açıkça yazıyor; et türü belirtilmemiş"
+    },
+    {
+      "tarih": "2026-11-20",
+      "yemekler": [
+        {
+          "sira": 1,
+          "ad": "Köz patlıcan çorba",
+          "kaynak_kcal": 153
+        },
+        {
+          "sira": 2,
+          "ad": "Piliç şnitzel-patates garn.",
+          "kaynak_kcal": 350
+        },
+        {
+          "sira": 3,
+          "ad": "Börülce yemeği",
+          "kaynak_kcal": 185
+        },
+        {
+          "sira": 4,
+          "ad": "Pirinç pilavı",
+          "kaynak_kcal": 200
+        },
+        {
+          "sira": 5,
+          "ad": "Makarna",
+          "kaynak_kcal": 190
+        },
+        {
+          "sira": 6,
+          "ad": "Islak kek",
+          "kaynak_kcal": 254
+        },
+        {
+          "sira": 7,
+          "ad": "Meyve",
+          "kaynak_kcal": 114
+        },
+        {
+          "sira": 8,
+          "ad": "Zeytinyağlı nohut salatası",
+          "kaynak_kcal": 250
+        },
+        {
+          "sira": 9,
+          "ad": "Mevsim salata",
+          "kaynak_kcal": 59
+        },
+        {
+          "sira": 10,
+          "ad": "Cunda meze",
+          "kaynak_kcal": 90
+        }
+      ],
+      "kaynak_toplam_kcal": 1845,
+      "hesaplanan_tum_satirlar_kcal": 1845,
+      "ikinci_satir_sinifi": "Tavuk/piliç açıkça yazıyor"
+    },
+    {
+      "tarih": "2026-11-23",
+      "yemekler": [
+        {
+          "sira": 1,
+          "ad": "Sebze çorba",
+          "kaynak_kcal": 140
+        },
+        {
+          "sira": 2,
+          "ad": "Kıymalı çökertme kebabı",
+          "kaynak_kcal": 320
+        },
+        {
+          "sira": 3,
+          "ad": "Çıtır kabak-dip soslu",
+          "kaynak_kcal": 150
+        },
+        {
+          "sira": 4,
+          "ad": "Sebzeli bulgur pilavı",
+          "kaynak_kcal": 185
+        },
+        {
+          "sira": 5,
+          "ad": "Makarna kavurma",
+          "kaynak_kcal": 190
+        },
+        {
+          "sira": 6,
+          "ad": "Çerkez tatlısı",
+          "kaynak_kcal": 300
+        },
+        {
+          "sira": 7,
+          "ad": "Meyve",
+          "kaynak_kcal": 114
+        },
+        {
+          "sira": 8,
+          "ad": "Tahinli ezo",
+          "kaynak_kcal": 180
+        },
+        {
+          "sira": 9,
+          "ad": "Mevsim salatası",
+          "kaynak_kcal": 59
+        },
+        {
+          "sira": 10,
+          "ad": "Atom",
+          "kaynak_kcal": 90
+        }
+      ],
+      "kaynak_toplam_kcal": 1728,
+      "hesaplanan_tum_satirlar_kcal": 1728,
+      "ikinci_satir_sinifi": "Kıyma açıkça yazıyor; et türü belirtilmemiş"
+    },
+    {
+      "tarih": "2026-11-24",
+      "yemekler": [
+        {
+          "sira": 1,
+          "ad": "Sütlü domates çorba",
+          "kaynak_kcal": 120
+        },
+        {
+          "sira": 2,
+          "ad": "Piliç topkapı",
+          "kaynak_kcal": 380
+        },
+        {
+          "sira": 3,
+          "ad": "Karnabahar yemeği",
+          "kaynak_kcal": 130
+        },
+        {
+          "sira": 4,
+          "ad": "Soslu makarna",
+          "kaynak_kcal": 210
+        },
+        {
+          "sira": 5,
+          "ad": "Peynirli börek-",
+          "kaynak_kcal": 190
+        },
+        {
+          "sira": 6,
+          "ad": "İrmik helvası",
+          "kaynak_kcal": 280
+        },
+        {
+          "sira": 7,
+          "ad": "Meyve",
+          "kaynak_kcal": 114
+        },
+        {
+          "sira": 8,
+          "ad": "Zeytinyağlı kabak kalye",
+          "kaynak_kcal": 180
+        },
+        {
+          "sira": 9,
+          "ad": "Mevsim salatası",
+          "kaynak_kcal": 59
+        },
+        {
+          "sira": 10,
+          "ad": "Yoğurt",
+          "kaynak_kcal": 90
+        }
+      ],
+      "kaynak_toplam_kcal": 1753,
+      "hesaplanan_tum_satirlar_kcal": 1753,
+      "ikinci_satir_sinifi": "Tavuk/piliç açıkça yazıyor"
+    },
+    {
+      "tarih": "2026-11-25",
+      "yemekler": [
+        {
+          "sira": 1,
+          "ad": "Kesme çorbası",
+          "kaynak_kcal": 185
+        },
+        {
+          "sira": 2,
+          "ad": "Tire köfte",
+          "kaynak_kcal": 330
+        },
+        {
+          "sira": 3,
+          "ad": "Kuru fasülye yemeği",
+          "kaynak_kcal": 295
+        },
+        {
+          "sira": 4,
+          "ad": "Sebzeli pirinç pilavı",
+          "kaynak_kcal": 210
+        },
+        {
+          "sira": 5,
+          "ad": "Makarna",
+          "kaynak_kcal": 190
+        },
+        {
+          "sira": 6,
+          "ad": "Peynir tatlısı",
+          "kaynak_kcal": 300
+        },
+        {
+          "sira": 7,
+          "ad": "Meyve",
+          "kaynak_kcal": 114
+        },
+        {
+          "sira": 8,
+          "ad": "Çiğ köfte",
+          "kaynak_kcal": 180
+        },
+        {
+          "sira": 9,
+          "ad": "Mevsim salatası",
+          "kaynak_kcal": 59
+        },
+        {
+          "sira": 10,
+          "ad": "Kuru cacık",
+          "kaynak_kcal": 90
+        }
+      ],
+      "kaynak_toplam_kcal": 1953,
+      "hesaplanan_tum_satirlar_kcal": 1953,
+      "ikinci_satir_sinifi": "Köfte; et türü belirtilmemiş"
+    },
+    {
+      "tarih": "2026-11-26",
+      "yemekler": [
+        {
+          "sira": 1,
+          "ad": "Tarhana çorba",
+          "kaynak_kcal": 145
+        },
+        {
+          "sira": 2,
+          "ad": "Terbiyeli tavuk haşlama",
+          "kaynak_kcal": 345
+        },
+        {
+          "sira": 3,
+          "ad": "Patlıcan yemeği",
+          "kaynak_kcal": 180
+        },
+        {
+          "sira": 4,
+          "ad": "Domatesli bulgur pilavı",
+          "kaynak_kcal": 200
+        },
+        {
+          "sira": 5,
+          "ad": "Fırın makarna",
+          "kaynak_kcal": 285
+        },
+        {
+          "sira": 6,
+          "ad": "Orman meyveli magnolya",
+          "kaynak_kcal": 250
+        },
+        {
+          "sira": 7,
+          "ad": "Meyve",
+          "kaynak_kcal": 114
+        },
+        {
+          "sira": 8,
+          "ad": "Yeşil mercimek salatası",
+          "kaynak_kcal": 195
+        },
+        {
+          "sira": 9,
+          "ad": "Mevsim salata",
+          "kaynak_kcal": 59
+        },
+        {
+          "sira": 10,
+          "ad": "Kabak tarator",
+          "kaynak_kcal": 90
+        }
+      ],
+      "kaynak_toplam_kcal": 1863,
+      "hesaplanan_tum_satirlar_kcal": 1863,
+      "ikinci_satir_sinifi": "Tavuk/piliç açıkça yazıyor"
+    },
+    {
+      "tarih": "2026-11-27",
+      "yemekler": [
+        {
+          "sira": 1,
+          "ad": "İzmir çorba",
+          "kaynak_kcal": 165
+        },
+        {
+          "sira": 2,
+          "ad": "Karışık pizza-patates cips",
+          "kaynak_kcal": 330
+        },
+        {
+          "sira": 3,
+          "ad": "Yeşil mercimek yemeği",
+          "kaynak_kcal": 224
+        },
+        {
+          "sira": 4,
+          "ad": "Arabiatta soslu penne",
+          "kaynak_kcal": 210
+        },
+        {
+          "sira": 5,
+          "ad": "Pirinç pilavı",
+          "kaynak_kcal": 200
+        },
+        {
+          "sira": 6,
+          "ad": "Trileçe",
+          "kaynak_kcal": 227
+        },
+        {
+          "sira": 7,
+          "ad": "Meyve",
+          "kaynak_kcal": 114
+        },
+        {
+          "sira": 8,
+          "ad": "Zeytinyağlı brokoli",
+          "kaynak_kcal": 90
+        },
+        {
+          "sira": 9,
+          "ad": "Mevsim salata",
+          "kaynak_kcal": 59
+        },
+        {
+          "sira": 10,
+          "ad": "Hardallı patates",
+          "kaynak_kcal": 200
+        }
+      ],
+      "kaynak_toplam_kcal": 1819,
+      "hesaplanan_tum_satirlar_kcal": 1819,
+      "ikinci_satir_sinifi": "İçerik teyidi gerekiyor"
+    },
+    {
+      "tarih": "2026-11-30",
+      "yemekler": [
+        {
+          "sira": 1,
+          "ad": "Mercimek çorba",
+          "kaynak_kcal": 140
+        },
+        {
+          "sira": 2,
+          "ad": "Hünkar beğendi (Kıymalı)",
+          "kaynak_kcal": 322
+        },
+        {
+          "sira": 3,
+          "ad": "Zeytinyağlı bezelye",
+          "kaynak_kcal": 197
+        },
+        {
+          "sira": 4,
+          "ad": "Pirinç pilavı",
+          "kaynak_kcal": 200
+        },
+        {
+          "sira": 5,
+          "ad": "Bulgur pilavı",
+          "kaynak_kcal": 185
+        },
+        {
+          "sira": 6,
+          "ad": "Krem şokola",
+          "kaynak_kcal": 241
+        },
+        {
+          "sira": 7,
+          "ad": "Meyve",
+          "kaynak_kcal": 114
+        },
+        {
+          "sira": 8,
+          "ad": "Acılı ezme",
+          "kaynak_kcal": 133
+        },
+        {
+          "sira": 9,
+          "ad": "Mevsim salata",
+          "kaynak_kcal": 59
+        },
+        {
+          "sira": 10,
+          "ad": "Havuç tarator",
+          "kaynak_kcal": 90
+        }
+      ],
+      "kaynak_toplam_kcal": 1681,
+      "hesaplanan_tum_satirlar_kcal": 1681,
+      "ikinci_satir_sinifi": "Kıyma açıkça yazıyor; et türü belirtilmemiş"
+    }
+  ]
+}
