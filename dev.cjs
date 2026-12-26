@@ -17,10 +17,11 @@ events.onmessage = ({data}) => {
 };
 </script>`;
 let timer;
-fs.watch(root, (_, file) => {
+fs.watch(root, {recursive:true}, (_, file) => {
+  const name = file?.split(path.sep).join('/');
   clearTimeout(timer);
   timer = setTimeout(() => {
-    for (const client of clients) client.write('data: ' + (/^\w+\.css$/.test(file) ? file : 'reload') + '\n\n');
+    for (const client of clients) client.write('data: ' + (/^styles\/[\w-]+\.css$/.test(name) ? name : 'reload') + '\n\n');
   }, 120);
 });
 http.createServer((req,res) => {
@@ -34,7 +35,7 @@ http.createServer((req,res) => {
     res.on('close', () => clients.delete(res));
     return;
   }
-  const match = /^\/([a-zA-Z0-9_-]+\.(html|js|css|png|svg|ttf))$/.exec(url === '/' ? '/index.html' : url);
+  const match = /^\/((?:[\w-]+\/)*[\w-]+\.(html|js|css|png|svg|ttf))$/.exec(url === '/' ? '/index.html' : url);
   if (!match) return res.writeHead(404).end();
   fs.readFile(path.join(root,match[1]), (err,data) => {
     if (err) return res.writeHead(404).end();

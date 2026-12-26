@@ -42,27 +42,27 @@ function tickets() {
 function fixedControls(route) {
   if (route==='table') return '<div class="legend"><p><span>: How many days are meat, chicken, and fish featured on the menu?</span></p><p><span>: How often do the main courses change?</span></p><p><span>: Price</span></p></div>';
   return '<nav><a href="#about">About</a><a href="#reviews">Reviews</a><a href="#table">Table</a></nav>'+
-    '<div class="hint"><img src="c4df0987d8b382f5.png" alt="">No scrolling, just the trackpad or press and drag.</div>';
+    '<div class="hint"><img src="assets/images/c4df0987d8b382f5.png" alt="">No scrolling, just the trackpad or press and drag.</div>';
 }
 
-const back = target => '<a class="back" href="#'+target+'" aria-label="Back"><img src="3eed5aeb08d90a5b.png" alt=""></a>';
+const back = target => '<a class="back" href="#'+target+'" aria-label="Back"><img src="assets/images/3eed5aeb08d90a5b.png" alt=""></a>';
 function reviews(route) {
   const image = route==='photo';
   const opened = image || route==='thread';
   const feed = examples.map((entry,i)=>{
     const tag = entry.reply ? 'a' : 'article';
     const href = entry.reply ? ' href="#'+(i===3?'photo':'thread')+'"' : '';
-    const thumb = i===3 ? '<img src="review-thumb.png" alt="Meal in the sample review">' : '';
+    const thumb = i===3 ? '<img src="assets/images/review-thumb.png" alt="Meal in the sample review">' : '';
     return '<'+tag+href+'><h2>'+entry.title+'</h2>'+thumb+'<p>'+entry.body+'</p></'+tag+'>';
   }).join('');
   const entry = examples[image?3:4];
   const modal = opened ? '<div class="reviewDetail">'+
-    (image?'<div class="food"><img src="review-meal.png" alt="Meal in the sample review"></div>':'')+
+    (image?'<div class="food"><img src="assets/images/review-meal.png" alt="Meal in the sample review"></div>':'')+
     '<section class="conversation" tabindex="0"><div><p>'+entry.body+'</p><p>'+entry.reply+'</p>'+
     '<div class="placeholders" aria-hidden="true">'+ '<i></i>'.repeat(4)+'</div></div></section></div>' : '';
   const board = '<div class="reviewFrame"><div class="board" '+(opened?'inert':'')+'>'+nav+
     '<div class="feed">'+feed+'</div></div>';
-  const bar = '<div class="compose" aria-disabled="true" title="Posting is disabled"><span>Write a review.</span><img src="08f15dc4caa795e0.png" alt=""></div>';
+  const bar = '<div class="compose" aria-disabled="true" title="Posting is disabled"><span>Write a review.</span><img src="assets/images/08f15dc4caa795e0.png" alt=""></div>';
   if (!opened) return board+bar+'</div>';
   return board+'</div><div class="shade">'+back('reviews')+
     '<div class="reviewFrame">'+modal+bar+'</div></div>';

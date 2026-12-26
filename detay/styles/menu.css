@@ -1,6 +1,6 @@
 @font-face {
   font-family: "Rubik Distressed";
-  src: url("RubikDistressed-Regular.ttf") format("truetype");
+  src: url("../assets/fonts/RubikDistressed-Regular.ttf") format("truetype");
   font-display: swap;
 }
 * { box-sizing: border-box; }
@@ -11,7 +11,7 @@ body {
   --edge: calc(50% + min(.885vw, 17px) - var(--sheet) / 2);
   margin: 0;
   height: 100dvh;
-  background: #c89f66 url(tahta.png) center / cover;
+  background: #c89f66 url(../assets/images/tahta.png) center / cover;
   font: 400 clamp(1rem, 1.042vw, 1.25rem)/1.5 "Rubik Distressed", sans-serif;
 }
 body::before, body::after {
@@ -39,7 +39,7 @@ a {
   place-items: center;
   width: min(38vw, 250px);
   height: min(5.093dvh, 55px);
-  border-image: url(review-nav.svg) 0 fill / 0 / 19px;
+  border-image: url(../assets/vectors/review-nav.svg) 0 fill / 0 / 19px;
   color: black;
   text-decoration: underline dotted 0.14em;
   text-underline-offset: .185em;
@@ -48,7 +48,7 @@ a {
 body:not(.yasar) main {
   background: transparent;
   box-shadow: none;
-  border-image: url(receipt-wide.svg) 0 fill / 0 / 21.6px 27.6px 29.6px 23.6px;
+  border-image: url(../assets/vectors/receipt-wide.svg) 0 fill / 0 / 21.6px 27.6px 29.6px 23.6px;
 }
 main {
   position: absolute;
