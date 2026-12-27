@@ -13,7 +13,7 @@ nav a,.back{width:min(38vw,250px);height:clamp(44px,5.1vh,55px);display:grid;pla
 nav a,.feed h2{text-decoration:underline dotted .14em;text-underline-offset:.185em}
 nav a:hover,.choices a:hover,.label:hover,.back:hover{box-shadow:0 2px 10px 5px #0005}
 body.start,body.table{background:white}
-.start main>a,.table .plane{background:linear-gradient(#fff3,#fff3),url(../assets/images/e2ccc1481ee75237.png) center/100% 100%}
+.start main>a{background:linear-gradient(#fff3,#fff3),url(../assets/images/e2ccc1481ee75237.png) center/100% 100%}
 .start main>a{height:100%;display:grid;place-items:center;text-align:center;position:relative}
 .start main>a:before{content:"";position:absolute;inset:0;background:#0009}
 .start section{position:relative;width:min(90vw,618px);padding:clamp(14px,4vh,51px) 22px 42px;background:white;box-shadow:inset 0 0 5px 5px #0004;font-size:clamp(16px,3vw,20px)}
@@ -26,24 +26,27 @@ body.start,body.table{background:white}
 .plane:active{cursor:grabbing}
 .table main{touch-action:pan-x pan-y;overscroll-behavior:none}
 .table .plane{width:3840px;height:2160px;will-change:transform}
+.table .plane::before{content:"";position:absolute;inset:0;background:url(../assets/vectors/tablecloth.svg) center/cover no-repeat;opacity:.7;pointer-events:none}
 .tray,.label,.choices a{position:absolute}
 .tray{background:white;box-shadow:0 0 5px 5px #0004}
 .tray{width:530px;height:350px;border-radius:40px;font:32px Inter,sans-serif;color:white}
 .tray span,.tray i{position:absolute;top:20px;left:20px;display:grid;place-items:center;width:190px;height:140px;background:#5c9144;border-radius:20px}
 .tray span:nth-child(2){left:230px;background:#9f9f9f}
 .tray span:nth-child(3){top:190px;width:400px;background:#874015}
-.tray i{left:435px;width:76px;height:310px;background:white;box-shadow:inset 0 0 5px 4px #0004}
+.tray i{left:435px;width:76px;height:310px;background:white;box-shadow:inset 0 0 5px 4px #0004;overflow:hidden}
+.tray i::after{filter:url(#cutlery-alpha) drop-shadow(0 1.5px 2.5px rgb(0 0 0 / 23%))}
 .tray i:after{content:"";position:absolute;inset:0 -15px;background:url(../assets/vectors/knife.svg) left center/77px 232px no-repeat,url(../assets/vectors/fork.svg) right center/77px 232px no-repeat;background-blend-mode:darken;clip-path:inset(0 21px)}
 .label,.choices a{display:grid;place-items:center;width:590px;height:149px;font-size:32px;isolation:isolate}
 .label::before,.choices a::before{content:"";position:absolute;inset:-10px;background:url(../assets/vectors/table-paper.svg) center/100% 100% no-repeat;z-index:-1;pointer-events:none}
 .choices a{top:1007px;left:905px;font-size:48px}
 .choices a:nth-child(2){left:1625px}
 .choices a:last-child{left:2349px}
-.legend{position:fixed;left:25px;top:44px;padding:10px;display:grid;gap:17px;font-size:32px;pointer-events:none}
+.legend{position:fixed;left:25px;top:44px;padding:10px;display:grid;gap:17px;font-size:32px;pointer-events:none;transform-origin:top left;transform:scale(.7)}
 .legend p{position:relative;width:130px;height:130px;pointer-events:auto;transition:width 250ms ease-in-out}
 .legend p:hover{width:530px}
 /* Keep the SVG at native size and move its right shadow with the paper edge. */
 .legend p::before,.legend p::after{content:"";position:absolute;inset:-10px 0 -10px -10px;background:var(--paper) left center/550px 150px no-repeat;pointer-events:none}
+.legend p::before{content:"?";display:grid;grid-template-columns:78px;place-items:center;padding-left:38px;font:56px/1 Receipt,sans-serif;color:#fff}
 .legend p::after{left:100%;right:-10px;background-position:right center}
 .legend span{position:absolute;inset:0 auto 0 0;width:530px;display:flex;align-items:center;padding:0 8px 0 119px;pointer-events:none;opacity:0;clip-path:inset(0 400px 0 0);transition:opacity 250ms ease-in-out,clip-path 250ms ease-in-out}
 .legend p:hover span{opacity:1;clip-path:inset(0)}
@@ -88,9 +91,13 @@ tbody tr{height:64px}
 .directory{left:7145px;width:385px;text-align:center;display:flex;flex-direction:column;align-items:center}
 .directory h2{font-size:24px}
 .directory p{font-size:20px}
-.tickets nav{position:fixed;top:26px;left:37px;transform:none;display:grid;gap:20px;pointer-events:none}
-.tickets nav a{position:relative;width:200px;height:50px;pointer-events:auto;background:transparent}
-.tickets nav a:last-child{position:fixed;bottom:36px;left:37px;height:56px}
+.tickets nav{position:fixed;inset:min(3.333dvh,36px) 0 auto;transform:none;justify-content:center;gap:min(1.823vw,35px);pointer-events:none}
+.tickets nav a{position:relative;height:min(5.093dvh,55px);pointer-events:auto;background:transparent}
+.tickets nav a[href="#about"]{position:fixed;bottom:36px;left:37px;width:200px;height:56px}
+@media(max-height:680px){
+  .tickets nav{top:12px}
+  .tickets nav a{height:44px}
+}
 .hint{position:fixed;bottom:14px;right:28px;width:346px;height:56px;text-align:center;font-size:12px;pointer-events:none}
 /* The SVG view boxes include the original shadow and edge displacement. */
 .ticket,.tickets nav a,.hint{isolation:isolate}

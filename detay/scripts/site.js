@@ -7,6 +7,18 @@ const link = (u,content,attrs='') => '<a href="'+u.id+'.html" '+attrs+'>'+conten
 const names = {table:'Table',tickets:'Tickets',about:'About',reviews:'Reviews',photo:'Photo review',thread:'Review',start:'İzmir University Lunch'};
 
 function table() {
+  // The original SVGs have opaque white backplates. Recover the #8f8c89
+  // silhouettes from their blue channel before casting the shadow.
+  const cutleryFilter = `<svg width="0" height="0" aria-hidden="true" style="position:absolute">
+    <defs>
+      <filter id="cutlery-alpha" color-interpolation-filters="sRGB" x="0" y="0" width="100%" height="100%">
+        <feColorMatrix values="0 0 0 0 0.560784
+                               0 0 0 0 0.549020
+                               0 0 0 0 0.537255
+                               0 0 -2.161017 2.161017 0"/>
+      </filter>
+    </defs>
+  </svg>`;
   const trays = universities.map(u => {
     const [x,y] = u.position;
     const tray = '<span>%'+u.change+'</span><span>'+u.days+'</span><span>'+u.price+'</span><i></i>';
@@ -14,7 +26,7 @@ function table() {
     return link(u,tray,'class="tray" aria-label="'+description+'" '+place(x,y)) +
       link(u,u.name,'class="label" '+place(x-30,y<600?607:y<1300?1304:1966));
   });
-  return trays.join('')+'<div class="choices"><a href="#tickets">Tickets</a><a href="#reviews">Reviews</a><a href="#about">About</a></div>';
+  return cutleryFilter+trays.join('')+'<div class="choices"><a href="#tickets">Tickets</a><a href="#reviews">Reviews</a><a href="#about">About</a></div>';
 }
 
 function tickets() {
